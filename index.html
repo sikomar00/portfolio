@@ -45,8 +45,8 @@ figcaption{color:var(--mute);font-size:.85rem;margin-top:6px}
 html{scroll-padding-top:90px}
 html:not(.native){overflow-anchor:none}
 html.native main>:not(.story){overflow-anchor:none}
-html.native .story>.block{overflow-anchor:none}
-html.native .story>.block.anchor{overflow-anchor:auto}
+html.native .story .block{overflow-anchor:none}
+html.native .story .block.anchor{overflow-anchor:auto}
 .block.snap .body,.block.snap .inner,.block.snap .chev{transition:none}
 body:has(dialog[open]){overflow:hidden}
 .story-tools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:24px;flex-wrap:wrap}
@@ -65,7 +65,6 @@ html:not(.js) .story-tools,html.calm .story-tools{display:none}
 .plain{margin:8px 0;padding-left:1.2em;font-size:.93rem}
 .plain li{margin:4px 0}
 .proj{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:0 9px;margin-right:8px;color:var(--mute)}
-.pad dl dt:nth-of-type(-n+2){color:var(--accent)}
 .links{display:flex;gap:8px 18px;flex-wrap:wrap;margin:12px 0 0}
 .links a{font-weight:700}
 .role{margin:16px 0}
@@ -92,7 +91,7 @@ html:not(.js) .body,html.calm .body{grid-template-rows:1fr}
 html:not(.js) .inner,html.calm .inner{visibility:visible}
 .end{margin-top:56px}
 .shelf{display:flex;justify-content:center;align-items:flex-end;gap:6px;padding:36px 8px 0;border-bottom:12px solid var(--plank);border-radius:0 0 4px 4px}
-.book{appearance:none;border:0;cursor:pointer;color:#fff;background:var(--c);height:var(--h);flex:1 1 0;max-width:76px;min-width:0;padding:16px 0;border-radius:4px 4px 0 0;writing-mode:vertical-rl;font:700 1rem/1 inherit;letter-spacing:.05em;box-shadow:inset 5px 0 0 rgba(255,255,255,.18),inset -3px 0 0 rgba(0,0,0,.28);outline:1px solid rgba(255,255,255,.14);transform-origin:bottom center;transition:transform .25s ease}
+.book{appearance:none;border:0;cursor:pointer;color:#fff;background:var(--c);height:var(--h);flex:1 1 0;max-width:76px;min-width:0;padding:16px 0;border-radius:4px 4px 0 0;writing-mode:vertical-rl;font-family:inherit;font-weight:700;font-size:1rem;line-height:1;letter-spacing:.05em;box-shadow:inset 5px 0 0 rgba(255,255,255,.18),inset -3px 0 0 rgba(0,0,0,.28);outline:1px solid rgba(255,255,255,.14);transform-origin:bottom center;transition:transform .25s ease}
 .book:hover,.book:focus-visible{transform:perspective(700px) translateY(-18px) rotateY(-16deg)}
 .book:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 dialog{width:min(860px,calc(100% - 24px));max-height:90vh;overflow:auto;padding:0 20px 20px;border:1px solid var(--line);border-top:6px solid var(--dc,var(--b1));border-radius:10px;background:var(--bg);color:var(--fg)}
@@ -105,6 +104,54 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 @media (max-width:600px){.shelf{gap:4px;padding:28px 4px 0}.book{font-size:.85rem}.pad{padding:4px 14px 16px}}
 @media print{.shelf,.end p,dialog{display:none}.body{grid-template-rows:1fr!important}.inner{visibility:visible!important}.cover{position:static}}
 .tools-btns{display:inline-flex;gap:8px;flex-wrap:wrap}
+.hsub{display:none;margin:12px 0 0;font-size:1.15rem;font-weight:700}
+/* 가로 모드(폭 900px 이상, 움직임 줄이기 아님): 세로 스크롤 양으로 책이 가로로 흘러가며 펼쳐진다 */
+html.hmode{overflow-anchor:none}
+html.hmode body{overflow-x:clip}
+html.hmode .story{margin-top:0}
+html.hmode .hwrap{width:100vw;margin-left:calc(50% - 50vw)}
+html.hmode .hstage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
+html.hmode .htrack{display:flex;align-items:stretch;gap:12px;height:calc(100vh - 56px);will-change:transform}
+html.hmode .block{flex:none;display:flex;margin:0;overflow:hidden;background:var(--card);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+html.hmode .cover{position:static;flex:none;width:64px;margin:0}
+html.hmode .cover button{width:64px;height:100%;padding:18px 0;border-radius:0;display:flex;flex-direction:row;flex-wrap:nowrap;align-items:center;justify-content:flex-start;gap:14px;writing-mode:vertical-rl;box-shadow:inset 5px 0 0 rgba(255,255,255,.18)}
+html.hmode .cover .sub,html.hmode .cover .chev{display:none}
+html.hmode .cover .no{font-size:.75rem}
+html.hmode .body{display:block;flex:1;min-width:0;transition:none}
+html.hmode .inner{overflow:hidden;visibility:visible;height:100%;transition:none}
+html.hmode .pad{width:var(--padw);border:0;border-radius:0;background:none;will-change:transform}
+html.hmode .htrack .hsub{display:block}
+@media print{
+  html.hmode .hwrap{width:auto;margin-left:0;height:auto!important}
+  html.hmode .hstage{position:static;height:auto;overflow:visible;display:block}
+  html.hmode .htrack{display:block;height:auto;transform:none!important}
+  html.hmode .block{display:block;width:auto!important;margin:14px 0}
+  html.hmode .cover button{width:100%;height:auto;writing-mode:horizontal-tb;padding:14px 16px}
+  html.hmode .cover .sub{display:inline}
+  html.hmode .pad{width:auto;transform:none!important}
+  html.hmode .inner{height:auto}
+  html.hmode .htrack .hsub{display:none}
+}
+/* ── 가독성 ── */
+/* 글자 크기: 본문 16px 이상, 보조 글자 14px 이상, 칩·번호 13px 이상 */
+.mute{font-size:.95rem}
+table{font-size:1rem}
+.fixes p,.plain,.plain li,.limit,.limit li{font-size:1rem}
+.fixes .src,figcaption{font-size:.9rem}
+.proj,.tag,.cover .no,html.hmode .cover .no{font-size:.85rem}
+.cover .sub,.links a{font-size:.95rem}
+/* 줄 길이: 한 줄에 한글 40자 안팎 */
+.pad p,.pad dd,.role li,.plain li{max-width:44em}
+.pad p{margin:.7em 0}
+/* 핵심 문장 강조: 내가 한 말은 인용 블록, 결과는 일반 문단 */
+.fixes .quote{border-left:4px solid var(--accent);background:var(--bg);padding:8px 14px;border-radius:0 6px 6px 0;font-size:1.05rem;font-weight:600}
+.fixes .quote em,.fixes .res em{display:block;margin:0 0 2px;font-size:.85rem;font-weight:700;color:var(--accent)}
+.fixes .res em{color:var(--mute)}
+/* 이름표: 문제의식·해결 발상·솔루션·증거·역할을 같은 모양의 번호 칩으로 */
+.pad dl{counter-reset:dt}
+.pad dl dt{counter-increment:dt;display:flex;align-items:center;gap:8px;margin-top:22px;font-size:1rem;font-weight:700;color:var(--accent)}
+.pad dl dt::before{content:counter(dt);display:inline-grid;place-items:center;flex:none;width:1.6em;height:1.6em;border-radius:50%;background:var(--accent);color:var(--card);font-size:.8rem}
+.pad dl dd{margin:6px 0 0}
 </style>
 <meta property="og:title" content="김영식 포트폴리오">
 <meta property="og:description" content="문제 정리·요청·검수를 맡고 AI와 함께 만든 5개 프로젝트의 여정과 증거">
@@ -121,10 +168,12 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 </header>
 <div class="story-tools"><span class="mute">스크롤하면 책이 차례로 펼쳐집니다.</span><span class="tools-btns"><button type="button" id="theme">밝게 보기</button><button type="button" id="openall" aria-pressed="false">모두 펼쳐 보기</button></span></div>
 <section class="story" aria-label="여정과 작업 — 스크롤하면 책이 차례로 펼쳐집니다">
+<div class="hwrap"><div class="hstage"><div class="htrack">
 <article class="block open" id="b-intro" style="--c:var(--b1)">
 <h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 7</span><span class="nm">나</span><span class="sub">문제를 정리하고, 말로 요청하고, 직접 돌려 보며 승인하는 사람</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-intro"><div class="inner"><div class="pad">
-<p class="mute">공개 저장소 5개의 커밋·PR·문서를 근거로 썼습니다. 구현은 대부분 제가 지시하고 Claude가 작성했습니다. 아래 모든 주장에 출처를 붙였고, 역할은 <strong>나 / Claude / 팀</strong>으로 나눠 적었습니다.</p><p class="mute">용어: <strong>PR</strong> = 코드 변경을 제안하고 검토받는 기록 · <strong>QA</strong> = 내보내기 전 확인 · <strong>ADR</strong> = 결정 기록 · <strong>가상 사례</strong> = 실제 데이터가 아니라 만든 예시</p><div class="role">
+<p class="hsub">문제를 정리하고, 말로 요청하고, 직접 돌려 보며 승인하는 사람</p>
+<p class="mute">공개 저장소 5개의 커밋·PR·문서를 근거로 썼습니다.<br>구현은 대부분 제가 지시하고 Claude가 작성했습니다.<br>아래 모든 주장에 출처를 붙였고, 역할은 <strong>나 / Claude / 팀</strong>으로 나눠 적었습니다.</p><p class="mute">용어: <strong>PR</strong> = 코드 변경을 제안하고 검토받는 기록 · <strong>QA</strong> = 내보내기 전 확인 · <strong>ADR</strong> = 결정 기록 · <strong>가상 사례</strong> = 실제 데이터가 아니라 만든 예시</p><div class="role">
 <h3>제가 하는 일</h3>
 <ul>
 <li><strong>문제를 정리하고 범위를 정합니다.</strong> TechRadar 인터뷰 2건 정리(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>), smart-factory 기획 문서 충돌 정리(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">PR #8</a>).</li>
@@ -135,7 +184,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 </div><div class="role">
 <h3>같이 일하는 방식</h3>
 <ul>
-<li><strong>남의 작업은 직접 돌려 보고 검토합니다.</strong> 테스트·빌드를 직접 실행하고 제 PR과 합쳐 보아 충돌 지점을 미리 알렸습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/22" rel="noopener">smart-factory #22</a>: 인수인계 문서만 충돌). 같은 화면의 "해당" 숫자 정의가 서로 다른 것도 짚었습니다. 낸 지적은 제 PR에서 직접 고쳤습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>).</li>
+<li><strong>남의 작업은 직접 돌려 보고 검토합니다.</strong> 테스트·빌드를 직접 실행하고 제 PR과 합쳐 보아 충돌 지점을 미리 알렸습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/22" rel="noopener">smart-factory #22</a>: 인수인계 문서만 충돌). 같은 화면의 "해당" 숫자 정의가 서로 다른 것도 짚었습니다.<br>낸 지적은 제 PR에서 직접 고쳤습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>).</li>
 <li><strong>못 한 것은 못 했다고 적습니다.</strong> 제 PR 본문에는 "확인하지 못한 것" 항목을 둡니다(예: <a href="https://github.com/sf-patch-team/smart-factory/pull/67" rel="noopener">#67</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/75" rel="noopener">#75</a>).</li>
 <li><strong>팀이 같은 기준을 보게 문서를 맞춥니다.</strong> 기획 문서 충돌 정리(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">#8</a>), 인수인계, QA 표.</li>
 </ul>
@@ -162,46 +211,47 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <article class="block" id="b-ux" style="--c:var(--b2)">
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-ux"><span class="no">2 / 7</span><span class="nm">아이디어 기록</span><span class="sub">내가 낸 아이디어와 구현된 결과, 막혔다 푼 것</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-ux"><div class="inner"><div class="pad">
+<p class="hsub">내가 낸 아이디어와 구현된 결과, 막혔다 푼 것</p>
 <h3>내가 낸 아이디어와 그 결과</h3>
-<p class="mute">구현은 대부분 Claude가 했습니다. 여기에는 제가 먼저 말한 아이디어와, 그 결과 저장소에 남은 기능을 적었습니다. <strong>요청 문장이 PR에 그대로 남아 있는 것</strong>은 따옴표로 인용했고, 나머지는 기능·시험이 저장소에 있다는 것이 근거이며 누가 먼저 말했는지는 제 진술입니다(항목마다 표시).</p>
+<p class="mute">구현은 대부분 Claude가 했습니다.<br>여기에는 제가 먼저 말한 아이디어와, 그 결과 저장소에 남은 기능을 적었습니다.<br><strong>요청 문장이 PR에 그대로 남아 있는 것</strong>은 따옴표로 인용했고, 나머지는 기능·시험이 저장소에 있다는 것이 근거이며 누가 먼저 말했는지는 제 진술입니다(항목마다 표시).</p>
 <ul class="fixes">
 <li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>기술 항목을 누르면 상세가 나온다</strong>
-<p><em>내가 한 말</em> "청사진 아래 기술 항목 누르면 상세 패널 나타나게 해 줘. 지금은 기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어"</p>
-<p><em>결과</em> 기술 이름을 누르거나 Enter를 치면 오른쪽 서랍(휴대폰은 창)에 이름·판에 있는지·등급·갈래·하는 일과 개요·관계·검증·이력 탭이 열립니다. 판에 아직 없는 기술도 열립니다.</p>
+<p class="quote"><em>내가 한 말</em> "청사진 아래 기술 항목 누르면 상세 패널 나타나게 해 줘. 지금은 기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어"</p>
+<p class="res"><em>결과</em> 기술 이름을 누르거나 Enter를 치면 오른쪽 서랍(휴대폰은 창)에 이름·판에 있는지·등급·갈래·하는 일과 개요·관계·검증·이력 탭이 열립니다. 판에 아직 없는 기술도 열립니다.</p>
 <figure><img src="assets/techradar-drawer.jpg" width="556" height="392" loading="lazy" alt="TechRadar 청사진의 기술 상세 창. @playwright/mcp의 이름, 보안 찾지 못함 칩, 갈래와 하는 일, 개요·관계·검증·이력 탭이 보인다."><figcaption>PR #231의 결과. 운영 주소의 청사진(로그인 전)에서 2026-11-23 캡처. 화면 폭이 좁으면 서랍이 창으로 열립니다.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/231" rel="noopener">PR #231</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>변경 이력을 읽기 쉬운 표로</strong>
-<p><em>내가 한 말</em> "변경 이력 그냥 줄글 말고 테이블로 컬럼마다 정리, 가독성 좋게"</p>
-<p><em>결과</em> 번호·시각·종류 칩(더하기·빼기·이름·연결·옮김 등)·내용·바로 가기 열이 있는 표. 최근 것부터, 머리 줄 고정, 폰에서는 시각 칸을 숨깁니다.</p>
+<p class="quote"><em>내가 한 말</em> "변경 이력 그냥 줄글 말고 테이블로 컬럼마다 정리, 가독성 좋게"</p>
+<p class="res"><em>결과</em> 번호·시각·종류 칩(더하기·빼기·이름·연결·옮김 등)·내용·바로 가기 열이 있는 표. 최근 것부터, 머리 줄 고정, 폰에서는 시각 칸을 숨깁니다.</p>
 <figure><img src="assets/techradar-history.jpg" width="642" height="152" loading="lazy" alt="변경 이력 표. 번호·시각·종류 칩(더하기, 바꿈)·내용·바로 가기 열이 있고 최근 것이 위에 있다."><figcaption>PR #233의 결과. 운영 주소의 청사진(로그인 전)에서 단계 3개를 추가한 뒤 2026-11-23 캡처.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>평소엔 클릭만, 스페이스를 누르면 이동</strong>
-<p><em>내가 한 말</em> "청사진에서 스페이스바를 눌러야 잡고 이동하는 모드로. 평상시엔 클릭만"</p>
-<p><em>결과</em> 빈 곳을 끌어도 화면이 움직이지 않고(누르기·고르기·카드 끌기만), 스페이스를 누른 채 끌 때만 이동합니다. 손가락 끌기와 휠 확대는 그대로입니다. 로컬 1440px에서 동작을 확인했습니다.</p>
+<p class="quote"><em>내가 한 말</em> "청사진에서 스페이스바를 눌러야 잡고 이동하는 모드로. 평상시엔 클릭만"</p>
+<p class="res"><em>결과</em> 빈 곳을 끌어도 화면이 움직이지 않고(누르기·고르기·카드 끌기만), 스페이스를 누른 채 끌 때만 이동합니다. 손가락 끌기와 휠 확대는 그대로입니다. 로컬 1440px에서 동작을 확인했습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술 + PR에 기능·시험</span><strong>Figma처럼 보조선과 위치 보정</strong>
-<p><em>내가 한 말</em> 청사진을 만들 때 Figma의 기능을 참고해 보조선과 위치 보정값을 두게 했습니다.</p>
-<p><em>결과</em> 카드를 끄는 동안 8px 격자에 맞추고, 다른 단계와 왼쪽·가운데·오른쪽(위·가운데·아래)이 맞으면 정렬 보조선을 보이고, 가까이 두면 붙을 자리를 미리 보여 줍니다. 위치 보정 함수에는 단위 시험이 있습니다.</p>
+<p class="quote"><em>내가 한 말</em> 청사진을 만들 때 Figma의 기능을 참고해 보조선과 위치 보정값을 두게 했습니다.</p>
+<p class="res"><em>결과</em> 카드를 끄는 동안 8px 격자에 맞추고, 다른 단계와 왼쪽·가운데·오른쪽(위·가운데·아래)이 맞으면 정렬 보조선을 보이고, 가까이 두면 붙을 자리를 미리 보여 줍니다.<br>위치 보정 함수에는 단위 시험이 있습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/commit/4e96c0e" rel="noopener">커밋 4e96c0e</a> (<a href="https://github.com/tempTechRadar/TechRadar/pull/204" rel="noopener">PR #204</a>)</p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 "사용자" 반영으로 기록</span><strong>근처에 놓았다고 저절로 이어지지 않게</strong>
-<p><em>내가 한 말</em> 단계를 다른 단계 근처에 놓으면 저절로 이어지는 것이 불편해서 끄게 했습니다.</p>
-<p><em>결과</em> 잇기는 점에서 선을 끌 때만 되고, 보조선과 격자는 그대로입니다.</p>
+<p class="quote"><em>내가 한 말</em> 단계를 다른 단계 근처에 놓으면 저절로 이어지는 것이 불편해서 끄게 했습니다.</p>
+<p class="res"><em>결과</em> 잇기는 점에서 선을 끌 때만 되고, 보조선과 격자는 그대로입니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/230" rel="noopener">PR #230</a> (제목 "근처 자동 잇기 끔")</p></li>
 <li><span class="proj">TechRadar 지도</span><span class="proj">본인 진술 + PR에 기능 기록</span><strong>속성 값을 색 칩으로 구분</strong>
-<p><em>내가 한 말</em> 속성 값을 칩으로 구분해 한눈에 보이게 하자고 했습니다.</p>
-<p><em>결과</em> 사이드 패널의 속성이 노션식 색 칩(9색)으로 나옵니다.</p>
+<p class="quote"><em>내가 한 말</em> 속성 값을 칩으로 구분해 한눈에 보이게 하자고 했습니다.</p>
+<p class="res"><em>결과</em> 사이드 패널의 속성이 노션식 색 칩(9색)으로 나옵니다.</p>
 <figure><img src="assets/techradar-chips.jpg" width="646" height="490" loading="lazy" alt="TechRadar 지도에서 @playwright/mcp를 고른 모습. 오른쪽 패널에 등급·종류·갈래·하는 일·만든 곳이 색 칩으로 나온다."><figcaption>PR #216의 결과. 운영 주소의 지도(로그인 전)에서 2026-11-23 캡처. 위쪽의 "수집 오류 2"는 캡처 시점의 실제 상태입니다.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/216" rel="noopener">PR #216</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술 + PR에 기능 기록</span><strong>가독성을 위해 섹션과 탭으로 나누기</strong>
-<p><em>내가 한 말</em> 정보가 많아지니 섹션을 두어 나누자고 했습니다.</p>
-<p><em>결과</em> 단계 2개 이상을 Shift로 골라 이름을 붙여 묶는 섹션(공통 기술 칩 포함), 속성 서랍은 개요·관계·검증·이력 탭으로 나뉩니다.</p>
+<p class="quote"><em>내가 한 말</em> 정보가 많아지니 섹션을 두어 나누자고 했습니다.</p>
+<p class="res"><em>결과</em> 단계 2개 이상을 Shift로 골라 이름을 붙여 묶는 섹션(공통 기술 칩 포함), 속성 서랍은 개요·관계·검증·이력 탭으로 나뉩니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/221" rel="noopener">PR #221</a> · <a href="https://github.com/tempTechRadar/TechRadar/pull/209" rel="noopener">#209</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 "사용자 요청·승인"으로 기록</span><strong>가이드 캐릭터가 문제정의부터 제안</strong>
-<p><em>결과</em> 판 오른쪽 아래 로봇을 누르면 말풍선 대화로 문제정의부터 단계·기술을 제안합니다. "AI 가이드 · 제안"이라고 표시하고 AI는 제안만 합니다.</p>
+<p class="res"><em>결과</em> 판 오른쪽 아래 로봇을 누르면 말풍선 대화로 문제정의부터 단계·기술을 제안합니다. "AI 가이드 · 제안"이라고 표시하고 AI는 제안만 합니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/230" rel="noopener">PR #230</a></p></li>
 <li><span class="proj">TechRadar 전체</span><span class="proj">PR에 "사용자 승인" 인용</span><strong>쓰는 사람 입장으로 점검해 고칠 목록 확정</strong>
-<p><em>내가 한 말</em> 점검 후 확정한 목록에 "전부 진행, 높음부터"라고 승인했습니다.</p>
-<p><em>결과</em> 알림 판단 카드는 단추를 먼저 두고 "보류"를 고르면 이유 칸이 열리게, 주 행동 단추는 한 화면에 하나만, 첫 점검 띠에 [위험·주의 보기], 청사진 첫 안내.</p>
+<p class="quote"><em>내가 한 말</em> 점검 후 확정한 목록에 "전부 진행, 높음부터"라고 승인했습니다.</p>
+<p class="res"><em>결과</em> 알림 판단 카드는 단추를 먼저 두고 "보류"를 고르면 이유 칸이 열리게, 주 행동 단추는 한 화면에 하나만, 첫 점검 띠에 [위험·주의 보기], 청사진 첫 안내.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a></p></li>
 </ul>
 
@@ -227,12 +277,13 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <article class="block" id="b-techradar" style="--c:var(--b3)">
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-techradar"><span class="no">3 / 7</span><span class="nm">TechRadar</span><span class="sub">깔아 둔 AI 도구가 안전한지 한눈에 보기</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-techradar"><div class="inner"><div class="pad">
-<p class="tldr"><strong>한 줄 요약</strong> 깔아 둔 AI 도구가 안전한지 한눈에 보게 했습니다. 첫 커밋(11.16)에서 1주 안에 운영 화면 실측까지 갔고, 채점 정답 사례 12/12(가상 사례 위주), 첫 화면 중앙값 4.3→1.09초(한 PC 실측).</p>
+<p class="hsub">깔아 둔 AI 도구가 안전한지 한눈에 보기</p>
+<p class="tldr"><strong>한 줄 요약</strong> 깔아 둔 AI 도구가 안전한지 한눈에 보게 했습니다.<br>첫 커밋(11.16)에서 1주 안에 운영 화면 실측까지 갔고, 채점 정답 사례 12/12(가상 사례 위주), 첫 화면 중앙값 4.3→1.09초(한 PC 실측).</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.11.16~11.23</span><span class="tag">Next.js · Supabase · Claude API</span></p>
 <dl>
-<dt>문제의식</dt><dd>스킬·MCP·플러그인을 소식에 따라 하나씩 깔다 보니, 무엇을 깔았는지·안전한지·더 나은 게 나왔는지 한눈에 볼 수 없고, 컴퓨터를 바꾸면 세팅을 옮기지 못한다. 근거는 팀 밖 인터뷰 2건(5명)이며, 초심자는 그룹 인터뷰뿐이고 손해 크기는 "모름"이라고 문서에 적혀 있다. <a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">docs/문제정의.md</a></dd>
-<dt>해결 발상</dt><dd>공개 GitHub 저장소만 읽고(<code>package.json</code>·<code>.mcp.json</code>·<code>.claude/skills/</code>), 결과는 "통과/주의/위험/찾지 못함" 네 등급으로 쉬운 이유와 함께 보여준다. 나중에 1차 목적을 "기술 지형 조망"으로 넓혔고(ADR 0028), 이 변경은 인터뷰로 확인하지 않았다고 문서가 적고 있다.</dd>
+<dt>문제의식</dt><dd>스킬·MCP·플러그인을 소식에 따라 하나씩 깔다 보니, 무엇을 깔았는지·안전한지·더 나은 게 나왔는지 한눈에 볼 수 없고, 컴퓨터를 바꾸면 세팅을 옮기지 못한다.<br>근거는 팀 밖 인터뷰 2건(5명)이며, 초심자는 그룹 인터뷰뿐이고 손해 크기는 "모름"이라고 문서에 적혀 있다.<br><a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">docs/문제정의.md</a></dd>
+<dt>해결 발상</dt><dd>공개 GitHub 저장소만 읽고(<code>package.json</code>·<code>.mcp.json</code>·<code>.claude/skills/</code>), 결과는 "통과/주의/위험/찾지 못함" 네 등급으로 쉬운 이유와 함께 보여준다.<br>나중에 1차 목적을 "기술 지형 조망"으로 넓혔고(ADR 0028), 이 변경은 인터뷰로 확인하지 않았다고 문서가 적고 있다.</dd>
 <dt>솔루션</dt><dd>저장소 등록 → 읽기 → 취약점 DB(OSV) 대조 → 등급 → 알림과 판단 기록 → 기술 지도 → 청사진과 설치 프롬프트 내보내기.</dd>
 <dt>증거</dt><dd>
 <table>
@@ -243,29 +294,30 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <dt>역할</dt><dd>
 <table>
 <tr><th>나</th><td>영역 A(지키기: 저장소 읽기·등급·수집기·기술 지도·청사진)의 방향 지시와 검수, 문제와 범위 결정. 합친 PR 199개 중 111개가 내 계정(11-21 기준).</td></tr>
-<tr><th>Claude</th><td>대부분의 구현과 PR 초안. 커밋 <code>Co-Authored-By</code>와 PR 본문 표기로 확인됨. 속도 측정도 Claude가 수행.</td></tr>
+<tr><th>Claude</th><td>대부분의 구현과 PR 초안. 커밋 <code>Co-Authored-By</code>와 PR 본문 표기로 확인됨.<br>속도 측정도 Claude가 수행.</td></tr>
 <tr><th>팀</th><td>알림·판단 저장·적용 시나리오(팀원 h), 실행 기록·흐름 화면·관리자 화면·채점·위키(팀원 c).</td></tr>
 </table></dd>
 </dl>
 <figure class="tall"><img src="assets/techradar-map.jpg" width="800" height="1176" loading="lazy" alt="TechRadar 기술 지도 화면. 기술 500개가 MCP, 스킬, 플러그인, 개발 도구, 개념으로 묶여 방사형으로 퍼져 있고, 위쪽에 오늘·이번 주·이번 달 새 기술 수가 보인다."><figcaption>기술 지도(영역 A). 2026-11-23 운영 주소에서 캡처한 로그인 전 화면. 위쪽의 "수집 오류 2"는 캡처 시점의 실제 상태.</figcaption></figure>
-<p class="limit">링크 안내: 이 저장소는 임시 조직 소유라 비공개로 바뀌면 링크가 끊길 수 있어, 핵심 숫자와 설명은 위에 옮겨 적었습니다. 커밋 수는 하루 수백 개로 몰려 있어 기여 크기로 쓰지 않습니다. 사용자 수·효과 측정은 없습니다.</p>
+<p class="limit">링크 안내: 이 저장소는 임시 조직 소유라 비공개로 바뀌면 링크가 끊길 수 있어, 핵심 숫자와 설명은 위에 옮겨 적었습니다.<br>커밋 수는 하루 수백 개로 몰려 있어 기여 크기로 쓰지 않습니다.<br>사용자 수·효과 측정은 없습니다.</p>
 
 </div></div></div>
 </article>
 <article class="block" id="b-smartfactory" style="--c:var(--b4)">
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-smartfactory"><span class="no">4 / 7</span><span class="nm">smart-factory</span><span class="sub">패치 조치의 근거를 한곳에 남기기</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-smartfactory"><div class="inner"><div class="pad">
+<p class="hsub">패치 조치의 근거를 한곳에 남기기</p>
 <p class="tldr"><strong>한 줄 요약</strong> 팀원 PR을 직접 돌려 4건을 지적하고 고쳤고, 팀 QA 29항목이 모두 통과했습니다(팀 합산). 데이터는 가상입니다.</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.10.22~10.29</span><span class="tag">Next.js · Supabase · Vitest</span></p>
 <dl>
-<dt>문제의식</dt><dd>설비·IT 담당자는 취약점 조치가 필요할 때 설치 버전과 장비 상태를 볼 곳이 없어 엑셀을 대조한다. 가동 때문에 미룬 건의 사유·기한·재검토일은 메일과 수첩에만 남는다. 이 문제는 <strong>가설</strong>이다: 인터뷰 5건은 AI가 연기한 가상 인터뷰였고, 실제 사람 메모는 1명뿐이다. (<a href="https://github.com/sf-patch-team/smart-factory/blob/main/docs/01-prd.md" rel="noopener">docs/01-prd.md</a>)</dd>
-<dt>해결 발상</dt><dd>실제 장비에 패치를 실행하지 않고, 호환성과 해당 여부는 사람이 확인하게 하며, 결정과 근거를 이력으로 남기는 데만 집중한다. 시험 모드는 폐기하고 운영 DB 확인과 Vitest로 대체하기로 팀이 합의했다(10-28, docs/plan.md).</dd>
+<dt>문제의식</dt><dd>설비·IT 담당자는 취약점 조치가 필요할 때 설치 버전과 장비 상태를 볼 곳이 없어 엑셀을 대조한다.<br>가동 때문에 미룬 건의 사유·기한·재검토일은 메일과 수첩에만 남는다.<br>이 문제는 <strong>가설</strong>이다: 인터뷰 5건은 AI가 연기한 가상 인터뷰였고, 실제 사람 메모는 1명뿐이다.<br>(<a href="https://github.com/sf-patch-team/smart-factory/blob/main/docs/01-prd.md" rel="noopener">docs/01-prd.md</a>)</dd>
+<dt>해결 발상</dt><dd>실제 장비에 패치를 실행하지 않고, 호환성과 해당 여부는 사람이 확인하게 하며, 결정과 근거를 이력으로 남기는 데만 집중한다.<br>시험 모드는 폐기하고 운영 DB 확인과 Vitest로 대체하기로 팀이 합의했다(10-28, docs/plan.md).</dd>
 <dt>솔루션</dt><dd>자산·위험 항목 화면, 요청 → 승인 → 처리 → 검증 → 완료 이력, 호환 근거 표, KEV·EPSS 일일 수집, 제조사 문서에서 규칙 후보를 뽑는 AI와 관리자 승인.</dd>
 <dt>증거</dt><dd>
 <table>
-<tr><th>코드 리뷰</th><td>팀원 PR에서 <code>npm test</code> 502개를 직접 돌려 통과를 확인하고 4건을 지적(<code>aria-label</code>이 일반 <code>span</code>에서 지원되지 않는 접근성 문제 등). 이어 내가 #85에서 수정. (<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">PR #83</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>)</td></tr>
-<tr><th>QA</th><td>사람 3명이 나눈 운영 주소 QA 29항목이 수정 전 Pass 23·Fail 3·No Run 3에서 Pass 29·Fail 0이 됨. <em>팀 합산.</em> (docs/04-test-report.md)</td></tr>
+<tr><th>코드 리뷰</th><td>팀원 PR에서 <code>npm test</code> <span class="num">502개</span>를 직접 돌려 통과를 확인하고 4건을 지적(<code>aria-label</code>이 일반 <code>span</code>에서 지원되지 않는 접근성 문제 등). 이어 내가 #85에서 수정. (<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">PR #83</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>)</td></tr>
+<tr><th>QA</th><td>사람 3명이 나눈 운영 주소 QA 29항목이 수정 전 Pass 23·Fail 3·No Run 3에서 Pass 29·Fail 0이 됨.<br><em>팀 합산.</em> (docs/04-test-report.md)</td></tr>
 <tr><th>규모</th><td>팀 테스트 509개 통과 <em>(팀 합산, 내 몫 아님)</em>. 내 PR 31개 중 27개 병합, 커밋 29/135.</td></tr>
 </table></dd>
 <dt>역할</dt><dd>
@@ -282,12 +334,13 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <article class="block" id="b-facility" style="--c:var(--b5)">
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-facility"><span class="no">5 / 7</span><span class="nm">Facility</span><span class="sub">예측이 기준선과 같아서 과제를 바꿈</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-facility"><div class="inner"><div class="pad">
+<p class="hsub">예측이 기준선과 같아서 과제를 바꿈</p>
 <p class="tldr"><strong>한 줄 요약</strong> 7일 예측이 기준선과 같다는 것을 확인하고 과제를 바꿨습니다. 같은 분할에서 AP 0.116 → 0.178 → 0.298(합성 데이터).</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.09.17~10.07</span><span class="tag">Dash · scikit-learn · pytest</span></p>
 <dl>
-<dt>문제의식</dt><dd>합성 설비 데이터(기계 10대 × 부품 20종 × 1,095일)에서 처음 목표는 "부품이 7일 안에 고장 표시될 확률"이었다. 같은 분할로 비교하니 기계×부품 과거 비율 기준선(AP 0.611)과 로지스틱 회귀(0.613)가 거의 같았다.</dd>
-<dt>해결 발상</dt><dd>기준선과 같다는 것을 확인한 뒤 주 과제를 "기계 단위로 당일 센서를 보고 고위험일인지 판별"로 바꿨다. 이 과제는 사전 예측이 아니다. 같은 분할에서 검증 AP가 가장 높은 모델은 LR이었다(화면 "선택" 열).</dd>
+<dt>문제의식</dt><dd>합성 설비 데이터(기계 10대 × 부품 20종 × 1,095일)에서 처음 목표는 "부품이 7일 안에 고장 표시될 확률"이었다.<br>같은 분할로 비교하니 기계×부품 과거 비율 기준선(AP 0.611)과 로지스틱 회귀(0.613)가 거의 같았다.</dd>
+<dt>해결 발상</dt><dd>기준선과 같다는 것을 확인한 뒤 주 과제를 "기계 단위로 당일 센서를 보고 고위험일인지 판별"로 바꿨다.<br>이 과제는 사전 예측이 아니다.<br>같은 분할에서 검증 AP가 가장 높은 모델은 LR이었다(화면 "선택" 열).</dd>
 <dt>솔루션</dt><dd>현황·기계 상세·모델 비교·데이터 4개 화면, 판정 임계값 슬라이더 재계산, PDF·Excel 내보내기. 모델 비교는 기준선 A·B와 같은 분할로 다시 구성.</dd>
 <dt>증거</dt><dd>
 <table>
@@ -311,9 +364,10 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <article class="block" id="b-onetry" style="--c:var(--b6)">
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-onetry"><span class="no">6 / 7</span><span class="nm">OneTryEsEn</span><span class="sub">영어·스페인어·한국어 한 줄 사전 (2026.10.07, 개인)</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-onetry"><div class="inner"><div class="pad">
+<p class="hsub">영어·스페인어·한국어 한 줄 사전 (2026.10.07, 개인)</p>
 <p class="tldr"><strong>한 줄 요약</strong> 하루 만에 만든 개인 프로젝트. 테스트 46개 통과, 번역 엔진은 점수 대신 실측으로 교체했습니다.</p>
 
-<p>한 번 입력하면 세 언어 뜻과 문장 요소 대응을 보여주는 로컬 웹 도구. 사전 교차검증("사전 확인됨/찾지 못함")과 환각 방지(대응 조각이 실제 문장의 부분 문자열일 때만 인정)를 넣었다. 테스트 <strong>46개</strong>가 Python 3.9·3.12에서 통과. 개발은 하루, 배포 주소 없음, 시간 절감은 측정하지 않았다. <a href="https://github.com/sikomar00/OneTryEsEn" rel="noopener">저장소</a> · <a href="https://github.com/sikomar00/OneTryEsEn/actions/runs/37701475295" rel="noopener">CI 실행</a></p>
+<p>한 번 입력하면 세 언어 뜻과 문장 요소 대응을 보여주는 로컬 웹 도구. 사전 교차검증("사전 확인됨/찾지 못함")과 환각 방지(대응 조각이 실제 문장의 부분 문자열일 때만 인정)를 넣었다.<br>테스트 <span class="num">46개</span>가 Python 3.9·3.12에서 통과. 개발은 하루, 배포 주소 없음, 시간 절감은 측정하지 않았다.<br><a href="https://github.com/sikomar00/OneTryEsEn" rel="noopener">저장소</a> · <a href="https://github.com/sikomar00/OneTryEsEn/actions/runs/37701475295" rel="noopener">CI 실행</a></p>
 <figure><img src="assets/onetry-home.png" width="2560" height="1800" loading="lazy" alt="OneTryEsEn 첫 화면. 픽셀 아트 밤하늘 배경에 '한 줄 사전' 제목과 검색창, 입력 예시 agua·안녕·I love learning new languages가 보인다."><figcaption>첫 화면. 저장소 <code>docs/home.png</code>.</figcaption></figure>
 
 </div></div></div>
@@ -321,13 +375,15 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <article class="block" id="b-himedi" style="--c:var(--b7)">
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-himedi"><span class="no">7 / 7</span><span class="nm">HiMedi</span><span class="sub">초등학생용 AR 명상 앱 (2023.10~11, 5인 팀)</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-himedi"><div class="inner"><div class="pad">
+<p class="hsub">초등학생용 AR 명상 앱 (2023.10~11, 5인 팀)</p>
 <p class="tldr"><strong>한 줄 요약</strong> 초등학생용 AR 명상 앱, 팀 5명(저는 앱 UI·이미지 인식 담당). 우수상(프로젝트 README 기재).</p>
 
-<p>가만히 앉아 호흡에 집중하기 어려운 아이를 위해 색칠·숫자 카운팅·마이크에 반응하는 촛불을 AR 상호작용으로 만든 앱. 저는 앱 전체 UI, 이미지 타겟 인식과 페이지별 콘텐츠 호출을 맡았다. <span class="mute">출처: 프로젝트 README(자기 기재). 2023 XR 디바이스 콘텐츠 메이커톤 우수상 기재, 외부 증빙은 없음. 측정 숫자는 없음.</span></p>
+<p>가만히 앉아 호흡에 집중하기 어려운 아이를 위해 색칠·숫자 카운팅·마이크에 반응하는 촛불을 AR 상호작용으로 만든 앱. 저는 앱 전체 UI, 이미지 타겟 인식과 페이지별 콘텐츠 호출을 맡았다.<br><span class="mute">출처: 프로젝트 README(자기 기재). 2023 XR 디바이스 콘텐츠 메이커톤 우수상 기재, 외부 증빙은 없음.<br>측정 숫자는 없음.</span></p>
 <p><a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a> · <a href="https://youtu.be/f85FlpePHr0" rel="noopener">메인 기능 시연 영상</a> · <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">초등학생 대상 시연</a></p>
 
 </div></div></div>
 </article>
+</div></div></div>
 </section>
 
 <section class="end" aria-labelledby="shelf-h">
@@ -404,6 +460,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
     else if(!down&&active>0&&top(active)>=Math.min(vh*.3,top(active)+y-8))setActive(active-1);
   }
   function onScroll(){
+    if(hm){if(!raf)raf=requestAnimationFrame(hRender);return}
     if(busy||all)return;
     var y=window.scrollY;
     if(Math.abs(y-lastY)<3)return; // 접힘·펼침 때 생기는 미세한 위치 변화는 방향으로 읽지 않는다
@@ -415,18 +472,102 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
   else{
     window.addEventListener('scroll',onScroll,{passive:true});
     blocks.forEach(function(b,i){b.querySelector('.cover button').addEventListener('click',function(){
-      if(all)mark(i,!b.classList.contains('open'));
+      if(hm)window.scrollTo({top:wrapTop+seg[i].start+1,behavior:'smooth'});
+      else if(all)mark(i,!b.classList.contains('open'));
       else if(i!==active)setActive(i,true);
     })});
     // 스크롤로 자동 펼침이 불편한 사람을 위해: 모두 펼치기 ↔ 한 권씩
     var btn=document.getElementById('openall');
     btn.addEventListener('click',function(){
       if(busy)return;
+      var wasH=hm,focus=hm?hfocus:active;
       all=!all;
       btn.setAttribute('aria-pressed',String(all));
       btn.textContent=all?'한 권씩 보기':'모두 펼쳐 보기';
-      blocks.forEach(function(b,i){mark(i,all||i===active)});
+      active=focus;
+      blocks.forEach(function(b,i){mark(i,all||i===active);b.classList.toggle('anchor',i===active)});
+      hSync();
+      if(wasH&&!hm)blocks[focus].scrollIntoView({block:'start'});
+      else if(!wasH&&hm)window.scrollTo(0,wrapTop+seg[focus].start+1);
     });
+  }
+
+  // ── 가로 모드: 세로 스크롤 양을 가로 이동과 펼침으로 바꾼다 ──
+  // 화면은 맨 위에 고정(sticky)되고, 스크롤 위치 하나로 모든 상태(펼친 책, 카드 안 내용 위치, 가로 위치)를 계산한다.
+  // 휠 이벤트를 가로채지 않으므로 스크롤 막대·키보드·터치가 그대로 동작한다.
+  var de=document.documentElement,wrap=document.querySelector('.hwrap'),track=document.querySelector('.htrack');
+  var pads=blocks.map(function(b){return b.querySelector('.pad')});
+  var hm=false,seg=[],total=0,wrapTop=0,hfocus=0,raf=0,rq=0,SPINE=64,GAP=12,wopen=800;
+  var mq=window.matchMedia('(min-width: 900px)');
+  function hWanted(){return !calm&&!all&&mq.matches&&window.innerHeight>=480}
+  function ease(t){return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2}
+  function hMeasure(){
+    var vw=de.clientWidth,vh=window.innerHeight,cardH=vh-56,slide=Math.round(vh*.6),dwell=Math.round(vh*.3),pos=0;
+    wopen=Math.max(560,Math.min(880,vw-200));
+    de.style.setProperty('--padw',(wopen-SPINE)+'px');
+    seg=blocks.map(function(b,i){
+      var ov=Math.max(0,pads[i].offsetHeight-cardH),read=Math.max(ov,dwell),s={start:pos,ov:ov,read:read,slide:i<n-1?slide:0};
+      pos+=read+s.slide;return s;
+    });
+    total=pos;
+    wrap.style.height=(vh+total)+'px';
+    wrapTop=wrap.getBoundingClientRect().top+window.scrollY;
+  }
+  function hRender(){
+    raf=0;
+    var vw=de.clientWidth,p=Math.max(0,Math.min(total,window.scrollY-wrapTop)),i=0,k;
+    for(k=0;k<n;k++){if(p>=seg[k].start)i=k}
+    var s=seg[i],local=p-s.start,t=0,w=[],ty=[];
+    for(k=0;k<n;k++){w[k]=SPINE;ty[k]=0}
+    if(local<=s.read){w[i]=wopen;ty[i]=-Math.min(local,s.ov)}
+    else{
+      t=ease(Math.min(1,(local-s.read)/s.slide));
+      w[i]=SPINE+(wopen-SPINE)*(1-t);w[i+1]=SPINE+(wopen-SPINE)*t;ty[i]=-s.ov;
+    }
+    var left=0,c=[];
+    for(k=0;k<n;k++){c[k]=left+w[k]/2;left+=w[k]+GAP}
+    var focus=t>0?c[i]+(c[i+1]-c[i])*t:c[i];
+    track.style.transform='translate3d('+Math.round(vw/2-focus)+'px,0,0)';
+    for(k=0;k<n;k++){blocks[k].style.width=Math.round(w[k])+'px';pads[k].style.transform='translate3d(0,'+Math.round(ty[k])+'px,0)'}
+    var f=t>.5?i+1:i;
+    if(f!==hfocus||!blocks[f].dataset.h){
+      hfocus=f;
+      blocks.forEach(function(b,j){
+        b.dataset.h='1';
+        b.querySelector('.body').inert=j!==f; // 접힌 책 안의 링크가 Tab으로 잡히지 않게
+        b.querySelector('.cover button').setAttribute('aria-expanded',String(j===f));
+      });
+    }
+  }
+  function hEnter(){
+    if(hm)return;
+    hm=true;de.classList.add('hmode');
+    blocks.forEach(function(b){b.classList.remove('open','anchor','snap');delete b.dataset.h});
+    hMeasure();hRender();
+  }
+  function hExit(){
+    if(!hm)return;
+    hm=false;de.classList.remove('hmode');
+    wrap.style.height='';track.style.transform='';
+    active=hfocus;
+    blocks.forEach(function(b,i){
+      b.style.width='';pads[i].style.transform='';b.querySelector('.body').inert=false;delete b.dataset.h;
+      mark(i,all||i===active);b.classList.toggle('anchor',i===active);
+    });
+  }
+  function hSync(){
+    if(hWanted()){if(hm){hMeasure();hRender()}else hEnter()}
+    else hExit();
+  }
+  if(!calm){
+    mq.addEventListener('change',hSync);
+    window.addEventListener('resize',function(){clearTimeout(rq);rq=setTimeout(hSync,120)});
+    window.addEventListener('load',function(){if(hm){hMeasure();hRender()}});
+    if(window.ResizeObserver){
+      var ro=new ResizeObserver(function(){if(hm){clearTimeout(rq);rq=setTimeout(function(){hMeasure();hRender()},80)}});
+      pads.forEach(function(p){ro.observe(p)});
+    }
+    hSync();
   }
 
   // 밝게/어둡게: 기본은 기기 설정을 따르고, 고르면 기억한다
