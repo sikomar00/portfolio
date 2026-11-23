@@ -109,6 +109,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .pain strong{display:block;color:var(--accent)}
 .feat{margin:6px 0;padding-left:1.1em}
 .feat li{margin:8px 0}
+.learn{margin:0 0 8px;border-left:4px solid var(--accent);background:var(--bg);padding:10px 14px;border-radius:0 6px 6px 0;font-weight:600}
 figure.fit img{max-height:min(520px,68vh);width:auto;max-width:100%;object-fit:contain}
 .hsub{display:none;margin:12px 0 0;font-size:1.15rem;font-weight:700}
 /* 가로 모드(폭 900px 이상, 움직임 줄이기 아님): 세로 스크롤 양으로 책이 가로로 흘러가며 펼쳐진다 */
@@ -422,14 +423,56 @@ table{font-size:1rem}
 </div></div></div>
 </article>
 <article class="block" id="b-himedi" style="--c:var(--b7)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-himedi"><span class="no">7 / 7</span><span class="nm">HiMedi</span><span class="sub">초등학생용 AR 명상 앱 (2023.10~11, 5인 팀)</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-himedi"><span class="no">7 / 7</span><span class="nm">HiMedi</span><span class="sub">아이에게 명상이 지루한 이유를 전달 방식에서 찾아 AR 놀이로 바꾼 앱 (2023.10~11, 5인 팀)</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-himedi"><div class="inner"><div class="pad">
-<p class="hsub">초등학생용 AR 명상 앱 (2023.10~11, 5인 팀)</p>
-<p class="tldr"><strong>한 줄 요약</strong> 초등학생용 AR 명상 앱, 팀 5명(저는 앱 UI·이미지 인식 담당). 우수상(프로젝트 README 기재).</p>
-
-<p>가만히 앉아 호흡에 집중하기 어려운 아이를 위해 색칠·숫자 카운팅·마이크에 반응하는 촛불을 AR 상호작용으로 만든 앱. 저는 앱 전체 UI, 이미지 타겟 인식과 페이지별 콘텐츠 호출을 맡았다.<br><span class="mute">출처: 프로젝트 README(자기 기재). 2023 XR 디바이스 콘텐츠 메이커톤 우수상 기재, 외부 증빙은 없음.<br>측정 숫자는 없음.</span></p>
-<p><a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a> · <a href="https://youtu.be/f85FlpePHr0" rel="noopener">메인 기능 시연 영상</a> · <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">초등학생 대상 시연</a></p>
-
+<p class="hsub">아이에게 명상이 지루한 이유를 전달 방식에서 찾아 AR 놀이로 바꾼 앱 (2023.10~11, 5인 팀)</p>
+<p class="tldr"><strong>한 줄 요약</strong> "아이들에게 명상은 지루할 수밖에 없을까?"라는 질문에서 출발해 촛불·숫자 세기·만다라 명상을 AR 놀이로 바꾼 앱. 초등학교 시연을 거쳐 2023 XR 디바이스 콘텐츠 메이커톤 우수상(README 기재). 저는 앱 UI·이미지 인식·인터랙션 구조를 맡았습니다.</p><p class="mute"><span class="tag">팀 5인(기획 2 · 디자인 1 · 개발 2)</span><span class="tag">2023.10.01~11.24 (약 8주)</span><span class="tag">Unity · Vuforia · Android</span></p>
+<figure class="fit"><img src="assets/himedi-mandala.jpg" width="1150" height="590" loading="lazy" alt="HiMedi 앱 화면. 카메라로 명상북 페이지를 비추자 만다라 그래픽이 책 위에 겹쳐 보인다. 위쪽에 '책을 화면에 비춰주세요' 안내가 있다."><figcaption>AR 만다라 명상 화면. 카메라가 명상북 페이지를 인식하면 만다라가 그 위에 나타납니다. 출처: 팀이 올린 시연 영상(<a href="https://youtu.be/f85FlpePHr0" rel="noopener">YouTube</a>)의 한 장면.</figcaption></figure>
+<dl>
+<dt>문제의식</dt>
+<dd><strong>아이들에게 명상은 지루할 수밖에 없을까?</strong> XR 콘텐츠 공모전을 준비하며 계속 맴돌던 질문입니다.
+<ul class="pain">
+<li><strong>효과는 알려졌지만 지루하다</strong>명상은 집중력·정서 안정에 도움이 되지만, 아이가 가만히 앉아 호흡에만 집중하기는 쉽지 않다</li>
+<li><strong>제 경험</strong>명상 수업에서도 몰입하는 초반 몇 분 사이에 벗어나고 싶은 마음이 들었다</li>
+<li><strong>가설: 문제는 전달 방식</strong>기존 콘텐츠는 녹화된 안내를 그대로 따라가는 방식이다.<br>같은 공간에서 강사의 안내를 받고 사람들과 함께한 수업은 몰입이 어렵지 않았다</li>
+</ul>
+<span class="mute">첫 번째 칸은 프로젝트 README(<a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a>)의 문제 설명이고, 두 번째와 세 번째 칸은 제 수업 경험에서 나온 서술입니다.<br>기존 콘텐츠 전반을 조사한 것은 아닙니다.</span></dd>
+<dt>해결 발상</dt>
+<dd>수업에서 몰입이 쉬웠던 건 같은 공간에서 안내를 받고 사람들과 함께했기 때문이라고 보고, <strong>녹화된 안내를 따라가는 방식</strong> 대신 명상 기법 3가지를 화면 속 물체와 상호작용하는 AR로 바꿨습니다.<br>원칙은 <strong>몰입</strong>입니다.
+<table>
+<tr><th>명상 기법</th><th>AR 구현</th><th>몰입 장치</th></tr>
+<tr><td>촛불 바라보기</td><td>마이크 입력에 반응해 촛불이 흔들리거나 꺼진다</td><td>일렁임을 따라가며 호흡이 조절된다</td></tr>
+<tr><td>숫자 세기</td><td>호흡에 맞춰 숫자가 차례로 나타난다(들숨·날숨 페이스 메이커)</td><td>숫자가 호흡 속도를 이끈다</td></tr>
+<tr><td>만다라 색칠</td><td>명상북 페이지를 비추면 만다라가 AR로 나타나고 색을 입힌다</td><td>제가 칠한 그대로 살아 움직이는 만다라(제 서술)</td></tr>
+</table>
+전용 교구인 <strong>AR 명상북</strong>(Vuforia 이미지 타겟)을 카메라로 비추면 페이지마다 다른 콘텐츠가 열립니다.</dd>
+<dt>솔루션</dt>
+<dd><ul class="feat">
+<li><strong>AR 색칠하기</strong> — 카메라가 명상북 페이지를 인식하면 3D 오브젝트 위에 실시간으로 색을 입힐 수 있습니다.</li>
+<li><strong>숫자 카운팅</strong> — 호흡에 맞춰 숫자가 순차적으로 등장하며 들숨·날숨 페이스 메이커 역할을 합니다.</li>
+<li><strong>촛불 일렁임</strong> — 마이크 입력에 반응해 촛불이 흔들리거나 꺼지는 인터랙션으로 호흡 조절을 시각적으로 유도합니다.</li>
+<li><strong>이미지 타겟 인식</strong> — Vuforia로 명상북 각 페이지를 인식하고 페이지별 콘텐츠를 불러옵니다.</li>
+</ul></dd>
+<dt>구현 결과와 증거</dt>
+<dd><table>
+<tr><th>시연</th><td>개발을 마치고 초등학교의 협조를 얻어 아이들 앞에서 시연했습니다.<br>학교 시연용이라고 적은 커밋이 남아 있습니다(<a href="https://github.com/sikomar00/HiMedi/commit/28cf644" rel="noopener">28cf644</a> <code>for simul in School</code> 11-02, <a href="https://github.com/sikomar00/HiMedi/commit/6d172d1" rel="noopener">6d172d1</a> <code>for school</code> 11-04). 시연 영상: <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">YouTube</a></td></tr>
+<tr><th>아이들의 반응</th><td>"화면에서 살아 움직이는 가상의 물체와 상호작용하며 진행한 명상이 재밌어서 그 순간 게임 생각이 안 났다"는 말을 들었습니다.<br><em>제 서술이며, 기록으로 남은 숫자는 없습니다.</em></td></tr>
+<tr><th>수상</th><td>2023 XR 디바이스 콘텐츠 메이커톤 <strong>우수상</strong>(정보통신산업진흥원, 2023.11). 프로젝트 README 기재이며 외부 증빙 링크는 없습니다.</td></tr>
+<tr><th>개발 기록</th><td>공개 저장소 main의 2023년 커밋 16개(10-31~11-11)가 모두 제 계정입니다.<br>숫자 이미지를 0~10 오브젝트로 만들기(<a href="https://github.com/sikomar00/HiMedi/commit/a6a3379" rel="noopener">a6a3379</a>), AR 장면의 배경음·타이머 효과음(<a href="https://github.com/sikomar00/HiMedi/commit/82be73a" rel="noopener">82be73a</a>), 계속하기 UI(<a href="https://github.com/sikomar00/HiMedi/commit/941831f" rel="noopener">941831f</a>), 타이머 설정(<a href="https://github.com/sikomar00/HiMedi/commit/d3c1064" rel="noopener">d3c1064</a>).</td></tr>
+<tr><th>측정</th><td>아이들의 몰입·집중이 얼마나 달라졌는지는 숫자로 측정하지 않았습니다.</td></tr>
+</table></dd>
+<dt>역할</dt>
+<dd><table>
+<tr><th>나</th><td>기획·개발 양쪽에 참여했고, 앱 전체 UI와 메인 콘텐츠, 이미지 타겟 인식과 페이지별 콘텐츠 호출, 메인 화면 인터랙션, 색칠·숫자 카운팅·촛불 일렁임의 상호작용 구조 설계를 맡았습니다(프로젝트 README 기재).</td></tr>
+<tr><th>Claude</th><td>2023년 개발 당시 커밋에 AI 공동 작성 표기가 없습니다(저장소 커밋 24개 모두 해당).</td></tr>
+<tr><th>팀</th><td>기획 2명, 디자인 1명, 다른 개발자 1명. 스토리보드와 발표 자료는 팀 산출물로 README에 올라 있습니다.</td></tr>
+</table></dd>
+<dt>배운 점</dt>
+<dd><blockquote class="learn">문제를 풀 때는 당연하게 받아들여지는 방식부터 의심하고, 사용자 입장에서 출발해야 한다.<br>기술을 적용하는 것 자체보다, 기술이 사용자의 경험을 어떻게 바꿀 수 있는지를 고민하는 것이 중요하다.</blockquote>
+이후 작업에서도 같은 원칙을 쓰려고 했습니다(예: TechRadar의 쓰는 사람 입장 점검, <a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>).</dd>
+</dl>
+<p class="limit">한계: 아이들의 몰입·집중 변화는 측정하지 않았고, 시연 반응은 관찰 수준입니다.<br>시연에 참여한 인원과 조건은 기록이 없습니다.<br>수상은 README 기재이고 외부 증빙이 없습니다.<br>저장소에는 외부 에셋이 섞여 있어 코드량으로 제 몫을 증명할 수 없고, 커밋 메시지가 짧아 작업 내용을 알기 어렵습니다.</p>
+<p><a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a> · <a href="https://youtu.be/f85FlpePHr0" rel="noopener">메인 기능 시연</a> · <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">초등학생 대상 시연</a></p>
 </div></div></div>
 </article>
 </div></div></div>
