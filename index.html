@@ -177,10 +177,12 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>기술 항목을 누르면 상세가 나온다</strong>
 <p><em>내가 한 말</em> "청사진 아래 기술 항목 누르면 상세 패널 나타나게 해 줘. 지금은 기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어"</p>
 <p><em>결과</em> 기술 이름을 누르거나 Enter를 치면 오른쪽 서랍(휴대폰은 창)에 이름·판에 있는지·등급·갈래·하는 일과 개요·관계·검증·이력 탭이 열립니다. 판에 아직 없는 기술도 열립니다.</p>
+<figure><img src="assets/techradar-drawer.jpg" width="556" height="392" loading="lazy" alt="TechRadar 청사진의 기술 상세 창. @playwright/mcp의 이름, 보안 찾지 못함 칩, 갈래와 하는 일, 개요·관계·검증·이력 탭이 보인다."><figcaption>PR #231의 결과. 운영 주소의 청사진(로그인 전)에서 2026-11-23 캡처. 화면 폭이 좁으면 서랍이 창으로 열립니다.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/231" rel="noopener">PR #231</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>변경 이력을 읽기 쉬운 표로</strong>
 <p><em>내가 한 말</em> "변경 이력 그냥 줄글 말고 테이블로 컬럼마다 정리, 가독성 좋게"</p>
 <p><em>결과</em> 번호·시각·종류 칩(더하기·빼기·이름·연결·옮김 등)·내용·바로 가기 열이 있는 표. 최근 것부터, 머리 줄 고정, 폰에서는 시각 칸을 숨깁니다.</p>
+<figure><img src="assets/techradar-history.jpg" width="642" height="152" loading="lazy" alt="변경 이력 표. 번호·시각·종류 칩(더하기, 바꿈)·내용·바로 가기 열이 있고 최근 것이 위에 있다."><figcaption>PR #233의 결과. 운영 주소의 청사진(로그인 전)에서 단계 3개를 추가한 뒤 2026-11-23 캡처.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>평소엔 클릭만, 스페이스를 누르면 이동</strong>
 <p><em>내가 한 말</em> "청사진에서 스페이스바를 눌러야 잡고 이동하는 모드로. 평상시엔 클릭만"</p>
@@ -197,6 +199,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 <li><span class="proj">TechRadar 지도</span><span class="proj">본인 진술 + PR에 기능 기록</span><strong>속성 값을 색 칩으로 구분</strong>
 <p><em>내가 한 말</em> 속성 값을 칩으로 구분해 한눈에 보이게 하자고 했습니다.</p>
 <p><em>결과</em> 사이드 패널의 속성이 노션식 색 칩(9색)으로 나옵니다.</p>
+<figure><img src="assets/techradar-chips.jpg" width="646" height="490" loading="lazy" alt="TechRadar 지도에서 @playwright/mcp를 고른 모습. 오른쪽 패널에 등급·종류·갈래·하는 일·만든 곳이 색 칩으로 나온다."><figcaption>PR #216의 결과. 운영 주소의 지도(로그인 전)에서 2026-11-23 캡처. 위쪽의 "수집 오류 2"는 캡처 시점의 실제 상태입니다.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/216" rel="noopener">PR #216</a></p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술 + PR에 기능 기록</span><strong>가독성을 위해 섹션과 탭으로 나누기</strong>
 <p><em>내가 한 말</em> 정보가 많아지니 섹션을 두어 나누자고 했습니다.</p>
@@ -310,7 +313,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 </table></dd>
 </dl>
 <figure><img src="assets/facility-model.png" width="1366" height="768" loading="lazy" alt="설비 대시보드 화면 3 모델·예측. 기계 고위험일 판별 과제의 모델 비교표에서 기준 A, 기준 B, 로지스틱 회귀, 랜덤 포레스트, HGB의 평균정밀도와 ROC-AUC가 나란히 보인다."><figcaption>화면 ③ 모델·예측. 합성 데이터. 출처: 저장소 <code>docs/images</code>.</figcaption></figure>
-<p class="limit">모든 데이터는 합성입니다. 배포 주소는 없고 로컬 실행입니다. 저장소: <a href="https://github.com/sikomar00/Facility-Predictive-Maintenance-Dashboard" rel="noopener">sikomar00/Facility-Predictive-Maintenance-Dashboard</a></p>
+<figure><img src="assets/facility-overview.png" width="1366" height="768" loading="lazy" alt="설비 대시보드 화면 1 현황. 고위험일·고위험 비율 요약 숫자, 점검 우선순위 표, 기계별 상태와 스파크라인이 보인다."><figcaption>화면 ① 현황. 합성 데이터. 출처: 저장소 <code>docs/images</code>.</figcaption></figure><p class="limit">모든 데이터는 합성입니다. 배포 주소는 없고 로컬 실행입니다. 저장소: <a href="https://github.com/sikomar00/Facility-Predictive-Maintenance-Dashboard" rel="noopener">sikomar00/Facility-Predictive-Maintenance-Dashboard</a></p>
 
 </div></div></div>
 </article>
