@@ -10,13 +10,15 @@
 
 5개 프로젝트의 여정과 증거입니다.
 
-| 프로젝트 | 한 줄 | 형태 |
-|---|---|---|
-| TechRadar | 깔아 둔 AI 도구가 안전한지 한눈에 보는 서비스 | 팀 3인 · 2026.11 |
-| smart-factory | 패치 조치의 근거를 한곳에 남기는 앱 | 팀 3인 · 2026.10 |
-| 설비 예측 정비 대시보드 | 7일 예측이 기준선과 같아서 과제를 바꿈 | 팀 3인 · 2026.09~10 |
-| OneTryEsEn | 영어를 다리 삼아 스페인어를 배우는 한 줄 사전 | 개인 · 2026.10 |
-| HiMedi | 아이에게 지루한 명상을 AR 놀이로 바꾼 앱 | 팀 5인 · 2023 |
+| 프로젝트 | 한 줄 | 형태 | 직접 써 보기 |
+|---|---|---|---|
+| TechRadar | 깔아 둔 AI 도구가 안전한지 한눈에 보는 서비스 | 팀 3인 · 2026.11 | [techradar-theta.vercel.app](https://techradar-theta.vercel.app) |
+| smart-factory | 패치 조치의 근거를 한곳에 남기는 앱 | 팀 3인 · 2026.10 | [patchfactory.vercel.app](https://patchfactory.vercel.app) |
+| 설비 예측 정비 대시보드 | 7일 예측이 기준선과 같아서 과제를 바꿈 | 팀 3인 · 2026.09~10 | [fpm-dashboard-three.vercel.app](https://fpm-dashboard-three.vercel.app) |
+| OneTryEsEn | 영어를 다리 삼아 스페인어를 배우는 한 줄 사전 | 개인 · 2026.10 | [onetryesen.vercel.app](https://onetryesen.vercel.app) |
+| HiMedi | 아이에게 지루한 명상을 AR 놀이로 바꾼 앱 | 팀 5인 · 2023 | Unity AR 앱이라 [시연 영상](https://youtu.be/f85FlpePHr0) |
+
+모든 데모는 로그인이나 가입 없이 바로 열립니다. 로그인이 필요한 두 서비스는 로그인 화면에 체험 버튼이 있습니다.
 
 ## 읽는 법
 
@@ -57,6 +59,15 @@
 ## 배포
 
 `main`에 push하면 Vercel이 자동으로 배포합니다.
+
+데모까지 모두 무료 플랜으로 돌립니다(Vercel 프로젝트 5개, Supabase 프로젝트 2개).
+
+| 데모 | 코드 | 서버 | DB | 비고 |
+|---|---|---|---|---|
+| TechRadar | 개인 사본 [techradar-archive](https://github.com/sikomar00/techradar-archive)의 `portfolio-demo` 브랜치 | Vercel (Next.js) | Supabase | 팀 키가 회수되어 AI를 Gemini 무료 API로 교체. "둘러보기"는 방문자별 익명 계정, 체험 관리자는 쓰기 동작이 서버에서 막힘 |
+| smart-factory | 비공개 사본의 `portfolio-demo` 브랜치(팀원 이메일이 든 백업 때문에 비공개) | Vercel (Next.js) | Supabase | 팀 백업 데이터를 그대로 복원하고 이메일만 가림. 매일 04:00(KST)에 백업 상태로 되돌림. AI·일일 수집은 끔 |
+| 설비 대시보드 | [저장소](https://github.com/sikomar00/Facility-Predictive-Maintenance-Dashboard) `main` | Vercel (Python, Dash) | 없음(CSV·JSON) | |
+| OneTryEsEn | [저장소](https://github.com/sikomar00/OneTryEsEn) `main` | Vercel (Python) | 없음 | NVIDIA 무료 API, IP당 분당 16회 제한 |
 
 ## 아직 확인하지 못한 것
 

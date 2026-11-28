@@ -33,6 +33,7 @@ a:focus-visible{outline:3px solid var(--accent)}
 <li><b>문제</b> 기술을 하나씩 깔다 보니 무엇을 깔았는지·안전한지 볼 곳이 없음(팀 밖 인터뷰 2건, 5명).</li>
 <li><b>내가 한 일</b> 영역 A(저장소 읽기·보안 등급·기술 지도·청사진)의 방향 지시와 검수. 구현은 Claude. 합친 PR 199개 중 111개가 내 계정(11-21 기준).</li>
 <li><b>결과</b> 채점 정답 사례 12/12, 경계 사례 44개에서 놓침 0(실수집 8개 외 가상 사례). 첫 화면 로드 중앙값 4.3초→1.09초(한 PC 실측). 비로그인 호출이 가능하던 DB 함수 2개의 권한을 좁힘.</li>
+<li><b>써 보기</b> <a href="https://techradar-theta.vercel.app" rel="noopener">techradar-theta.vercel.app</a> (로그인 화면의 "둘러보기". 팀 종료 뒤 개인 사본에서 AI를 Gemini로 바꿔 운영)</li>
 </ul>
 
 <h3>smart-factory — 패치 조치 근거 관리 앱 <span class="mute">(3인 팀, 2026.10.22~10.29)</span></h3>
@@ -40,6 +41,7 @@ a:focus-visible{outline:3px solid var(--accent)}
 <li><b>문제</b> 취약점 조치의 버전·사유·기한이 메일과 엑셀에 흩어짐(가설, 가상 인터뷰 기반).</li>
 <li><b>내가 한 일</b> 요청자·관리자 화면 일부, 로그인 만료 후 작성 내용 복구, 호환 근거 표시. 팀원 PR의 테스트 502개를 직접 돌려 4건 지적 후 직접 수정(PR #83, #85). PR 31개 중 27개 병합.</li>
 <li><b>결과</b> 팀 QA 29항목 Pass 23→29, Fail 3→0(팀 합산). 테스트 509개 통과(팀 합산).</li>
+<li><b>써 보기</b> <a href="https://patchfactory.vercel.app" rel="noopener">patchfactory.vercel.app</a> (팀 데이터 백업을 되살린 체험판, 역할별 체험 버튼, 매일 초기화)</li>
 </ul>
 
 <h3>설비 예측 정비 대시보드 <span class="mute">(3인 팀, 2026.09.17~10.07)</span></h3>
@@ -47,6 +49,7 @@ a:focus-visible{outline:3px solid var(--accent)}
 <li><b>문제</b> 7일 내 고장 예측이 기준선과 같음(AP 0.613 vs 0.611, 합성 데이터).</li>
 <li><b>내가 한 일</b> 과제를 "기계 단위 당일 고위험일 판별"로 바꾼 뒤 모델 비교를 기준선 A·B와 같은 분할로 재구성. 대시보드 화면·데이터 연동, 접근성 보완.</li>
 <li><b>결과</b> AP 기준선 A 0.116→B 0.178→LR 0.298. axe 접근성 위반 0건(4개 화면). 사전 예측은 아니며 현장 성능이 아님.</li>
+<li><b>써 보기</b> <a href="https://fpm-dashboard-three.vercel.app" rel="noopener">fpm-dashboard-three.vercel.app</a></li>
 </ul>
 
 <h2>쓰는 사람 입장에서 낸 아이디어 (구현은 Claude)</h2>
@@ -57,7 +60,7 @@ a:focus-visible{outline:3px solid var(--accent)}
 
 <h2>그 밖의 프로젝트</h2>
 <ul>
-<li><b>OneTryEsEn</b>(개인, 2026.10.07) 스페인어를 영어와 대조해 배울 때의 불편(사전 두 개, 문장 구조 비교, 번역 검증)을 입력 한 번으로 풀려고 만든 한 줄 사전. 번역 엔진을 신뢰도 점수 대신 실측으로 교체, 테스트 46개 통과(CI). 구현은 Claude.</li>
+<li><b>OneTryEsEn</b>(개인, 2026.10.07) 스페인어를 영어와 대조해 배울 때의 불편(사전 두 개, 문장 구조 비교, 번역 검증)을 입력 한 번으로 풀려고 만든 한 줄 사전. 번역 엔진을 신뢰도 점수 대신 실측으로 교체, 테스트 46개 통과(CI). 구현은 Claude. 써 보기: <a href="https://onetryesen.vercel.app" rel="noopener">onetryesen.vercel.app</a></li>
 <li><b>HiMedi</b>(5인 팀, 2023.10~11) "아이들에게 명상은 지루할 수밖에 없을까?"라는 질문에서 출발해 촛불·숫자 세기·만다라 명상을 AR 놀이로 바꾼 앱. 앱 UI·이미지 타겟 인식·인터랙션 구조 담당. 초등학교 시연, 2023 XR 디바이스 콘텐츠 메이커톤 우수상(프로젝트 README 기재).</li>
 </ul>
 
