@@ -1,3 +1,6 @@
 # 내부 검수용·로컬 설정은 올리지 않는다
 evidence.md
 .claude/
+
+# 전화번호가 든 제출용 PDF는 올리지 않는다
+private/

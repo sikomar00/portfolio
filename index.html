@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김영식 포트폴리오</title>
-<meta name="description" content="AI와 함께 만들며 문제를 정하고 검증한 5개 프로젝트의 여정과 증거">
+<meta name="description" content="반복 업무를 직접 자동화하고, AI로 시제품을 만들어 검증하는 AX 기획자 김영식의 포트폴리오">
 <style>
 :root{--bg:#f6f2ea;--fg:#26241f;--mute:#5f5b52;--line:#ddd7c9;--card:#fffcf5;--accent:#0b5c4a;--warn:#8a4b00;--warnbg:#fbeed6}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#272c34;--fg:#e9e5da;--mute:#b0b4ba;--line:#3d444f;--card:#2f353e;--accent:#80d9c0;--warn:#ffc98f;--warnbg:#3a3226;--b1:#4b4b46}}
@@ -174,7 +174,7 @@ table{font-size:1rem}
 .pad dl dd{margin:6px 0 0}
 </style>
 <meta property="og:title" content="김영식 포트폴리오">
-<meta property="og:description" content="문제 정리·요청·검수를 맡고 AI와 함께 만든 5개 프로젝트의 여정과 증거">
+<meta property="og:description" content="반복 업무를 직접 자동화하고, AI로 시제품을 만들어 검증하는 AX 기획자 김영식의 포트폴리오">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='6' width='6' height='22' fill='%231d5873'/%3E%3Crect x='12' y='3' width='6' height='25' fill='%23a3391f'/%3E%3Crect x='20' y='8' width='6' height='20' fill='%232a6139'/%3E%3C/svg%3E">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
@@ -183,7 +183,8 @@ table{font-size:1rem}
 <main>
 <header>
   <h1>김영식</h1>
-  <p class="lead">문제를 정리하고, 필요한 기능을 말로 요청하고, 직접 돌려 보며 승인하는 사람. 구현은 AI(Claude)와 함께 합니다.</p>
+  <p class="lead">현업의 반복 업무를 직접 자동화하고, AI로 시제품까지 만들어 검증하는 <strong>AX 기획자</strong>입니다.</p>
+  <p class="mute">구현은 Claude에게 지시해 만들고, 저는 문제 정의·범위 결정·검증을 맡습니다.</p>
   <p class="links"><a href="resume.html">이력서 보기</a><a href="https://github.com/sikomar00" rel="noopener">GitHub</a><a href="mailto:ys.doing1@gmail.com">ys.doing1@gmail.com</a></p>
   <nav class="demos" aria-labelledby="demos-h">
     <p class="demos-h" id="demos-h">바로 써 보기 <span>로그인·가입 없이 열립니다</span></p>
@@ -200,10 +201,17 @@ table{font-size:1rem}
 <section class="story" aria-label="여정과 작업 — 스크롤하면 책이 차례로 펼쳐집니다">
 <div class="hwrap"><div class="hstage"><div class="htrack">
 <article class="block open" id="b-intro" style="--c:var(--b1)">
-<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 7</span><span class="nm">나</span><span class="sub">문제를 정리하고, 말로 요청하고, 직접 돌려 보며 승인하는 사람</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 7</span><span class="nm">나</span><span class="sub">반복 업무를 자동화하고, AI로 만들어 검증하는 기획자</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-intro"><div class="inner"><div class="pad">
-<p class="hsub">문제를 정리하고, 말로 요청하고, 직접 돌려 보며 승인하는 사람</p>
+<p class="hsub">반복 업무를 자동화하고, AI로 만들어 검증하는 기획자</p>
 <p class="mute">공개 저장소 5개의 커밋·PR·문서를 근거로 썼습니다.<br>구현은 대부분 제가 지시하고 Claude가 작성했습니다.<br>아래 모든 주장에 출처를 붙였고, 역할은 <strong>나 / Claude / 팀</strong>으로 나눠 적었습니다.</p><p class="mute">용어: <strong>PR</strong> = 코드 변경을 제안하고 검토받는 기록 · <strong>QA</strong> = 내보내기 전 확인 · <strong>ADR</strong> = 결정 기록 · <strong>가상 사례</strong> = 실제 데이터가 아니라 만든 예시</p><div class="role">
+<h3>현업에서 직접 한 자동화</h3>
+<ul>
+<li><strong>정산 반영 30분 이상 → 5분 내외.</strong> 숙박 플랫폼(야놀자·여기어때) 주간 정산 데이터를 일일 매출 대시보드에 옮기던 일을 Google Apps Script로 자동화했습니다(㈜비앤드케이 행정팀, 2025.12~2026.02).</li>
+<li><strong>놓치기 쉬운 일정은 알림으로, 문의는 업무로.</strong> 유학생별 비자 만료·입출국 일정을 스프레드시트에서 Slack 알림으로 보내고, Slack 문의를 Asana 업무로 자동 등록했습니다(Zapier, 계명대 국제사업센터, 2021.08~2022.08).</li>
+</ul>
+<p class="mute">사내 업무라 공개 자료가 없는 본인 진술입니다. 처리 시간은 제가 직접 잰 값입니다.</p>
+</div><div class="role">
 <h3>제가 하는 일</h3>
 <ul>
 <li><strong>문제를 정리하고 범위를 정합니다.</strong> TechRadar 인터뷰 2건 정리(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>), smart-factory 기획 문서 충돌 정리(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">PR #8</a>).</li>
@@ -218,7 +226,17 @@ table{font-size:1rem}
 <li><strong>못 한 것은 못 했다고 적습니다.</strong> 제 PR 본문에는 "확인하지 못한 것" 항목을 둡니다(예: <a href="https://github.com/sf-patch-team/smart-factory/pull/67" rel="noopener">#67</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/75" rel="noopener">#75</a>).</li>
 <li><strong>팀이 같은 기준을 보게 문서를 맞춥니다.</strong> 기획 문서 충돌 정리(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">#8</a>), 인수인계, QA 표.</li>
 </ul>
-</div><div class="lens">
+</div>
+<h3>판단한 장면 — 막힌 곳과 푼 방법</h3>
+<table>
+<tr><th>막힌 곳</th><th>판단과 해결</th></tr>
+<tr><td>TechRadar: 취약점 DB가 404나 낯선 응답을 줄 때 "취약점 없음"으로 읽힘</td><td>수집 오류로 남기게 고침(PR #70). 이후 채점이 페이지 넘김 누락을 찾아(PR #172) 고침(PR #199).</td></tr>
+<tr><td>TechRadar: 가짜 DB로 한 테스트는 통과했는데 운영에서 적용 시나리오가 늘 실패</td><td>열 권한이 열린 칸보다 많은 값을 보내고 있었음(PR #153). 가짜 DB 테스트는 열 권한을 몰라서 통과했던 것.</td></tr>
+<tr><td>TechRadar: 배포 한도(하루 100회) 초과로 운영 정지</td><td>main만 배포하고 앱 파일이 바뀔 때만 모아 배포(ADR 0018, 0023).</td></tr>
+<tr><td>Facility: 7일 예측이 기준선과 같음</td><td>성과가 있는 것처럼 쓰지 않고 과제를 바꿈. 바꾼 뒤에도 "사전 예측이 아니다"를 README에 적음.</td></tr>
+<tr><td>OneTryEsEn: 번역 신뢰도 0.91인데 <code>안녕</code>이 <code>annyo</code>로 번역됨</td><td>점수를 믿지 않고 LLM으로 교체. 모델도 실측으로 골라 5~10초(기본)와 50~76초(대체)로 나눔.</td></tr>
+</table>
+<div class="lens">
 <h3>일하는 관점 세 가지</h3>
 <ol>
 <li><strong>문제의식</strong> — 쓰는 사람이 어디서 막히는지부터 봅니다.<br>TechRadar는 팀 밖 인터뷰 2건(5명)을 정리해 문제를 정의했고(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>), 만든 뒤에는 쓰는 사람 입장으로 점검해 고칠 목록을 확정하고 "전부 진행, 높음부터"라고 승인했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>).</li>
@@ -229,7 +247,10 @@ table{font-size:1rem}
 <h3>여정</h3>
 <p>HiMedi에는 측정 기록이 없었습니다. 이후 작업에서는 기준선과 같은 조건으로 비교하고, 채점과 실측을 남기고, 못 잰 것은 못 쟀다고 적기 시작했습니다.</p>
 <ol class="journey">
+  <li><strong>2021.08~2022.08 · 대학 국제사업센터</strong><br>유학생 행정의 반복 안내를 Zapier로 자동화.</li>
+  <li><strong>2023.09 · 크라임 캡쳐 TV</strong><br>10인 팀(AI·웹·기획) PM. 일정·이슈 관리와 팀 간 조율(<a href="https://github.com/crime-capture-tv/server" rel="noopener">GitHub</a>).</li>
   <li><strong>2023.10~11 · HiMedi</strong><br>아이용 AR 명상 앱. 팀 5명, 측정 기록은 없음.</li>
+  <li><strong>2025.12~2026.02 · 행정팀 총무</strong><br>정산 반영을 Apps Script로 자동화해 30분 이상 → 5분 내외.</li>
   <li><strong>2026.09~10 · Facility 대시보드</strong><br>7일 예측이 기준선과 같다는 걸 확인하고 과제를 바꿈.</li>
   <li><strong>2026.10.07 · OneTryEsEn</strong><br>번역 엔진을 점수가 아니라 실측으로 교체. 하루 작업.</li>
   <li><strong>2026.10 말 · smart-factory</strong><br>3인 팀. 남의 PR을 직접 돌려 리뷰하고, 지적한 것을 직접 고침.</li>
@@ -239,11 +260,11 @@ table{font-size:1rem}
 </div></div></div>
 </article>
 <article class="block" id="b-ux" style="--c:var(--b2)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-ux"><span class="no">2 / 7</span><span class="nm">아이디어 기록</span><span class="sub">내가 낸 아이디어와 구현된 결과, 막혔다 푼 것</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-ux"><span class="no">2 / 7</span><span class="nm">아이디어 기록</span><span class="sub">내가 낸 아이디어와 구현된 결과</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-ux"><div class="inner"><div class="pad">
-<p class="hsub">내가 낸 아이디어와 구현된 결과, 막혔다 푼 것</p>
+<p class="hsub">내가 낸 아이디어와 구현된 결과</p>
 <h3>내가 낸 아이디어와 그 결과</h3>
-<p class="mute">구현은 대부분 Claude가 했습니다.<br>여기에는 제가 먼저 말한 아이디어와, 그 결과 저장소에 남은 기능을 적었습니다.<br><strong>요청 문장이 PR에 그대로 남아 있는 것</strong>은 따옴표로 인용했고, 나머지는 기능·시험이 저장소에 있다는 것이 근거이며 누가 먼저 말했는지는 제 진술입니다(항목마다 표시).</p>
+<p class="mute">구현은 대부분 Claude가 했습니다.<br>여기에는 제가 먼저 말한 아이디어와, 그 결과 저장소에 남은 기능을 적었습니다.<br><strong>요청 문장이 PR에 그대로 남아 있는 것</strong>은 따옴표로 인용했고, 나머지는 기능·테스트가 저장소에 있다는 것이 근거이며 누가 먼저 말했는지는 제 진술입니다(항목마다 표시).</p>
 <ul class="fixes">
 <li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>기술 항목을 누르면 상세가 나온다</strong>
 <p class="quote"><em>내가 한 말</em> "청사진 아래 기술 항목 누르면 상세 패널 나타나게 해 줘. 지금은 기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어"</p>
@@ -259,9 +280,9 @@ table{font-size:1rem}
 <p class="quote"><em>내가 한 말</em> "청사진에서 스페이스바를 눌러야 잡고 이동하는 모드로. 평상시엔 클릭만"</p>
 <p class="res"><em>결과</em> 빈 곳을 끌어도 화면이 움직이지 않고(누르기·고르기·카드 끌기만), 스페이스를 누른 채 끌 때만 이동합니다. 손가락 끌기와 휠 확대는 그대로입니다. 로컬 1440px에서 동작을 확인했습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a></p></li>
-<li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술 + PR에 기능·시험</span><strong>Figma처럼 보조선과 위치 보정</strong>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술 + PR에 기능·테스트</span><strong>Figma처럼 보조선과 위치 보정</strong>
 <p class="quote"><em>내가 한 말</em> 청사진을 만들 때 Figma의 기능을 참고해 보조선과 위치 보정값을 두게 했습니다.</p>
-<p class="res"><em>결과</em> 카드를 끄는 동안 8px 격자에 맞추고, 다른 단계와 왼쪽·가운데·오른쪽(위·가운데·아래)이 맞으면 정렬 보조선을 보이고, 가까이 두면 붙을 자리를 미리 보여 줍니다.<br>위치 보정 함수에는 단위 시험이 있습니다.</p>
+<p class="res"><em>결과</em> 카드를 끄는 동안 8px 격자에 맞추고, 다른 단계와 왼쪽·가운데·오른쪽(위·가운데·아래)이 맞으면 정렬 보조선을 보이고, 가까이 두면 붙을 자리를 미리 보여 줍니다.<br>위치 보정 함수에는 단위 테스트가 있습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/commit/4e96c0e" rel="noopener">커밋 4e96c0e</a> (<a href="https://github.com/tempTechRadar/TechRadar/pull/204" rel="noopener">PR #204</a>)</p></li>
 <li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 "사용자" 반영으로 기록</span><strong>근처에 놓았다고 저절로 이어지지 않게</strong>
 <p class="quote"><em>내가 한 말</em> 단계를 다른 단계 근처에 놓으면 저절로 이어지는 것이 불편해서 끄게 했습니다.</p>
@@ -292,15 +313,6 @@ table{font-size:1rem}
 <li>화면에 그대로 보이던 UUID·마이크로초 시각을 이름·분 단위 시각으로(<a href="https://github.com/sf-patch-team/smart-factory/pull/67" rel="noopener">smart-factory PR #67</a>)</li>
 <li>읽기 실패가 "없음"처럼 보이던 곳에 "전부가 아닐 수 있어요" 안내(<a href="https://github.com/tempTechRadar/TechRadar/pull/94" rel="noopener">TechRadar PR #94</a>)</li>
 </ul>
-<h3>막힌 곳과 푼 방법</h3>
-<table>
-<tr><th>막힌 곳</th><th>푼 방법과 이유</th></tr>
-<tr><td>TechRadar: 취약점 DB가 404나 낯선 응답을 줄 때 "취약점 없음"으로 읽힘</td><td>수집 오류로 남기게 고침(PR #70). 이후 채점이 쪽 넘기기 누락을 찾아(PR #172) 고침(PR #199).</td></tr>
-<tr><td>TechRadar: 가짜 DB로 한 시험은 통과했는데 운영에서 적용 시나리오가 늘 실패</td><td>열 권한이 열린 칸보다 많은 값을 보내고 있었음(PR #153). 가짜 DB 시험은 열 권한을 몰라서 통과했던 것.</td></tr>
-<tr><td>TechRadar: 배포 한도(하루 100회) 초과로 운영 정지</td><td>main만 배포하고 앱 파일이 바뀔 때만 모아 배포(ADR 0018, 0023).</td></tr>
-<tr><td>Facility: 7일 예측이 기준선과 같음</td><td>성과가 있는 것처럼 쓰지 않고 과제를 바꿈. 바꾼 뒤에도 "사전 예측이 아니다"를 README에 적음.</td></tr>
-<tr><td>OneTryEsEn: 번역 신뢰도 0.91인데 <code>안녕</code>이 <code>annyo</code>로 번역됨</td><td>점수를 믿지 않고 LLM으로 교체. 모델도 실측으로 골라 5~10초(기본)와 50~76초(대체)로 나눔.</td></tr>
-</table>
 
 </div></div></div>
 </article>
@@ -329,7 +341,7 @@ table{font-size:1rem}
 </table></dd>
 </dl>
 <figure class="tall"><img src="assets/techradar-map.jpg" width="800" height="1176" loading="lazy" alt="TechRadar 기술 지도 화면. 기술 500개가 MCP, 스킬, 플러그인, 개발 도구, 개념으로 묶여 방사형으로 퍼져 있고, 위쪽에 오늘·이번 주·이번 달 새 기술 수가 보인다."><figcaption>기술 지도(영역 A). 2026-11-23 <a href="https://techradar-theta.vercel.app" rel="noopener">운영 주소</a>에서 캡처한 로그인 전 화면. 위쪽의 "수집 오류 2"는 캡처 시점의 실제 상태.</figcaption></figure>
-<p class="limit">링크 안내: 팀 저장소는 임시 조직 소유라 비공개로 바뀌면 링크가 끊길 수 있어, 핵심 숫자와 설명은 위에 옮겨 적었습니다. 팀 종료 뒤 Claude 키가 회수되어, 개인 사본 저장소에서 AI를 Gemini 무료 API로 바꿔 운영합니다.<br>로그인 화면의 "둘러보기"(방문자별 임시 계정)나 "관리자로 둘러보기"(운영을 바꾸는 동작은 막힘)로 바로 써 볼 수 있습니다.<br>커밋 수는 하루 수백 개로 몰려 있어 기여 크기로 쓰지 않습니다.<br>사용자 수·효과 측정은 없습니다.</p>
+<p class="limit">링크 안내: 팀 저장소는 임시 조직 소유라 비공개로 바뀌면 링크가 끊길 수 있어, 핵심 숫자와 설명은 위에 옮겨 적었습니다. 팀 종료 뒤 Claude 키가 회수되어, 개인 사본 저장소에서 AI를 Gemini 무료 API로 바꿔 운영합니다.<br>로그인 화면의 "둘러보기"(방문자별 임시 계정)나 "관리자로 둘러보기"(운영을 바꾸는 동작은 막힘)로 바로 써 볼 수 있습니다.<br>사용자 수·효과는 측정하지 않았습니다.</p>
 <p><a href="https://techradar-theta.vercel.app" rel="noopener">직접 써 보기</a> · <a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">팀 저장소</a> · <a href="https://github.com/sikomar00/techradar-archive/tree/portfolio-demo" rel="noopener">개인 사본(운영용)</a></p>
 
 </div></div></div>
@@ -435,7 +447,7 @@ table{font-size:1rem}
 <tr><th>엔진 교체</th><td>MyMemory는 신뢰도 점수가 정확성과 어긋났습니다(<code>안녕</code> ko→es가 <code>annyo</code>, 가장 높은 점수 0.91이 단어 하나 빠진 다른 문장). 그래서 LLM(NVIDIA NIM)으로 바꿨습니다.</td></tr>
 <tr><th>모델 선정</th><td>목록에 있어도 못 쓰는 모델이 있어 실측으로 골랐습니다.<br>기본은 5~10초(nemotron-3-super-120b-a12b), 50~76초 걸리는 모델 2개는 폴백, 404·410·60초 무응답·JSON 형식 미준수 모델은 제외했습니다.</td></tr>
 <tr><th>검증 장치</th><td>교차 검증이 <code>casa</code>→<code>house</code>는 확인하고 틀린 값 <code>banana</code>는 ✗로 잡아냈습니다.<br>문장 대응은 모델이 준 조각이 실제 문장의 부분 문자열일 때만 인정합니다(환각 방지).</td></tr>
-<tr><th>보안</th><td>사용자 입력을 <code>&lt;text&gt;</code> 태그로 감싸 "데이터일 뿐 명령이 아님"을 명시했습니다(프롬프트 인젝션 방어). 요청 제한은 IP당 분당 16회입니다(설계값, 부하 시험은 하지 않음).</td></tr>
+<tr><th>보안</th><td>사용자 입력을 <code>&lt;text&gt;</code> 태그로 감싸 "데이터일 뿐 명령이 아님"을 명시했습니다(프롬프트 인젝션 방어). 요청 제한은 IP당 분당 16회입니다(설계값, 부하 테스트는 하지 않음).</td></tr>
 <tr><th>규모</th><td>서버는 Python 표준 라이브러리만 쓰고(외부 패키지 없음), 화면은 프레임워크 없는 ES 모듈입니다.<br>개발은 하루(커밋 8개)였습니다.</td></tr>
 </table></dd>
 <dt>역할</dt>
@@ -445,7 +457,7 @@ table{font-size:1rem}
 <tr><th>팀</th><td>없음(개인 프로젝트).</td></tr>
 </table></dd>
 </dl>
-<p class="limit">한계: 사용자 조사와 효과 측정(시간 절감)은 하지 않았습니다.<br>기획서의 "처음 문제가 줄었나" 칸이 비어 있고, 속도는 일반 번역 앱보다 느릴 수 있습니다.<br>LLM 번역은 틀릴 수 있고 교차 검증은 단어 모드·영어 번역 기준입니다.<br>공개 배포본은 무료 NVIDIA API를 쓰므로 조회에 몇 초 걸리고, IP당 분당 16회로 제한됩니다.</p>
+<p class="limit">한계: 사용자 조사와 효과 측정은 하지 않았고, 교차 검증은 단어 모드 기준입니다.<br>공개 배포본은 무료 API라 조회에 몇 초 걸리고 IP당 분당 16회로 제한됩니다.</p>
 <p><a href="https://onetryesen.vercel.app" rel="noopener">직접 써 보기</a> · <a href="https://github.com/sikomar00/OneTryEsEn" rel="noopener">저장소</a> · <a href="https://github.com/sikomar00/OneTryEsEn/actions/runs/37701475295" rel="noopener">CI 실행</a> · <a href="https://github.com/sikomar00/OneTryEsEn/blob/main/docs/기획_한장.md" rel="noopener">기획서</a></p>
 </div></div></div>
 </article>
@@ -498,7 +510,7 @@ table{font-size:1rem}
 <dd><blockquote class="learn">문제를 풀 때는 당연하게 받아들여지는 방식부터 의심하고, 사용자 입장에서 출발해야 한다.<br>기술을 적용하는 것 자체보다, 기술이 사용자의 경험을 어떻게 바꿀 수 있는지를 고민하는 것이 중요하다.</blockquote>
 이후 작업에서도 같은 원칙을 쓰려고 했습니다(예: TechRadar의 쓰는 사람 입장 점검, <a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>).</dd>
 </dl>
-<p class="limit">한계: 아이들의 몰입·집중 변화는 측정하지 않았고, 시연 반응은 관찰 수준입니다.<br>시연에 참여한 인원과 조건은 기록이 없습니다.<br>수상은 README 기재이고 외부 증빙이 없습니다.<br>저장소에는 외부 에셋이 섞여 있어 코드량으로 제 몫을 증명할 수 없고, 커밋 메시지가 짧아 작업 내용을 알기 어렵습니다.</p>
+<p class="limit">한계: 아이들의 몰입·집중 변화는 숫자로 측정하지 않았고, 시연 반응은 관찰 수준입니다.</p>
 <p><a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a> · <a href="https://youtu.be/f85FlpePHr0" rel="noopener">메인 기능 시연</a> · <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">초등학생 대상 시연</a></p>
 </div></div></div>
 </article>
@@ -524,18 +536,7 @@ table{font-size:1rem}
 <div id="dlg-body"></div>
 </dialog>
 
-<section id="limits">
-<h2>한계</h2>
-<div class="limit">
-<ul>
-<li>대부분의 구현은 Claude가 했습니다. 제가 한 일은 문제 선택, 방향 지시, 검수, 결정입니다.</li>
-<li>Facility와 smart-factory의 데이터는 합성·가상이고, 현장 성능이나 사용자 효과는 측정하지 않았습니다.</li>
-<li>smart-factory의 인터뷰 5건은 AI가 연기한 것이라 문제는 검증된 사실이 아니라 가설입니다.</li>
-<li>TechRadar의 채점은 가상 사례가 대부분입니다. 속도는 한 PC·한 회선·내 기술 2개 조건입니다.</li>
-<li>팀 합산 숫자(테스트 509개, QA 29항목)는 제 몫이 아닙니다.</li>
-</ul>
-</div>
-</section>
+<p class="mute" id="limits">합성·가상 데이터, 한 PC 실측, 팀 합산 숫자 같은 조건은 각 책의 해당 숫자 옆에 적었습니다.</p>
 
 <section id="contact">
 <h2>연락</h2>

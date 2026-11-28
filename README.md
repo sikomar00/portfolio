@@ -1,9 +1,9 @@
 # 김영식 포트폴리오
 
-문제를 정리하고, 필요한 기능을 말로 요청하고, 직접 돌려 보며 승인하는 사람. 구현은 AI(Claude)와 함께 합니다.
+현업의 반복 업무를 직접 자동화하고, AI로 시제품까지 만들어 검증하는 AX 기획자. 구현은 Claude에게 지시해 만들고, 문제 정의·범위 결정·검증을 맡습니다.
 
 - **포트폴리오:** https://kim-portfolio-virid.vercel.app
-- **이력서:** https://kim-portfolio-virid.vercel.app/resume.html
+- **이력서:** https://kim-portfolio-virid.vercel.app/resume.html (AX·업무 자동화 기획) · [서비스 기획·PM판](https://kim-portfolio-virid.vercel.app/resume.html?v=pm)
 - **연락:** ys.doing1@gmail.com · [GitHub](https://github.com/sikomar00)
 
 ## 무엇이 들어 있나
@@ -44,7 +44,7 @@
 | 파일 | 내용 |
 |---|---|
 | `index.html` | 포트폴리오. 한 파일에 CSS·JS가 들어 있고 외부 라이브러리가 없습니다. |
-| `resume.html` | 이력서. A4 인쇄용이고 2장입니다. |
+| `resume.html` | 이력서. A4 인쇄용. 기본은 AX·업무 자동화 기획판이고, 주소 뒤에 `?v=pm`을 붙이면 서비스 기획·PM판(한 줄 소개와 경력·프로젝트 순서만 다름)이 됩니다. 공개본에는 전화번호를 넣지 않습니다. |
 | `assets/` | 화면 캡처 8장 |
 
 ## 만든 방식
