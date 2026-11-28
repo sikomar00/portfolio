@@ -67,6 +67,19 @@ html:not(.js) .story-tools,html.calm .story-tools{display:none}
 .proj{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:0 9px;margin-right:8px;color:var(--mute)}
 .links{display:flex;gap:8px 18px;flex-wrap:wrap;margin:12px 0 0}
 .links a{font-weight:700}
+.demos{margin:20px 0 0}
+.demos-h{margin:0 0 8px;font-weight:700}
+.demos-h span{margin-left:8px;font-weight:400;font-size:.9rem;color:var(--mute)}
+.demos ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:8px;word-break:keep-all;overflow-wrap:normal}
+.demos-note{margin:8px 0 0;font-size:.9rem;color:var(--mute);word-break:keep-all}
+.demos a{margin:0}
+.demos li a{display:flex;flex-direction:column;gap:2px;height:100%;padding:9px 10px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;background:var(--card);color:var(--fg);text-decoration:none}
+.demos li a:hover b{text-decoration:underline}
+.demos b{color:var(--accent);font-size:.95rem;white-space:nowrap}
+.demos b::after{content:" ↗";font-weight:400}
+@media (max-width:420px){.demos b::after{content:none}}
+.demos li a span{font-size:.9rem;color:var(--mute);line-height:1.4}
+@media print{.demos li a::after{content:attr(href);font-size:.8rem;color:var(--mute);overflow-wrap:anywhere}}
 .role{margin:16px 0}
 .role ul{margin:6px 0;padding-left:1.1em}
 .role li{margin:8px 0}
@@ -172,6 +185,16 @@ table{font-size:1rem}
   <h1>김영식</h1>
   <p class="lead">문제를 정리하고, 필요한 기능을 말로 요청하고, 직접 돌려 보며 승인하는 사람. 구현은 AI(Claude)와 함께 합니다.</p>
   <p class="links"><a href="resume.html">이력서 보기</a><a href="https://github.com/sikomar00" rel="noopener">GitHub</a><a href="mailto:ys.doing1@gmail.com">ys.doing1@gmail.com</a></p>
+  <nav class="demos" aria-labelledby="demos-h">
+    <p class="demos-h" id="demos-h">바로 써 보기 <span>로그인·가입 없이 열립니다</span></p>
+    <ul>
+      <li style="--c:var(--b3)"><a href="https://techradar-theta.vercel.app" rel="noopener"><b>TechRadar</b><span>AI 도구 안전 지도</span></a></li>
+      <li style="--c:var(--b4)"><a href="https://patchfactory.vercel.app" rel="noopener"><b>smart-factory</b><span>패치 요청·승인 체험</span></a></li>
+      <li style="--c:var(--b5)"><a href="https://fpm-dashboard-three.vercel.app" rel="noopener"><b>설비 대시보드</b><span>고위험일 판별 화면</span></a></li>
+      <li style="--c:var(--b6)"><a href="https://onetryesen.vercel.app" rel="noopener"><b>OneTryEsEn</b><span>스페인어 한 줄 사전</span></a></li>
+    </ul>
+    <p class="demos-note">HiMedi는 Unity AR 앱이라 웹으로 열 수 없어 <a href="https://youtu.be/f85FlpePHr0" rel="noopener">시연 영상</a>으로 봅니다.</p>
+  </nav>
 </header>
 <div class="story-tools"><span class="mute">스크롤하면 책이 차례로 펼쳐집니다.</span><span class="tools-btns"><button type="button" id="theme">밝게 보기</button><button type="button" id="openall" aria-pressed="false">모두 펼쳐 보기</button></span></div>
 <section class="story" aria-label="여정과 작업 — 스크롤하면 책이 차례로 펼쳐집니다">
