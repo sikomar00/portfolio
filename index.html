@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김영식 포트폴리오</title>
-<meta name="description" content="반복 업무를 직접 자동화하고, AI로 시제품을 만들어 검증하는 AX 기획자 김영식의 포트폴리오">
+<meta name="description" content="현장의 반복 업무를 AI로 줄이고, 필요한 도구는 시제품으로 만들어 확인하는 AX 기획자 김영식의 포트폴리오">
 <style>
 :root{--bg:#f6f2ea;--fg:#26241f;--mute:#5f5b52;--line:#ddd7c9;--card:#fffcf5;--accent:#0b5c4a;--warn:#8a4b00;--warnbg:#fbeed6}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#272c34;--fg:#e9e5da;--mute:#b0b4ba;--line:#3d444f;--card:#2f353e;--accent:#80d9c0;--warn:#ffc98f;--warnbg:#3a3226;--b1:#4b4b46}}
@@ -122,6 +122,7 @@ dialog::backdrop{background:rgba(0,0,0,.6)}
 .pain strong{display:block;color:var(--accent)}
 .feat{margin:6px 0;padding-left:1.1em}
 .feat li{margin:8px 0}
+.feat strong{display:block}
 .learn{margin:0 0 8px;border-left:4px solid var(--accent);background:var(--bg);padding:10px 14px;border-radius:0 6px 6px 0;font-weight:600}
 figure.fit img{max-height:min(520px,68vh);width:auto;max-width:100%;object-fit:contain}
 .hsub{display:none;margin:12px 0 0;font-size:1.15rem;font-weight:700}
@@ -174,7 +175,7 @@ table{font-size:1rem}
 .pad dl dd{margin:6px 0 0}
 </style>
 <meta property="og:title" content="김영식 포트폴리오">
-<meta property="og:description" content="반복 업무를 직접 자동화하고, AI로 시제품을 만들어 검증하는 AX 기획자 김영식의 포트폴리오">
+<meta property="og:description" content="현장의 반복 업무를 AI로 줄이고, 필요한 도구는 시제품으로 만들어 확인하는 AX 기획자 김영식의 포트폴리오">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='6' width='6' height='22' fill='%231d5873'/%3E%3Crect x='12' y='3' width='6' height='25' fill='%23a3391f'/%3E%3Crect x='20' y='8' width='6' height='20' fill='%232a6139'/%3E%3C/svg%3E">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
@@ -183,166 +184,145 @@ table{font-size:1rem}
 <main>
 <header>
   <h1>김영식</h1>
-  <p class="lead">현업의 반복 업무를 직접 자동화하고, AI로 시제품까지 만들어 검증하는 <strong>AX 기획자</strong>입니다.</p>
-  <p class="mute">구현은 Claude에게 지시해 만들고, 저는 문제 정의·범위 결정·검증을 맡습니다.</p>
+  <p class="lead">현장의 반복 업무를 찾아 AI로 줄이고, 필요한 도구는 시제품으로 만들어 확인하는 <strong>AX 기획자</strong>입니다.</p>
+  <p class="mute">구현은 AI(Claude, ChatGPT)에게 맡기고, 저는 무엇을 왜 만들지 정한 뒤 결과가 맞는지 확인합니다.</p>
   <p class="links"><a href="resume.html">이력서 보기</a><a href="https://github.com/sikomar00" rel="noopener">GitHub</a><a href="mailto:ys.doing1@gmail.com">ys.doing1@gmail.com</a></p>
   <nav class="demos" aria-labelledby="demos-h">
-    <p class="demos-h" id="demos-h">바로 써 보기 <span>로그인·가입 없이 열립니다</span></p>
+    <p class="demos-h" id="demos-h">바로 써 보기 <span>가입 없이 바로 써 볼 수 있습니다</span></p>
     <ul>
-      <li style="--c:var(--b3)"><a href="https://techradar-theta.vercel.app" rel="noopener"><b>TechRadar</b><span>AI 도구 안전 지도</span></a></li>
-      <li style="--c:var(--b4)"><a href="https://patchfactory.vercel.app" rel="noopener"><b>smart-factory</b><span>패치 요청·승인 체험</span></a></li>
-      <li style="--c:var(--b5)"><a href="https://fpm-dashboard-three.vercel.app" rel="noopener"><b>설비 대시보드</b><span>고위험일 판별 화면</span></a></li>
+      <li style="--c:var(--b3)"><a href="https://techradar-theta.vercel.app" rel="noopener"><b>TechRadar</b><span>AI 도구 보안 지도</span></a></li>
+      <li style="--c:var(--b4)"><a href="https://patchfactory.vercel.app" rel="noopener"><b>smart-factory</b><span>패치 요청과 승인</span></a></li>
+      <li style="--c:var(--b5)"><a href="https://fpm-dashboard-three.vercel.app" rel="noopener"><b>설비 대시보드</b><span>고위험일 판별</span></a></li>
       <li style="--c:var(--b6)"><a href="https://onetryesen.vercel.app" rel="noopener"><b>OneTryEsEn</b><span>스페인어 한 줄 사전</span></a></li>
     </ul>
-    <p class="demos-note">HiMedi는 Unity AR 앱이라 웹으로 열 수 없어 <a href="https://youtu.be/f85FlpePHr0" rel="noopener">시연 영상</a>으로 봅니다.</p>
+    <p class="demos-note">HiMedi는 Unity AR 앱이라 웹에서 열 수 없어 <a href="https://youtu.be/f85FlpePHr0" rel="noopener">시연 영상</a>으로 대신합니다.</p>
   </nav>
 </header>
 <div class="story-tools"><span class="mute">스크롤하면 책이 차례로 펼쳐집니다.</span><span class="tools-btns"><button type="button" id="theme">밝게 보기</button><button type="button" id="openall" aria-pressed="false">모두 펼쳐 보기</button></span></div>
-<section class="story" aria-label="여정과 작업 — 스크롤하면 책이 차례로 펼쳐집니다">
+<section class="story" aria-label="여정과 작업. 스크롤하면 책이 차례로 펼쳐집니다">
 <div class="hwrap"><div class="hstage"><div class="htrack">
 <article class="block open" id="b-intro" style="--c:var(--b1)">
-<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 7</span><span class="nm">나</span><span class="sub">반복 업무를 자동화하고, AI로 만들어 검증하는 기획자</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 7</span><span class="nm">나</span><span class="sub">반복되는 일을 AI로 줄이는 기획자</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-intro"><div class="inner"><div class="pad">
-<p class="hsub">반복 업무를 자동화하고, AI로 만들어 검증하는 기획자</p>
-<p class="mute">공개 저장소 5개의 커밋·PR·문서를 근거로 썼습니다.<br>구현은 대부분 제가 지시하고 Claude가 작성했습니다.<br>아래 모든 주장에 출처를 붙였고, 역할은 <strong>나 / Claude / 팀</strong>으로 나눠 적었습니다.</p><p class="mute">용어: <strong>PR</strong> = 코드 변경을 제안하고 검토받는 기록 · <strong>QA</strong> = 내보내기 전 확인 · <strong>ADR</strong> = 결정 기록 · <strong>가상 사례</strong> = 실제 데이터가 아니라 만든 예시</p><div class="role">
-<h3>현업에서 직접 한 자동화</h3>
+<p class="hsub">반복되는 일을 AI로 줄이는 기획자</p>
+<p class="mute">프로젝트 기록은 공개 저장소의 커밋과 PR, 문서를 근거로 썼고 링크를 함께 걸었습니다. 회사 업무처럼 공개 자료가 없는 내용은 따로 표시했습니다. 프로젝트 코드는 대부분 제가 요청하고 Claude가 작성했습니다.</p>
+<p class="mute">용어: PR은 코드 변경을 제안하고 검토받는 기록, QA는 배포 전 품질 확인, ADR은 설계 결정 기록입니다. 가상 사례는 실제 데이터가 아니라 시험용으로 만든 예시입니다.</p>
+<div class="role">
+<h3>회사에서 줄인 반복 업무</h3>
 <ul>
-<li><strong>정산 반영 30분 이상 → 5분 내외.</strong> 숙박 플랫폼(야놀자·여기어때) 주간 정산 데이터를 일일 매출 대시보드에 옮기던 일을 Google Apps Script로 자동화했습니다(㈜비앤드케이 행정팀, 2025.12~2026.02).</li>
-<li><strong>놓치기 쉬운 일정은 알림으로, 문의는 업무로.</strong> 유학생별 비자 만료·입출국 일정을 스프레드시트에서 Slack 알림으로 보내고, Slack 문의를 Asana 업무로 자동 등록했습니다(Zapier, 계명대 국제사업센터, 2021.08~2022.08).</li>
+<li><strong>정산 반영 시간을 30분에서 5분으로.</strong> 숙박 플랫폼(야놀자, 여기어때)의 주간 정산 데이터를 매출 대시보드에 손으로 옮기는 데 매번 30분 넘게 걸렸습니다. ChatGPT에게 Google Apps Script를 만들어 달라고 해서 적용했고, 이후 5분 안팎으로 줄었습니다. 스크립트는 ChatGPT가 썼고, 저는 무엇을 자동화할지 정하고 실제 업무에 붙여 확인했습니다. (㈜비앤드케이 행정팀, 2025.12~2026.02)</li>
+<li><strong>유학생 일정은 알림으로, 문의는 업무 목록으로.</strong> 학생별 비자 만료일과 입출국 일정이 스프레드시트에서 Slack 알림으로 오도록 Zapier로 연결했고, Slack으로 들어온 문의는 Asana에 업무로 자동 등록되게 했습니다. (계명대 국제사업센터, 2021.08~2022.08)</li>
 </ul>
-<p class="mute">사내 업무라 공개 자료가 없는 본인 진술입니다. 처리 시간은 제가 직접 잰 값입니다.</p>
+<p class="mute">회사 업무라 공개 자료가 없고, 처리 시간은 제가 잰 값입니다.</p>
 </div><div class="role">
-<h3>제가 하는 일</h3>
+<h3>일하는 방식</h3>
 <ul>
-<li><strong>문제를 정리하고 범위를 정합니다.</strong> TechRadar 인터뷰 2건 정리(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>), smart-factory 기획 문서 충돌 정리(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">PR #8</a>).</li>
-<li><strong>필요한 기능을 말로 요청합니다.</strong> "기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어" → 상세 서랍(<a href="https://github.com/tempTechRadar/TechRadar/pull/231" rel="noopener">PR #231</a>).</li>
-<li><strong>결과를 직접 돌려 보고 승인하거나 지적합니다.</strong> 팀원 PR의 테스트 502개를 직접 돌려 4건 제안(<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">smart-factory #83</a>), 확정 목록에 "전부 진행, 높음부터"(<a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">TechRadar #218</a>).</li>
-<li><strong>사람이 확인할 목록을 만듭니다.</strong> 로그인·화면 취향처럼 사람이 봐야 하는 QA 항목(<a href="https://github.com/sf-patch-team/smart-factory/pull/28" rel="noopener">#28</a>·<a href="https://github.com/sf-patch-team/smart-factory/pull/55" rel="noopener">#55</a>).</li>
-</ul>
-</div><div class="role">
-<h3>같이 일하는 방식</h3>
-<ul>
-<li><strong>남의 작업은 직접 돌려 보고 검토합니다.</strong> 테스트·빌드를 직접 실행하고 제 PR과 합쳐 보아 충돌 지점을 미리 알렸습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/22" rel="noopener">smart-factory #22</a>: 인수인계 문서만 충돌). 같은 화면의 "해당" 숫자 정의가 서로 다른 것도 짚었습니다.<br>낸 지적은 제 PR에서 직접 고쳤습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>).</li>
-<li><strong>못 한 것은 못 했다고 적습니다.</strong> 제 PR 본문에는 "확인하지 못한 것" 항목을 둡니다(예: <a href="https://github.com/sf-patch-team/smart-factory/pull/67" rel="noopener">#67</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/75" rel="noopener">#75</a>).</li>
-<li><strong>팀이 같은 기준을 보게 문서를 맞춥니다.</strong> 기획 문서 충돌 정리(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">#8</a>), 인수인계, QA 표.</li>
+<li><strong>쓰는 사람을 먼저 만나 문제를 정합니다.</strong> TechRadar는 팀 밖 사용자 5명을 인터뷰해 문제를 정의했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>). 그전 smart-factory에서는 AI가 연기한 가상 인터뷰뿐이었는데, 다음 프로젝트에서는 실제 사람을 만났습니다.</li>
+<li><strong>써 보면서 불편한 점을 기능 요청으로 바꿉니다.</strong> "기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어"라는 요청이 상세 패널이 됐고(<a href="https://github.com/tempTechRadar/TechRadar/pull/231" rel="noopener">PR #231</a>), 줄글이던 변경 이력은 표로 바뀌었습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a>). 완성 뒤에는 사용자 입장에서 점검한 고칠 목록을 우선순위대로 진행하도록 승인했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>). 자세한 내용은 '아이디어 기록'에 모았습니다.</li>
+<li><strong>결과는 돌려 보고 확인합니다.</strong> 팀원 PR의 테스트 502개를 실행해 4건을 지적했고, 지적한 내용은 제 PR에서 고쳤습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">smart-factory #83</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>). 제 작업과 합쳤을 때 충돌이 나는 지점도 미리 알렸습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/22" rel="noopener">#22</a>).</li>
+<li><strong>팀이 같은 기준으로 일하도록 문서를 맞춥니다.</strong> 서로 어긋난 기획 문서를 정리했고(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">#8</a>), 사람이 눈으로 확인해야 하는 QA 항목을 따로 뽑았습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/28" rel="noopener">#28</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/55" rel="noopener">#55</a>).</li>
+<li><strong>못 한 것은 못 했다고 적습니다.</strong> PR 본문에 "확인하지 못한 것" 항목을 따로 둡니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/67" rel="noopener">#67</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/75" rel="noopener">#75</a>).</li>
 </ul>
 </div>
-<h3>판단한 장면 — 막힌 곳과 푼 방법</h3>
+<h3>막혔던 순간과 판단</h3>
 <table>
 <tr><th>막힌 곳</th><th>판단과 해결</th></tr>
-<tr><td>TechRadar: 취약점 DB가 404나 낯선 응답을 줄 때 "취약점 없음"으로 읽힘</td><td>수집 오류로 남기게 고침(PR #70). 이후 채점이 페이지 넘김 누락을 찾아(PR #172) 고침(PR #199).</td></tr>
-<tr><td>TechRadar: 가짜 DB로 한 테스트는 통과했는데 운영에서 적용 시나리오가 늘 실패</td><td>열 권한이 열린 칸보다 많은 값을 보내고 있었음(PR #153). 가짜 DB 테스트는 열 권한을 몰라서 통과했던 것.</td></tr>
-<tr><td>TechRadar: 배포 한도(하루 100회) 초과로 운영 정지</td><td>main만 배포하고 앱 파일이 바뀔 때만 모아 배포(ADR 0018, 0023).</td></tr>
-<tr><td>Facility: 7일 예측이 기준선과 같음</td><td>성과가 있는 것처럼 쓰지 않고 과제를 바꿈. 바꾼 뒤에도 "사전 예측이 아니다"를 README에 적음.</td></tr>
-<tr><td>OneTryEsEn: 번역 신뢰도 0.91인데 <code>안녕</code>이 <code>annyo</code>로 번역됨</td><td>점수를 믿지 않고 LLM으로 교체. 모델도 실측으로 골라 5~10초(기본)와 50~76초(대체)로 나눔.</td></tr>
+<tr><td><strong>TechRadar</strong> 취약점 DB가 오류를 돌려줄 때 화면에는 "취약점 없음"으로 나왔습니다.</td><td>오류는 오류로 표시하게 고쳤습니다(PR #70). 이후 채점에서 여러 페이지에 걸친 결과를 덜 가져오는 문제도 찾아 고쳤습니다(PR #172, #199).</td></tr>
+<tr><td><strong>TechRadar</strong> 가짜 DB로 한 테스트는 통과했는데, 운영에서는 같은 기능이 계속 실패했습니다.</td><td>허용된 칸보다 많은 값을 보내고 있었습니다. 가짜 DB에는 칸별 권한 설정이 없어서 테스트가 이를 잡지 못했습니다(PR #153).</td></tr>
+<tr><td><strong>TechRadar</strong> 하루 배포 한도(100회)를 넘겨 서비스가 멈췄습니다.</td><td>main 브랜치에서, 앱 파일이 바뀔 때만 배포하도록 규칙을 바꿨습니다(ADR 0018, 0023).</td></tr>
+<tr><td><strong>설비 대시보드</strong> 7일 내 고장 예측 모델의 성능이 단순 기준선과 같았습니다.</td><td>성과로 포장하지 않고 과제를 '당일 고위험일 판별'로 바꿨습니다. 바꾼 과제가 사전 예측은 아니라는 점도 README에 밝혔습니다.</td></tr>
+<tr><td><strong>OneTryEsEn</strong> 번역 API가 신뢰도 0.91을 줬는데 "안녕"을 annyo로 번역했습니다.</td><td>점수를 믿지 않고 LLM으로 바꿨습니다. 모델도 응답 시간을 하나씩 재서 골랐습니다(기본 5~10초, 예비 50~76초).</td></tr>
 </table>
-<div class="lens">
-<h3>일하는 관점 세 가지</h3>
-<ol>
-<li><strong>문제의식</strong> — 쓰는 사람이 어디서 막히는지부터 봅니다.<br>TechRadar는 팀 밖 인터뷰 2건(5명)을 정리해 문제를 정의했고(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>), 만든 뒤에는 쓰는 사람 입장으로 점검해 고칠 목록을 확정하고 "전부 진행, 높음부터"라고 승인했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>).</li>
-<li><strong>해결 발상</strong> — 필요한 정보를 필요한 곳에, 읽기 쉬운 모양으로.<br>"기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어" → 누르면 상세 서랍(<a href="https://github.com/tempTechRadar/TechRadar/pull/231" rel="noopener">#231</a>). 속성 값은 색 칩으로(<a href="https://github.com/tempTechRadar/TechRadar/pull/216" rel="noopener">#216</a>), 변경 이력은 줄글 대신 표로(<a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">#233</a>), 여러 단계는 섹션으로 묶기(<a href="https://github.com/tempTechRadar/TechRadar/pull/221" rel="noopener">#221</a>).</li>
-<li><strong>쾌적한 조작</strong> — 불편을 느끼면 바로 말로 요청합니다.<br>"스페이스바를 눌러야 잡고 이동하는 모드로. 평상시엔 클릭만"(<a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">#233</a>), 단계를 근처에 놓으면 저절로 이어지던 것을 끔(<a href="https://github.com/tempTechRadar/TechRadar/pull/230" rel="noopener">#230</a>), 끄는 동안 격자와 정렬 보조선(<a href="https://github.com/tempTechRadar/TechRadar/commit/4e96c0e" rel="noopener">4e96c0e</a>). 모음은 "아이디어 기록" 책에 있습니다.</li>
-</ol>
-</div>
 <h3>여정</h3>
-<p>HiMedi에는 측정 기록이 없었습니다. 이후 작업에서는 기준선과 같은 조건으로 비교하고, 채점과 실측을 남기고, 못 잰 것은 못 쟀다고 적기 시작했습니다.</p>
+<p>회사에서는 반복 업무를 도구로 줄였고, 교육 과정의 팀 프로젝트에서는 기획과 PM을 맡았습니다. 2026년부터는 AI로 서비스를 만들고, 기준선 비교와 실측으로 결과를 확인합니다.</p>
 <ol class="journey">
-  <li><strong>2021.08~2022.08 · 대학 국제사업센터</strong><br>유학생 행정의 반복 안내를 Zapier로 자동화.</li>
-  <li><strong>2023.09 · 크라임 캡쳐 TV</strong><br>10인 팀(AI·웹·기획) PM. 일정·이슈 관리와 팀 간 조율(<a href="https://github.com/crime-capture-tv/server" rel="noopener">GitHub</a>).</li>
-  <li><strong>2023.10~11 · HiMedi</strong><br>아이용 AR 명상 앱. 팀 5명, 측정 기록은 없음.</li>
-  <li><strong>2025.12~2026.02 · 행정팀 총무</strong><br>정산 반영을 Apps Script로 자동화해 30분 이상 → 5분 내외.</li>
-  <li><strong>2026.09~10 · Facility 대시보드</strong><br>7일 예측이 기준선과 같다는 걸 확인하고 과제를 바꿈.</li>
-  <li><strong>2026.10.07 · OneTryEsEn</strong><br>번역 엔진을 점수가 아니라 실측으로 교체. 하루 작업.</li>
-  <li><strong>2026.10 말 · smart-factory</strong><br>3인 팀. 남의 PR을 직접 돌려 리뷰하고, 지적한 것을 직접 고침.</li>
-  <li><strong>2026.11 · TechRadar</strong><br>1주 만에 채점·속도 실측·보안 구멍 수정까지.</li>
+  <li><strong>2021.08~2022.08 대학 국제사업센터</strong><br>유학생 일정 알림과 문의 접수를 Zapier로 자동화했습니다.</li>
+  <li><strong>2023.09 크라임 캡쳐 TV</strong><br>10인 팀(AI, 웹, 기획)의 PM으로 일정과 이슈를 관리하고 팀 사이를 조율했습니다(<a href="https://github.com/crime-capture-tv/server" rel="noopener">GitHub</a>).</li>
+  <li><strong>2023.10~11 HiMedi</strong><br>아이를 위한 AR 명상 앱을 5인 팀으로 만들었습니다. 효과를 숫자로 재지는 못했습니다.</li>
+  <li><strong>2025.12~2026.02 행정팀 총무</strong><br>ChatGPT로 만든 스크립트로 정산 반영 시간을 30분에서 5분으로 줄였습니다.</li>
+  <li><strong>2026.09~10 설비 대시보드</strong><br>예측 성능이 기준선과 같다는 걸 확인하고 과제를 바꿨습니다.</li>
+  <li><strong>2026.10.07 OneTryEsEn</strong><br>번역 엔진을 점수 대신 실측으로 골라 바꿨습니다. 하루 만에 만든 개인 프로젝트입니다.</li>
+  <li><strong>2026.10 말 smart-factory</strong><br>3인 팀에서 팀원 PR을 실행해 리뷰하고, 지적한 부분을 고쳤습니다.</li>
+  <li><strong>2026.11 TechRadar</strong><br>1주 동안 채점, 속도 측정, 보안 수정까지 마쳤습니다.</li>
 </ol>
 
 </div></div></div>
 </article>
 <article class="block" id="b-ux" style="--c:var(--b2)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-ux"><span class="no">2 / 7</span><span class="nm">아이디어 기록</span><span class="sub">내가 낸 아이디어와 구현된 결과</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-ux"><span class="no">2 / 7</span><span class="nm">아이디어 기록</span><span class="sub">제가 낸 아이디어와 구현 결과</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-ux"><div class="inner"><div class="pad">
-<p class="hsub">내가 낸 아이디어와 구현된 결과</p>
-<h3>내가 낸 아이디어와 그 결과</h3>
-<p class="mute">구현은 대부분 Claude가 했습니다.<br>여기에는 제가 먼저 말한 아이디어와, 그 결과 저장소에 남은 기능을 적었습니다.<br><strong>요청 문장이 PR에 그대로 남아 있는 것</strong>은 따옴표로 인용했고, 나머지는 기능·테스트가 저장소에 있다는 것이 근거이며 누가 먼저 말했는지는 제 진술입니다(항목마다 표시).</p>
+<p class="hsub">제가 낸 아이디어와 구현 결과</p>
+<p class="mute">TechRadar를 쓰면서 제가 먼저 제안한 기능과, 그 결과 저장소에 남은 기능입니다. 구현은 Claude가 했습니다.<br>요청 문장이 PR에 그대로 남아 있으면 따옴표로 인용했고, 그렇지 않은 항목은 '본인 진술'로 표시했습니다.</p>
 <ul class="fixes">
-<li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>기술 항목을 누르면 상세가 나온다</strong>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 요청 원문</span><strong>기술을 누르면 상세 정보가 열리게</strong>
 <p class="quote"><em>내가 한 말</em> "청사진 아래 기술 항목 누르면 상세 패널 나타나게 해 줘. 지금은 기술 정보가 안 나와서 뭐가 어떤 건지 모르겠어"</p>
-<p class="res"><em>결과</em> 기술 이름을 누르거나 Enter를 치면 오른쪽 서랍(휴대폰은 창)에 이름·판에 있는지·등급·갈래·하는 일과 개요·관계·검증·이력 탭이 열립니다. 판에 아직 없는 기술도 열립니다.</p>
-<figure><img src="assets/techradar-drawer.jpg" width="556" height="392" loading="lazy" alt="TechRadar 청사진의 기술 상세 창. @playwright/mcp의 이름, 보안 찾지 못함 칩, 갈래와 하는 일, 개요·관계·검증·이력 탭이 보인다."><figcaption>PR #231의 결과. 운영 주소의 청사진(로그인 전)에서 2026-11-23 캡처. 화면 폭이 좁으면 서랍이 창으로 열립니다.</figcaption></figure>
+<p class="res"><em>결과</em> 기술 이름을 클릭하거나 Enter를 누르면 오른쪽에 상세 패널이 열립니다(휴대폰에서는 팝업). 등급과 분류, 설명을 보여 주고, 관계와 검증, 변경 이력은 탭으로 나눴습니다. 보드에 아직 올리지 않은 기술도 열어 볼 수 있습니다.</p>
+<figure><img src="assets/techradar-drawer.jpg" width="556" height="392" loading="lazy" alt="TechRadar 청사진의 기술 상세 패널. @playwright/mcp의 이름과 보안 '찾지 못함' 표시, 분류와 설명, 개요·관계·검증·이력 탭이 보인다."><figcaption>PR #231 결과. 2026-11-23 운영 사이트의 청사진 화면(로그인 전)에서 캡처했습니다. 화면이 좁으면 팝업으로 열립니다.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/231" rel="noopener">PR #231</a></p></li>
-<li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>변경 이력을 읽기 쉬운 표로</strong>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 요청 원문</span><strong>변경 이력을 읽기 쉬운 표로</strong>
 <p class="quote"><em>내가 한 말</em> "변경 이력 그냥 줄글 말고 테이블로 컬럼마다 정리, 가독성 좋게"</p>
-<p class="res"><em>결과</em> 번호·시각·종류 칩(더하기·빼기·이름·연결·옮김 등)·내용·바로 가기 열이 있는 표. 최근 것부터, 머리 줄 고정, 폰에서는 시각 칸을 숨깁니다.</p>
-<figure><img src="assets/techradar-history.jpg" width="642" height="152" loading="lazy" alt="변경 이력 표. 번호·시각·종류 칩(더하기, 바꿈)·내용·바로 가기 열이 있고 최근 것이 위에 있다."><figcaption>PR #233의 결과. 운영 주소의 청사진(로그인 전)에서 단계 3개를 추가한 뒤 2026-11-23 캡처.</figcaption></figure>
+<p class="res"><em>결과</em> 번호, 시각, 종류, 내용, 바로 가기 열로 나눈 표입니다. 종류(추가, 삭제, 이름 변경, 연결, 이동 등)는 색 칩으로 구분하고 최신 항목을 위에 둡니다. 헤더는 스크롤해도 고정되고, 휴대폰에서는 시각 열을 숨깁니다.</p>
+<figure><img src="assets/techradar-history.jpg" width="642" height="152" loading="lazy" alt="변경 이력 표. 번호, 시각, 종류 칩(추가, 변경), 내용, 바로 가기 열이 있고 최근 항목이 위에 있다."><figcaption>PR #233 결과. 운영 사이트 청사진에서 단계 3개를 추가한 뒤 2026-11-23에 캡처했습니다.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a></p></li>
-<li><span class="proj">TechRadar 청사진</span><span class="proj">요청 문장이 PR에 있음</span><strong>평소엔 클릭만, 스페이스를 누르면 이동</strong>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 요청 원문</span><strong>평소엔 클릭만, 스페이스바를 누를 때만 화면 이동</strong>
 <p class="quote"><em>내가 한 말</em> "청사진에서 스페이스바를 눌러야 잡고 이동하는 모드로. 평상시엔 클릭만"</p>
-<p class="res"><em>결과</em> 빈 곳을 끌어도 화면이 움직이지 않고(누르기·고르기·카드 끌기만), 스페이스를 누른 채 끌 때만 이동합니다. 손가락 끌기와 휠 확대는 그대로입니다. 로컬 1440px에서 동작을 확인했습니다.</p>
+<p class="res"><em>결과</em> 빈 곳을 드래그해도 화면이 움직이지 않고, 스페이스바를 누른 채 드래그할 때만 이동합니다. 터치 드래그와 휠 확대는 그대로 뒀습니다. 로컬 환경의 1440px 화면에서 동작을 확인했습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a></p></li>
-<li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술 + PR에 기능·테스트</span><strong>Figma처럼 보조선과 위치 보정</strong>
-<p class="quote"><em>내가 한 말</em> 청사진을 만들 때 Figma의 기능을 참고해 보조선과 위치 보정값을 두게 했습니다.</p>
-<p class="res"><em>결과</em> 카드를 끄는 동안 8px 격자에 맞추고, 다른 단계와 왼쪽·가운데·오른쪽(위·가운데·아래)이 맞으면 정렬 보조선을 보이고, 가까이 두면 붙을 자리를 미리 보여 줍니다.<br>위치 보정 함수에는 단위 테스트가 있습니다.</p>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술</span><strong>Figma처럼 정렬 보조선 넣기</strong>
+<p class="quote"><em>내가 한 말</em> 청사진을 만들 때 Figma를 참고해 정렬 보조선과 위치 보정을 넣자고 했습니다.</p>
+<p class="res"><em>결과</em> 카드를 드래그하면 8px 격자에 맞춰지고, 다른 단계와 가장자리나 가운데가 맞으면 정렬선이 나타납니다. 가까이 가져가면 붙을 자리를 미리 보여 줍니다. 위치 보정 함수에는 단위 테스트가 있습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/commit/4e96c0e" rel="noopener">커밋 4e96c0e</a> (<a href="https://github.com/tempTechRadar/TechRadar/pull/204" rel="noopener">PR #204</a>)</p></li>
-<li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 "사용자" 반영으로 기록</span><strong>근처에 놓았다고 저절로 이어지지 않게</strong>
-<p class="quote"><em>내가 한 말</em> 단계를 다른 단계 근처에 놓으면 저절로 이어지는 것이 불편해서 끄게 했습니다.</p>
-<p class="res"><em>결과</em> 잇기는 점에서 선을 끌 때만 되고, 보조선과 격자는 그대로입니다.</p>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 사용자 요청으로 기록</span><strong>가까이 두기만 해도 연결되던 기능 끄기</strong>
+<p class="quote"><em>내가 한 말</em> 단계를 다른 단계 근처에 놓기만 해도 저절로 연결되는 게 불편해서 꺼 달라고 했습니다.</p>
+<p class="res"><em>결과</em> 이제 연결점에서 선을 끌어야만 연결됩니다. 정렬선과 격자는 그대로입니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/230" rel="noopener">PR #230</a> (제목 "근처 자동 잇기 끔")</p></li>
-<li><span class="proj">TechRadar 지도</span><span class="proj">본인 진술 + PR에 기능 기록</span><strong>속성 값을 색 칩으로 구분</strong>
-<p class="quote"><em>내가 한 말</em> 속성 값을 칩으로 구분해 한눈에 보이게 하자고 했습니다.</p>
-<p class="res"><em>결과</em> 사이드 패널의 속성이 노션식 색 칩(9색)으로 나옵니다.</p>
-<figure><img src="assets/techradar-chips.jpg" width="646" height="490" loading="lazy" alt="TechRadar 지도에서 @playwright/mcp를 고른 모습. 오른쪽 패널에 등급·종류·갈래·하는 일·만든 곳이 색 칩으로 나온다."><figcaption>PR #216의 결과. 운영 주소의 지도(로그인 전)에서 2026-11-23 캡처. 위쪽의 "수집 오류 2"는 캡처 시점의 실제 상태입니다.</figcaption></figure>
+<li><span class="proj">TechRadar 지도</span><span class="proj">본인 진술</span><strong>속성 값을 색 칩으로 구분</strong>
+<p class="quote"><em>내가 한 말</em> 속성 값을 칩으로 나눠 한눈에 보이게 하자고 했습니다.</p>
+<p class="res"><em>결과</em> 사이드 패널의 속성 값이 노션처럼 9가지 색 칩으로 표시됩니다.</p>
+<figure><img src="assets/techradar-chips.jpg" width="646" height="490" loading="lazy" alt="TechRadar 지도에서 @playwright/mcp를 고른 모습. 오른쪽 패널에 등급, 종류, 분류, 설명, 제작사가 색 칩으로 나온다."><figcaption>PR #216 결과. 2026-11-23 운영 사이트의 지도 화면(로그인 전)에서 캡처했습니다. 위쪽의 '수집 오류 2'는 캡처 당시 실제 상태입니다.</figcaption></figure>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/216" rel="noopener">PR #216</a></p></li>
-<li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술 + PR에 기능 기록</span><strong>가독성을 위해 섹션과 탭으로 나누기</strong>
-<p class="quote"><em>내가 한 말</em> 정보가 많아지니 섹션을 두어 나누자고 했습니다.</p>
-<p class="res"><em>결과</em> 단계 2개 이상을 Shift로 골라 이름을 붙여 묶는 섹션(공통 기술 칩 포함), 속성 서랍은 개요·관계·검증·이력 탭으로 나뉩니다.</p>
-<p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/221" rel="noopener">PR #221</a> · <a href="https://github.com/tempTechRadar/TechRadar/pull/209" rel="noopener">#209</a></p></li>
-<li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 "사용자 요청·승인"으로 기록</span><strong>가이드 캐릭터가 문제정의부터 제안</strong>
-<p class="res"><em>결과</em> 판 오른쪽 아래 로봇을 누르면 말풍선 대화로 문제정의부터 단계·기술을 제안합니다. "AI 가이드 · 제안"이라고 표시하고 AI는 제안만 합니다.</p>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">본인 진술</span><strong>정보가 많아져 섹션과 탭으로 나누기</strong>
+<p class="quote"><em>내가 한 말</em> 정보가 많아지니 섹션으로 나누자고 했습니다.</p>
+<p class="res"><em>결과</em> Shift로 단계를 두 개 이상 골라 이름을 붙이면 하나의 섹션으로 묶이고, 섹션에 공통으로 쓰인 기술이 칩으로 표시됩니다. 상세 패널은 개요, 관계, 검증, 이력 탭으로 나눴습니다.</p>
+<p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/221" rel="noopener">PR #221</a>, <a href="https://github.com/tempTechRadar/TechRadar/pull/209" rel="noopener">#209</a></p></li>
+<li><span class="proj">TechRadar 청사진</span><span class="proj">PR에 사용자 요청으로 기록</span><strong>가이드 캐릭터가 문제 정의부터 도와주기</strong>
+<p class="res"><em>결과</em> 보드 오른쪽 아래 로봇을 누르면 대화창이 열리고, 문제 정의부터 필요한 단계와 기술을 제안합니다. 화면에 'AI 가이드 · 제안'으로 표시해 AI는 제안만 한다는 걸 분명히 했습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/230" rel="noopener">PR #230</a></p></li>
-<li><span class="proj">TechRadar 전체</span><span class="proj">PR에 "사용자 승인" 인용</span><strong>쓰는 사람 입장으로 점검해 고칠 목록 확정</strong>
-<p class="quote"><em>내가 한 말</em> 점검 후 확정한 목록에 "전부 진행, 높음부터"라고 승인했습니다.</p>
-<p class="res"><em>결과</em> 알림 판단 카드는 단추를 먼저 두고 "보류"를 고르면 이유 칸이 열리게, 주 행동 단추는 한 화면에 하나만, 첫 점검 띠에 [위험·주의 보기], 청사진 첫 안내.</p>
+<li><span class="proj">TechRadar 전체</span><span class="proj">PR에 승인 원문</span><strong>사용자 입장 점검 후 고칠 목록 승인</strong>
+<p class="quote"><em>내가 한 말</em> 점검 결과로 정리된 고칠 목록에 "전부 진행, 높음부터"라고 승인했습니다.</p>
+<p class="res"><em>결과</em> 알림 카드는 처리 버튼을 앞에 두고, '보류'를 고르면 사유 입력칸이 열리게 했습니다. 한 화면의 주요 버튼은 하나로 줄였고, 첫 점검 결과 배너에는 [위험·주의 보기] 버튼을, 청사진에는 첫 사용 안내를 넣었습니다.</p>
 <p class="src"><a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a></p></li>
-</ul>
-
-<h3>Claude와 팀 QA가 찾아 고친 것 (내 아이디어 아님)</h3>
-<ul class="plain">
-<li>메뉴·입력칸의 클릭 칸 17~20px를 44px로 — 운영 화면을 Claude가 측정(<a href="https://github.com/tempTechRadar/TechRadar/pull/152" rel="noopener">TechRadar PR #152</a>)</li>
-<li>375px 상단 바 약 62px 잘림, 다크 모드 표 머리줄 대비 2.1:1 → 6.39:1 — 팀 사람 QA의 Fail을 추적(<a href="https://github.com/sf-patch-team/smart-factory/pull/68" rel="noopener">smart-factory PR #68</a>)</li>
-<li>화면에 그대로 보이던 UUID·마이크로초 시각을 이름·분 단위 시각으로(<a href="https://github.com/sf-patch-team/smart-factory/pull/67" rel="noopener">smart-factory PR #67</a>)</li>
-<li>읽기 실패가 "없음"처럼 보이던 곳에 "전부가 아닐 수 있어요" 안내(<a href="https://github.com/tempTechRadar/TechRadar/pull/94" rel="noopener">TechRadar PR #94</a>)</li>
 </ul>
 
 </div></div></div>
 </article>
 <article class="block" id="b-techradar" style="--c:var(--b3)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-techradar"><span class="no">3 / 7</span><span class="nm">TechRadar</span><span class="sub">깔아 둔 AI 도구가 안전한지 한눈에 보기</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-techradar"><span class="no">3 / 7</span><span class="nm">TechRadar</span><span class="sub">설치한 AI 도구가 안전한지 한눈에 보기</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-techradar"><div class="inner"><div class="pad">
-<p class="hsub">깔아 둔 AI 도구가 안전한지 한눈에 보기</p>
-<p class="tldr"><strong>한 줄 요약</strong> 깔아 둔 AI 도구가 안전한지 한눈에 보게 했습니다.<br>첫 커밋(11.16)에서 1주 안에 운영 화면 실측까지 갔고, 채점 정답 사례 12/12(가상 사례 위주), 첫 화면 중앙값 4.3→1.09초(한 PC 실측).</p>
+<p class="hsub">설치한 AI 도구가 안전한지 한눈에 보기</p>
+<p class="tldr"><strong>한 줄 요약</strong> 개발자가 설치한 AI 도구가 안전한지 보여 주는 서비스입니다.<br>시작 1주 만에 배포했고, 채점에서 정답 사례 12개를 모두 맞혔습니다(대부분 가상 사례). 첫 화면 로딩은 4.3초에서 1.09초로 줄었습니다(한 PC 기준).</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.11.16~11.23</span><span class="tag">Next.js · Supabase · Claude API</span></p>
 <dl>
-<dt>문제의식</dt><dd>스킬·MCP·플러그인을 소식에 따라 하나씩 깔다 보니, 무엇을 깔았는지·안전한지·더 나은 게 나왔는지 한눈에 볼 수 없고, 컴퓨터를 바꾸면 세팅을 옮기지 못한다.<br>근거는 팀 밖 인터뷰 2건(5명)이며, 초심자는 그룹 인터뷰뿐이고 손해 크기는 "모름"이라고 문서에 적혀 있다.<br><a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">docs/문제정의.md</a></dd>
-<dt>해결 발상</dt><dd>공개 GitHub 저장소만 읽고(<code>package.json</code>·<code>.mcp.json</code>·<code>.claude/skills/</code>), 결과는 "통과/주의/위험/찾지 못함" 네 등급으로 쉬운 이유와 함께 보여준다.<br>나중에 1차 목적을 "기술 지형 조망"으로 넓혔고(ADR 0028), 이 변경은 인터뷰로 확인하지 않았다고 문서가 적고 있다.</dd>
-<dt>솔루션</dt><dd>저장소 등록 → 읽기 → 취약점 DB(OSV) 대조 → 등급 → 알림과 판단 기록 → 기술 지도 → 청사진과 설치 프롬프트 내보내기.</dd>
+<dt>문제의식</dt><dd>스킬, MCP, 플러그인을 새 소식이 나올 때마다 하나씩 설치하다 보면 무엇을 설치했는지, 안전한지, 더 나은 대안이 나왔는지 알기 어렵습니다. 컴퓨터를 바꾸면 같은 환경을 다시 맞추기도 번거롭습니다.<br>팀 밖 사용자 5명을 인터뷰해 이 문제를 정했습니다. 다만 초보 사용자는 그룹 인터뷰 한 번뿐이라 피해 규모까지는 확인하지 못했습니다.<br><a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">docs/문제정의.md</a></dd>
+<dt>해결 발상</dt><dd>공개 GitHub 저장소의 설정 파일(<code>package.json</code>, <code>.mcp.json</code>, <code>.claude/skills/</code>)만 읽고, 결과를 통과, 주의, 위험, 찾지 못함의 네 등급과 쉬운 설명으로 보여 줍니다.<br>나중에 서비스의 1차 목적을 '기술 흐름 한눈에 보기'로 넓혔는데(ADR 0028), 이 방향 전환은 인터뷰로 다시 검증하지 못했습니다.</dd>
+<dt>솔루션</dt><dd>저장소를 등록하면 설정 파일을 읽어 취약점 DB(OSV)와 대조하고 등급을 매깁니다. 위험이 있으면 알림을 보내고 판단 기록을 남깁니다. 기술 지도와 청사진에서 전체 구성을 보고, 설치 프롬프트로 내보낼 수 있습니다.</dd>
 <dt>증거</dt><dd>
 <table>
-<tr><th>채점</th><td><span class="num">12/12</span> 정답 사례 등급 일치. 경계 사례 44개에서 놓침 0, 잘못 울림 0. 실수집은 8개뿐이고 나머지는 가상 사례. (eval/result.md, 11-21)</td></tr>
-<tr><th>속도</th><td>첫 화면 로드 중앙값 <span class="num">4.3초 → 1.09초</span> (함수 지역을 도쿄로 이동). 내 기술 2개, 한 PC·한 회선에서 Claude가 측정, 요구 조건은 50개. (PR #189, docs/qa.md)</td></tr>
-<tr><th>보안</th><td>비로그인 사용자가 호출할 수 있던 DB 함수 2개의 실행 권한을 좁힘(마이그레이션 <code>P-2_lock_functions</code>). 공개 목록 검사를 우회해 남에게 노출될 수 있던 문제를 자동 보안 검토가 짚어 수정(PR #223).</td></tr>
+<tr><th>채점</th><td>정답 사례 <span class="num">12/12</span> 등급 일치. 경계 사례 44개에서 미탐과 오탐 모두 0건입니다. 실제로 수집한 사례는 8개이고 나머지는 가상 사례입니다(eval/result.md, 11-21).</td></tr>
+<tr><th>속도</th><td>첫 화면 로딩 중앙값 <span class="num">4.3초 → 1.09초</span>. 서버 함수 지역을 도쿄로 옮긴 결과입니다. 등록 기술 2개로 한 PC와 한 회선에서 Claude가 측정했고, 요구 조건인 기술 50개로는 재지 못했습니다(PR #189, docs/qa.md).</td></tr>
+<tr><th>보안</th><td>로그인하지 않은 사용자도 호출할 수 있던 DB 함수 2개의 권한을 막았습니다(<code>P-2_lock_functions</code>). 자동 보안 검토에서 다른 사용자의 데이터가 노출될 수 있는 경로를 찾아 함께 고쳤습니다(PR #223).</td></tr>
 </table></dd>
 <dt>역할</dt><dd>
 <table>
-<tr><th>나</th><td>영역 A(지키기: 저장소 읽기·등급·수집기·기술 지도·청사진)의 방향 지시와 검수, 문제와 범위 결정. 합친 PR 199개 중 111개가 내 계정(11-21 기준).</td></tr>
-<tr><th>Claude</th><td>대부분의 구현과 PR 초안. 커밋 <code>Co-Authored-By</code>와 PR 본문 표기로 확인됨.<br>속도 측정도 Claude가 수행.</td></tr>
-<tr><th>팀</th><td>알림·판단 저장·적용 시나리오(팀원 h), 실행 기록·흐름 화면·관리자 화면·채점·위키(팀원 c).</td></tr>
+<tr><th>나</th><td>저장소 읽기, 보안 등급, 수집기, 기술 지도, 청사진 영역의 방향을 정하고 결과를 검수했습니다. 문제와 범위도 정했습니다. 병합된 PR 199개 중 111개가 제 계정입니다(11-21 기준).</td></tr>
+<tr><th>Claude</th><td>구현과 PR 초안 대부분, 속도 측정. 커밋의 <code>Co-Authored-By</code> 표기와 PR 본문으로 확인할 수 있습니다.</td></tr>
+<tr><th>팀</th><td>알림, 판단 저장, 적용 시나리오(팀원 h). 실행 기록, 흐름 화면, 관리자 화면, 채점, 위키(팀원 c).</td></tr>
 </table></dd>
 </dl>
-<figure class="tall"><img src="assets/techradar-map.jpg" width="800" height="1176" loading="lazy" alt="TechRadar 기술 지도 화면. 기술 500개가 MCP, 스킬, 플러그인, 개발 도구, 개념으로 묶여 방사형으로 퍼져 있고, 위쪽에 오늘·이번 주·이번 달 새 기술 수가 보인다."><figcaption>기술 지도(영역 A). 2026-11-23 <a href="https://techradar-theta.vercel.app" rel="noopener">운영 주소</a>에서 캡처한 로그인 전 화면. 위쪽의 "수집 오류 2"는 캡처 시점의 실제 상태.</figcaption></figure>
-<p class="limit">링크 안내: 팀 저장소는 임시 조직 소유라 비공개로 바뀌면 링크가 끊길 수 있어, 핵심 숫자와 설명은 위에 옮겨 적었습니다. 팀 종료 뒤 Claude 키가 회수되어, 개인 사본 저장소에서 AI를 Gemini 무료 API로 바꿔 운영합니다.<br>로그인 화면의 "둘러보기"(방문자별 임시 계정)나 "관리자로 둘러보기"(운영을 바꾸는 동작은 막힘)로 바로 써 볼 수 있습니다.<br>사용자 수·효과는 측정하지 않았습니다.</p>
-<p><a href="https://techradar-theta.vercel.app" rel="noopener">직접 써 보기</a> · <a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">팀 저장소</a> · <a href="https://github.com/sikomar00/techradar-archive/tree/portfolio-demo" rel="noopener">개인 사본(운영용)</a></p>
+<figure class="tall"><img src="assets/techradar-map.jpg" width="800" height="1176" loading="lazy" alt="TechRadar 기술 지도 화면. 기술 500개가 MCP, 스킬, 플러그인, 개발 도구, 개념으로 묶여 방사형으로 퍼져 있고, 위쪽에 오늘, 이번 주, 이번 달 새 기술 수가 보인다."><figcaption>기술 지도 화면. 2026-11-23 <a href="https://techradar-theta.vercel.app" rel="noopener">운영 사이트</a>에서 로그인 전 상태로 캡처했습니다. 위쪽의 '수집 오류 2'는 캡처 당시 실제 상태입니다.</figcaption></figure>
+<p class="limit">팀 저장소는 임시 조직 소유라 비공개로 바뀌면 링크가 끊길 수 있어, 핵심 숫자와 설명을 이 페이지에 옮겨 두었습니다. 팀 활동이 끝난 뒤 Claude API 키가 회수되어, 개인 사본에서 AI를 Gemini 무료 API로 바꿔 운영하고 있습니다.<br>로그인 화면의 '둘러보기'(방문자별 임시 계정)나 '관리자로 둘러보기'(운영 데이터를 바꾸는 동작은 막혀 있음)로 바로 써 볼 수 있습니다. 실제 사용자 수와 효과는 측정하지 않았습니다.</p>
+<p><a href="https://techradar-theta.vercel.app" rel="noopener">써 보기</a> · <a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">팀 저장소</a> · <a href="https://github.com/sikomar00/techradar-archive/tree/portfolio-demo" rel="noopener">개인 사본(운영용)</a></p>
 
 </div></div></div>
 </article>
@@ -350,167 +330,166 @@ table{font-size:1rem}
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-smartfactory"><span class="no">4 / 7</span><span class="nm">smart-factory</span><span class="sub">패치 조치의 근거를 한곳에 남기기</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-smartfactory"><div class="inner"><div class="pad">
 <p class="hsub">패치 조치의 근거를 한곳에 남기기</p>
-<p class="tldr"><strong>한 줄 요약</strong> 팀원 PR을 직접 돌려 4건을 지적하고 고쳤고, 팀 QA 29항목이 모두 통과했습니다(팀 합산). 데이터는 가상입니다.</p>
+<p class="tldr"><strong>한 줄 요약</strong> 취약점 패치를 미루거나 진행한 근거를 한곳에 기록하는 앱입니다. 팀원 PR을 실행해 4건을 지적하고 고쳤고, 팀 QA 29개 항목을 모두 통과했습니다(팀 합산). 데이터는 가상입니다.</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.10.22~10.29</span><span class="tag">Next.js · Supabase · Vitest</span></p>
 <dl>
-<dt>문제의식</dt><dd>설비·IT 담당자는 취약점 조치가 필요할 때 설치 버전과 장비 상태를 볼 곳이 없어 엑셀을 대조한다.<br>가동 때문에 미룬 건의 사유·기한·재검토일은 메일과 수첩에만 남는다.<br>이 문제는 <strong>가설</strong>이다: 인터뷰 5건은 AI가 연기한 가상 인터뷰였고, 실제 사람 메모는 1명뿐이다.<br>(<a href="https://github.com/sf-patch-team/smart-factory/blob/main/docs/01-prd.md" rel="noopener">docs/01-prd.md</a>)</dd>
-<dt>해결 발상</dt><dd>실제 장비에 패치를 실행하지 않고, 호환성과 해당 여부는 사람이 확인하게 하며, 결정과 근거를 이력으로 남기는 데만 집중한다.<br>시험 모드는 폐기하고 운영 DB 확인과 Vitest로 대체하기로 팀이 합의했다(10-28, docs/plan.md).</dd>
-<dt>솔루션</dt><dd>자산·위험 항목 화면, 요청 → 승인 → 처리 → 검증 → 완료 이력, 호환 근거 표, KEV·EPSS 일일 수집, 제조사 문서에서 규칙 후보를 뽑는 AI와 관리자 승인.</dd>
+<dt>문제의식</dt><dd>설비와 IT 담당자는 취약점 조치가 필요할 때 설치 버전과 장비 상태를 한곳에서 볼 수 없어 엑셀을 대조합니다. 가동 때문에 미룬 조치의 사유와 기한, 재검토일은 메일이나 수첩에만 남습니다.<br>다만 이 문제는 <strong>가설</strong>입니다. 인터뷰 5건은 AI가 연기한 가상 인터뷰였고, 실제 사람에게 들은 내용은 1명분뿐입니다. 다음 프로젝트인 TechRadar에서는 팀 밖 실제 사용자를 인터뷰했습니다.<br>(<a href="https://github.com/sf-patch-team/smart-factory/blob/main/docs/01-prd.md" rel="noopener">docs/01-prd.md</a>)</dd>
+<dt>해결 발상</dt><dd>실제 장비에 패치를 실행하지는 않습니다. 호환성과 적용 여부는 사람이 확인하고, 앱은 결정과 근거를 이력으로 남기는 데 집중합니다.<br>시험용 모드는 없애고 운영 DB 확인과 Vitest 테스트로 대신하기로 팀이 합의했습니다(10-28, docs/plan.md).</dd>
+<dt>솔루션</dt><dd>자산과 위험 항목 화면, 요청부터 승인, 처리, 검증, 완료까지 남는 이력, 호환 근거 표가 있습니다. KEV와 EPSS 데이터를 매일 수집하고, 제조사 문서에서 규칙 후보를 뽑아 주는 AI 기능은 관리자가 승인해야 반영됩니다.</dd>
 <dt>증거</dt><dd>
 <table>
-<tr><th>코드 리뷰</th><td>팀원 PR에서 <code>npm test</code> <span class="num">502개</span>를 직접 돌려 통과를 확인하고 4건을 지적(<code>aria-label</code>이 일반 <code>span</code>에서 지원되지 않는 접근성 문제 등). 이어 내가 #85에서 수정. (<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">PR #83</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>)</td></tr>
-<tr><th>QA</th><td>사람 3명이 나눈 운영 주소 QA 29항목이 수정 전 Pass 23·Fail 3·No Run 3에서 Pass 29·Fail 0이 됨.<br><em>팀 합산.</em> (docs/04-test-report.md)</td></tr>
-<tr><th>규모</th><td>팀 테스트 509개 통과 <em>(팀 합산, 내 몫 아님)</em>. 내 PR 31개 중 27개 병합, 커밋 29/135.</td></tr>
+<tr><th>코드 리뷰</th><td>팀원 PR에서 <code>npm test</code> <span class="num">502개</span>를 실행해 통과를 확인하고 4건을 지적했습니다. 일반 <code>span</code>에는 <code>aria-label</code>이 적용되지 않는 접근성 문제 같은 것들입니다. 지적한 내용은 제 PR에서 고쳤습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">PR #83</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>).</td></tr>
+<tr><th>QA</th><td>3명이 나눠 맡은 운영 사이트 QA 29개 항목이 수정 전 Pass 23, Fail 3, 미실행 3에서 Pass 29, Fail 0이 됐습니다. <em>팀 합산</em>입니다(docs/04-test-report.md).</td></tr>
+<tr><th>규모</th><td>팀 테스트 509개 통과(<em>팀 합산</em>). 제 PR 31개 중 27개가 병합됐고, 커밋은 전체 135개 중 29개입니다.</td></tr>
 </table></dd>
 <dt>역할</dt><dd>
 <table>
-<tr><th>나</th><td>역할 A: 요청자·관리자 화면 일부, 로그인 만료 후 작성 내용 복구(R-29), 호환 근거 표시(R-22), 권한 변경 서버(AD-08), 접근성·UI 점검과 평가 기준 점검 반영.</td></tr>
-<tr><th>Claude</th><td>구현 대부분과 평가 기준 109항목 점검 실행(.claude/skills).</td></tr>
-<tr><th>팀</th><td>자산·위험 화면(g), DB·KEV·EPSS 수집·AI 규칙 후보·배포·호환 규칙(j). 이 부분은 내 성과가 아님.</td></tr>
+<tr><th>나</th><td>요청자와 관리자 화면 일부, 로그인이 만료돼도 작성 중인 내용을 복구하는 기능, 호환 근거 표시, 권한 변경 서버 처리. 접근성과 UI 점검, 평가 기준 점검 결과를 반영했습니다.</td></tr>
+<tr><th>Claude</th><td>구현 대부분, 평가 기준 109개 항목 점검 실행.</td></tr>
+<tr><th>팀</th><td>자산과 위험 화면(팀원 g). DB, KEV와 EPSS 수집, AI 규칙 후보, 배포, 호환 규칙(팀원 j).</td></tr>
 </table></dd>
 </dl>
-<figure><img src="assets/smartfactory-requests.png" width="1500" height="900" loading="lazy" alt="smart-factory 패치 요청 화면. 승인 대기 1건, 요청 진행 9건 등 상태별 건수와, 신청 상태인 요청 1건이 대상 자산과 취약점 번호와 함께 표로 보인다."><figcaption>패치 요청 목록(요청→승인 흐름). 가상 회사 데이터. 출처: 팀 저장소 <code>발표/images</code>.</figcaption></figure>
-<p class="limit">팀 배포 주소가 내려가서, 팀이 남긴 데이터 백업(<code>backup-data</code>)을 새 DB에 그대로 되살려 다시 띄웠습니다. 팀원 이메일만 가렸습니다.<br>로그인 화면의 "관리자로 둘러보기"·"요청자로 둘러보기"로 들어가 승인·처리까지 눌러 볼 수 있고, 데이터는 매일 04:00(한국 시간)에 백업 상태로 되돌아갑니다.<br>AI 규칙 후보 기능과 KEV·EPSS 일일 수집은 꺼 두었습니다.</p>
-<p><a href="https://patchfactory.vercel.app" rel="noopener">직접 써 보기</a> · <a href="https://github.com/sf-patch-team/smart-factory" rel="noopener">팀 저장소</a></p>
+<figure><img src="assets/smartfactory-requests.png" width="1500" height="900" loading="lazy" alt="smart-factory 패치 요청 화면. 승인 대기 1건, 요청 진행 9건 등 상태별 건수와, 신청 상태인 요청 1건이 대상 자산과 취약점 번호와 함께 표로 보인다."><figcaption>패치 요청 목록(요청과 승인 흐름). 가상 회사 데이터입니다. 출처: 팀 저장소 <code>발표/images</code>.</figcaption></figure>
+<p class="limit">팀 배포 사이트가 내려가서, 팀이 남긴 데이터 백업(<code>backup-data</code>)을 새 DB에 되살려 다시 배포했습니다. 팀원 이메일만 가렸습니다.<br>로그인 화면의 '관리자로 둘러보기'나 '요청자로 둘러보기'로 들어가 승인과 처리까지 해 볼 수 있습니다. 데이터는 매일 04:00(한국 시간)에 백업 상태로 되돌아가고, AI 규칙 후보와 일일 수집 기능은 꺼 두었습니다.</p>
+<p><a href="https://patchfactory.vercel.app" rel="noopener">써 보기</a> · <a href="https://github.com/sf-patch-team/smart-factory" rel="noopener">팀 저장소</a></p>
 
 </div></div></div>
 </article>
 <article class="block" id="b-facility" style="--c:var(--b5)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-facility"><span class="no">5 / 7</span><span class="nm">Facility</span><span class="sub">예측이 기준선과 같아서 과제를 바꿈</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-facility"><span class="no">5 / 7</span><span class="nm">설비 대시보드</span><span class="sub">예측이 기준선과 같아서 과제를 바꾼 대시보드</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-facility"><div class="inner"><div class="pad">
-<p class="hsub">예측이 기준선과 같아서 과제를 바꿈</p>
-<p class="tldr"><strong>한 줄 요약</strong> 7일 예측이 기준선과 같다는 것을 확인하고 과제를 바꿨습니다. 같은 분할에서 AP 0.116 → 0.178 → 0.298(합성 데이터).</p>
+<p class="hsub">예측이 기준선과 같아서 과제를 바꾼 대시보드</p>
+<p class="tldr"><strong>한 줄 요약</strong> 7일 내 고장 예측이 단순 기준선과 다르지 않다는 걸 확인하고 과제를 바꿨습니다. 같은 데이터 분할에서 평균정밀도(AP)가 기준선 0.116, 0.178보다 높은 0.298이 나왔습니다(합성 데이터).</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.09.17~10.07</span><span class="tag">Dash · scikit-learn · pytest</span></p>
 <dl>
-<dt>문제의식</dt><dd>합성 설비 데이터(기계 10대 × 부품 20종 × 1,095일)에서 처음 목표는 "부품이 7일 안에 고장 표시될 확률"이었다.<br>같은 분할로 비교하니 기계×부품 과거 비율 기준선(AP 0.611)과 로지스틱 회귀(0.613)가 거의 같았다.</dd>
-<dt>해결 발상</dt><dd>기준선과 같다는 것을 확인한 뒤 주 과제를 "기계 단위로 당일 센서를 보고 고위험일인지 판별"로 바꿨다.<br>이 과제는 사전 예측이 아니다.<br>같은 분할에서 검증 AP가 가장 높은 모델은 LR이었다(화면 "선택" 열).</dd>
-<dt>솔루션</dt><dd>현황·기계 상세·모델 비교·데이터 4개 화면, 판정 임계값 슬라이더 재계산, PDF·Excel 내보내기. 모델 비교는 기준선 A·B와 같은 분할로 다시 구성.</dd>
+<dt>문제의식</dt><dd>합성 설비 데이터(기계 10대, 부품 20종, 1,095일)로 처음 세운 목표는 '부품이 7일 안에 고장 날 확률' 예측이었습니다.<br>그런데 같은 조건으로 비교해 보니, 기계와 부품별 과거 고장 비율만 쓴 기준선(AP 0.611)과 로지스틱 회귀(0.613)의 성능이 거의 같았습니다.</dd>
+<dt>해결 발상</dt><dd>모델이 기준선보다 나을 게 없다는 걸 확인한 뒤, 과제를 '그날의 센서 값으로 기계가 고위험 상태인지 판별'로 바꿨습니다. 미래를 미리 예측하는 과제는 아니라는 점도 분명히 했습니다.<br>같은 분할에서 검증 AP가 가장 높은 모델은 로지스틱 회귀(LR)였습니다.</dd>
+<dt>솔루션</dt><dd>현황, 기계 상세, 모델 비교, 데이터의 4개 화면이 있고, 판정 기준값을 슬라이더로 바꾸면 결과가 다시 계산됩니다. PDF와 Excel로 내보낼 수 있습니다. 모델 비교 화면은 기준선 두 개와 같은 분할로 다시 구성했습니다.</dd>
 <dt>증거</dt><dd>
 <table>
-<tr><th>모델</th><td>기준 12, 시험 1,650 기계·일, 고위험 비율 0.116. 평균정밀도(AP) 기준선 A <span class="num">0.116</span> → 기준선 B <span class="num">0.178</span> → LR <span class="num">0.298</span> (RF 0.237). ROC-AUC LR 0.759. 합성 데이터라 현장 성능이 아님. (README §2)</td></tr>
-<tr><th>한계</th><td>LR 경보 100건 중 실제 고위험일은 약 26건. 영향 변수 1위가 센서가 아니라 <code>plant_code</code>. (README)</td></tr>
-<tr><th>접근성</th><td>axe-core로 4개 화면 모두 위반 0건. (docs/a11y/summary.md)</td></tr>
-<tr><th>디버깅</th><td>기계 전환 첫 클릭 무시, 표 정렬 경쟁 상태, 디자인 CSS 미로드를 Playwright로 재현해 수정. (docs/troubleshooting_log.md)</td></tr>
+<tr><th>모델</th><td>평가 데이터 1,650건(기계별 하루 단위), 고위험 비율 0.116. 평균정밀도(AP)는 기준선 A <span class="num">0.116</span>, 기준선 B <span class="num">0.178</span>, LR <span class="num">0.298</span>(RF 0.237)이고, LR의 ROC-AUC는 0.759입니다. 합성 데이터라 현장 성능은 아닙니다(README §2).</td></tr>
+<tr><th>한계</th><td>LR이 경보를 100번 울리면 실제 고위험일은 약 26번입니다. 영향이 가장 큰 변수가 센서 값이 아니라 공장 코드(<code>plant_code</code>)였습니다(README).</td></tr>
+<tr><th>접근성</th><td>axe-core 검사에서 4개 화면 모두 위반 0건입니다(docs/a11y/summary.md).</td></tr>
+<tr><th>디버깅</th><td>기계를 바꿀 때 첫 클릭이 무시되는 문제, 표 정렬이 꼬이는 문제, 디자인 CSS가 로드되지 않는 문제를 Playwright로 재현해 고쳤습니다(docs/troubleshooting_log.md).</td></tr>
 </table></dd>
 <dt>역할</dt><dd>
 <table>
-<tr><th>나</th><td>화면·데이터 연동, 접근성, 2,937줄 파일의 화면별 분할, 모델 비교 재구성.</td></tr>
-<tr><th>Claude</th><td>구현 대부분(PR 본문 표기).</td></tr>
-<tr><th>팀</th><td>기계 고장 점수·등급 모델, 부품군 진단(팀원 1), 로그인·MySQL 감사 로그·정답 후보 비교(팀원 2). 이 부분은 내 성과가 아님.</td></tr>
+<tr><th>나</th><td>화면과 데이터 연동, 접근성, 2,937줄짜리 파일을 화면별로 나누는 작업, 모델 비교 재구성.</td></tr>
+<tr><th>Claude</th><td>구현 대부분(PR 본문에 표기).</td></tr>
+<tr><th>팀</th><td>기계 고장 점수와 등급 모델, 부품군 진단(팀원 1). 로그인, MySQL 감사 로그, 정답 후보 비교(팀원 2).</td></tr>
 </table></dd>
 </dl>
-<figure><img src="assets/facility-model.png" width="1366" height="768" loading="lazy" alt="설비 대시보드 화면 3 모델·예측. 기계 고위험일 판별 과제의 모델 비교표에서 기준 A, 기준 B, 로지스틱 회귀, 랜덤 포레스트, HGB의 평균정밀도와 ROC-AUC가 나란히 보인다."><figcaption>화면 ③ 모델·예측. 합성 데이터. 출처: 저장소 <code>docs/images</code>.</figcaption></figure>
-<figure><img src="assets/facility-overview.png" width="1366" height="768" loading="lazy" alt="설비 대시보드 화면 1 현황. 고위험일·고위험 비율 요약 숫자, 점검 우선순위 표, 기계별 상태와 스파크라인이 보인다."><figcaption>화면 ① 현황. 합성 데이터. 출처: 저장소 <code>docs/images</code>.</figcaption></figure><p class="limit">모든 데이터는 합성입니다. 로그인 없이 화면 4개·임계값 슬라이더·PDF/Excel 내보내기를 써 볼 수 있습니다. 오래 접속이 없었다면 첫 화면이 몇 초 늦게 뜰 수 있습니다.</p>
-<p><a href="https://fpm-dashboard-three.vercel.app" rel="noopener">직접 써 보기</a> · <a href="https://github.com/sikomar00/Facility-Predictive-Maintenance-Dashboard" rel="noopener">저장소</a></p>
+<figure><img src="assets/facility-model.png" width="1366" height="768" loading="lazy" alt="설비 대시보드의 모델 비교 화면. 고위험일 판별 과제에서 기준 A, 기준 B, 로지스틱 회귀, 랜덤 포레스트, HGB의 평균정밀도와 ROC-AUC가 나란히 보인다."><figcaption>화면 ③ 모델 비교. 합성 데이터. 출처: 저장소 <code>docs/images</code>.</figcaption></figure>
+<figure><img src="assets/facility-overview.png" width="1366" height="768" loading="lazy" alt="설비 대시보드의 현황 화면. 고위험일 수와 비율 요약, 점검 우선순위 표, 기계별 상태와 추세선이 보인다."><figcaption>화면 ① 현황. 합성 데이터. 출처: 저장소 <code>docs/images</code>.</figcaption></figure><p class="limit">모든 데이터는 합성입니다. 로그인 없이 4개 화면과 슬라이더, PDF와 Excel 내보내기를 써 볼 수 있습니다. 한동안 접속이 없었다면 첫 화면이 몇 초 늦게 뜰 수 있습니다.</p>
+<p><a href="https://fpm-dashboard-three.vercel.app" rel="noopener">써 보기</a> · <a href="https://github.com/sikomar00/Facility-Predictive-Maintenance-Dashboard" rel="noopener">저장소</a></p>
 
 </div></div></div>
 </article>
 <article class="block" id="b-onetry" style="--c:var(--b6)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-onetry"><span class="no">6 / 7</span><span class="nm">OneTryEsEn</span><span class="sub">영어를 다리 삼아 스페인어를 배우는 한 줄 사전 (2026.10.07, 개인)</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-onetry"><span class="no">6 / 7</span><span class="nm">OneTryEsEn</span><span class="sub">영어를 다리 삼아 스페인어를 배우는 한 줄 사전</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-onetry"><div class="inner"><div class="pad">
-<p class="hsub">영어를 다리 삼아 스페인어를 배우는 한 줄 사전 (2026.10.07, 개인)</p>
-<p class="tldr"><strong>한 줄 요약</strong> 스페인어를 영어와 대조해 배울 때의 불편(사전 두 개, 문장 구조 비교, 번역 검증)을 입력 한 번으로 풀려고 만든 개인 프로젝트. 하루 만에 만들었고 테스트 46개가 통과했습니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.10.07 (하루)</span><span class="tag">Python 표준 라이브러리 · 바닐라 JS · NVIDIA NIM</span></p>
-<figure class="fit"><img src="assets/onetry-result.webp" width="2000" height="1844" loading="lazy" alt="OneTryEsEn 문장 조회 화면. 한국어 문장 '저는 어제 친구와 영화를 봤어요'를 입력하자 영어·스페인어·한국어 카드가 나란히 나오고, 아래에 한마디와 같은 색으로 짝지은 문장 요소 대응 표가 있다. 오른쪽에는 배틀 아레나와 단어 도감이 있다."><figcaption>문장 하나를 입력한 결과. 영어·스페인어·한국어 카드가 항상 같은 순서로 나오고, 아래에 같은 색으로 짝지은 문장 요소 대응이 보입니다. 오른쪽은 번역을 기다리는 동안의 배틀 아레나와 단어 도감입니다.</figcaption></figure>
+<p class="hsub">영어를 다리 삼아 스페인어를 배우는 한 줄 사전</p>
+<p class="tldr"><strong>한 줄 요약</strong> 스페인어를 영어와 나란히 놓고 배울 때 생기는 불편(사전을 두 번 찾기, 문장 구조 맞추기, 번역 확인)을 입력 한 번으로 해결하려고 만든 개인 프로젝트입니다. 하루 만에 만들었고 테스트 46개를 통과했습니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.10.07 (하루)</span><span class="tag">Python 표준 라이브러리 · 바닐라 JS · NVIDIA NIM</span></p>
+<figure class="fit"><img src="assets/onetry-result.webp" width="2000" height="1844" loading="lazy" alt="OneTryEsEn 문장 조회 화면. 한국어 문장 '저는 어제 친구와 영화를 봤어요'를 입력하자 영어, 스페인어, 한국어 카드가 나란히 나오고, 아래에 같은 색으로 짝지은 문장 요소 대응 표가 있다. 오른쪽에는 배틀 아레나와 단어 도감이 있다."><figcaption>문장 하나를 입력한 결과. 영어, 스페인어, 한국어 카드가 항상 같은 순서로 나오고, 아래에 같은 색으로 짝지은 문장 요소가 보입니다. 오른쪽은 번역을 기다리는 동안 즐기는 배틀 아레나와 단어 도감입니다.</figcaption></figure>
 <dl>
 <dt>문제의식</dt>
-<dd>스페인어는 한국어보다 <strong>영어와 나란히 놓고 볼 때 더 직관적으로</strong> 이해됩니다(제 학습 경험).<br>그런데 영어 문장을 옆에 두고 대조하려면 사전을 따로 찾고 문장 구조까지 직접 맞춰 봐야 합니다.
+<dd>스페인어는 한국어보다 <strong>영어와 나란히 놓고 볼 때 더 직관적으로</strong> 이해됩니다(제 학습 경험).<br>그런데 영어 문장을 옆에 두고 대조하려면 사전을 따로 찾고 문장 구조까지 맞춰 봐야 합니다.
 <ul class="pain">
-<li><strong>사전이 둘</strong>한국어 사전과 영어 사전을 따로 찾아야 한다</li>
-<li><strong>구조 비교</strong>어순·주어 생략이 달라 어느 단어가 어느 단어에 대응하는지 직접 맞춰야 한다</li>
-<li><strong>검증 불가</strong>번역이 맞는지 확인할 단서가 없어 틀린 뜻을 외울 위험이 있다</li>
+<li><strong>사전이 둘</strong>한국어 사전과 영어 사전을 따로 찾아야 합니다.</li>
+<li><strong>구조 비교</strong>어순과 주어 생략 방식이 달라, 어느 단어가 어느 단어에 대응하는지 맞춰 봐야 합니다.</li>
+<li><strong>검증 불가</strong>번역이 맞는지 확인할 단서가 없어 틀린 뜻을 외울 수 있습니다.</li>
 </ul>
-<span class="mute">기획서의 5 Whys가 같은 세 가지를 짚습니다(<a href="https://github.com/sikomar00/OneTryEsEn/blob/main/docs/기획_한장.md" rel="noopener">docs/기획_한장.md</a>). "영어가 더 직관적"이라는 출발점은 제 학습 경험이고, 사용자 조사는 하지 않았습니다.</span></dd>
+<span class="mute">기획서의 5 Whys 분석도 같은 세 가지를 짚었습니다(<a href="https://github.com/sikomar00/OneTryEsEn/blob/main/docs/기획_한장.md" rel="noopener">docs/기획_한장.md</a>). "영어가 더 직관적"이라는 출발점은 제 학습 경험이고, 사용자 조사는 하지 않았습니다.</span></dd>
 <dt>해결 발상</dt>
-<dd>불편 하나에 설계 하나씩 대응합니다.
+<dd>불편 하나에 해결책 하나씩 대응했습니다.
 <table>
 <tr><th>불편</th><th>설계</th></tr>
-<tr><td>사전이 둘</td><td>입력은 한 번, 출력은 EN | ES | KO 카드를 <strong>항상 같은 순서</strong>로. 눈이 가는 자리를 고정합니다.</td></tr>
-<tr><td>구조 비교</td><td>문장을 <strong>뜻 단위로 쪼개 같은 색으로 짝짓기</strong>. 동사가 끝에 오는 한국어도 뜻 기준으로 연결합니다.</td></tr>
+<tr><td>사전이 둘</td><td>한 번 입력하면 EN, ES, KO 카드가 <strong>항상 같은 순서</strong>로 나옵니다. 시선이 가는 자리를 고정했습니다.</td></tr>
+<tr><td>구조 비교</td><td>문장을 <strong>뜻 단위로 나눠 같은 색으로 짝지어</strong> 보여 줍니다. 동사가 끝에 오는 한국어도 뜻 기준으로 연결합니다.</td></tr>
 <tr><td>검증 불가</td><td>모델이 낸 영어 번역을 <strong>Wiktionary 정의와 대조</strong>해 확인 여부를 표시합니다.</td></tr>
 </table>
-번역을 기다리는 10~40초는 <strong>배틀 아레나</strong>로 채워 공부가 지루하지 않게 했습니다.<br>대안은 기획서 4장에서 비교했습니다(그대로 유지, 일반 번역 앱, 사전 사이트, 유료 구독). 일반 번역 앱은 정확도가 더 낫거나 비슷할 수 있어서, 이 도구의 가치는 정확도가 아니라 <strong>한 화면 대조와 검증 단서</strong>에 둡니다.<br>기획서는 이를 못 살리면 채택 이유가 없다고 스스로 적었습니다.</dd>
+번역을 기다리는 10~40초는 <strong>배틀 아레나</strong>로 채워 공부가 지루하지 않게 했습니다.<br>대안은 기획서 4장에서 비교했습니다(그대로 쓰기, 일반 번역 앱, 사전 사이트, 유료 구독). 일반 번역 앱이 더 정확하거나 비슷할 수 있어서, 이 도구의 가치는 정확도가 아니라 <strong>한 화면 대조와 검증 단서</strong>에 두었습니다. 이 두 가지를 살리지 못하면 쓸 이유가 없다는 점도 기획서에 적어 두었습니다.</dd>
 <dt>솔루션</dt>
 <dd><ul class="feat">
-<li><strong>한 칸 입력, 세 언어 출력</strong> — EN | ES | KO 카드가 항상 같은 순서로 나란히 나옵니다.<br>입력 언어는 자동으로 감지하고 직접 지정할 수도 있습니다.</li>
-<li><strong>문장 요소 대응</strong> — 문장을 의미 단위로 쪼개 세 언어를 같은 색으로 짝지어 보여 줍니다.<br>어순이 다른 한국어(동사가 끝에 옴)도 뜻 기준으로 연결되고, 칸에 마우스를 올리면 세 문장에서 동시에 강조됩니다.</li>
-<li><strong>단어 모드: 사전 + 백과</strong> — 단어 하나를 조회하면 Wiktionary 정의와 Wikipedia 요약·이미지를 함께 보여 줍니다.<br>위키 사진은 도트 아트로 바꿔 화면 분위기에 맞춥니다.</li>
-<li><strong>번역 교차 검증</strong> — 모델이 낸 영어 번역이 Wiktionary 정의에 실제로 있는지 대조해 <code>사전 확인됨</code> / <code>찾지 못함</code>을 표시합니다.<br>모델이 틀려도 알아챌 수 있게 하려는 장치입니다.</li>
-<li><strong>내 단어 도감</strong> — 저장, 검색, CSV 내보내기, 발음(브라우저 내장 TTS). 5개 저장할 때마다 레벨이 오르고, 데이터는 내 브라우저에만 저장됩니다.</li>
-<li><strong>배틀 아레나</strong> — 검색 1회마다 한 판이 진행되어 번역을 기다리는 시간을 채웁니다.</li>
+<li><strong>한 칸 입력, 세 언어 출력</strong> EN, ES, KO 카드가 항상 같은 순서로 나란히 나옵니다. 입력 언어는 자동으로 감지하며, 수동으로 지정할 수도 있습니다.</li>
+<li><strong>문장 요소 대응</strong> 문장을 의미 단위로 나눠 세 언어를 같은 색으로 짝지어 보여 줍니다. 어순이 다른 한국어도 뜻 기준으로 연결되고, 칸에 마우스를 올리면 세 문장에서 함께 강조됩니다.</li>
+<li><strong>단어 모드: 사전과 백과</strong> 단어 하나를 조회하면 Wiktionary 정의와 Wikipedia 요약, 이미지를 함께 보여 줍니다. 위키 사진은 도트 아트로 바꿔 화면 분위기에 맞췄습니다.</li>
+<li><strong>번역 교차 검증</strong> 모델이 낸 영어 번역이 Wiktionary 정의에 실제로 있는지 대조해 <code>사전 확인됨</code> 또는 <code>찾지 못함</code>을 표시합니다. 모델이 틀려도 알아챌 수 있게 하려는 장치입니다.</li>
+<li><strong>내 단어 도감</strong> 저장, 검색, CSV 내보내기, 발음 듣기(브라우저 내장 TTS)를 지원합니다. 5개를 저장할 때마다 레벨이 오르고, 데이터는 내 브라우저에만 저장됩니다.</li>
+<li><strong>배틀 아레나</strong> 검색할 때마다 한 판씩 진행되어 번역을 기다리는 시간을 채웁니다.</li>
 </ul></dd>
 <dt>구현 결과와 증거</dt>
 <dd><table>
-<tr><th>테스트</th><td><span class="num">46개</span> 통과(Python 3.9·3.12). (<a href="https://github.com/sikomar00/OneTryEsEn/actions/runs/37701475295" rel="noopener">GitHub Actions</a>)</td></tr>
-<tr><th>속도</th><td>번역 3카드까지 약 7~10초, 문장 대응까지 모두 도착하는 데 약 20~40초(2026-10-07 직접 측정). 같은 입력을 다시 조회하면 결과 캐시로 약 7초에서 3ms로 줄어듭니다.</td></tr>
-<tr><th>엔진 교체</th><td>MyMemory는 신뢰도 점수가 정확성과 어긋났습니다(<code>안녕</code> ko→es가 <code>annyo</code>, 가장 높은 점수 0.91이 단어 하나 빠진 다른 문장). 그래서 LLM(NVIDIA NIM)으로 바꿨습니다.</td></tr>
-<tr><th>모델 선정</th><td>목록에 있어도 못 쓰는 모델이 있어 실측으로 골랐습니다.<br>기본은 5~10초(nemotron-3-super-120b-a12b), 50~76초 걸리는 모델 2개는 폴백, 404·410·60초 무응답·JSON 형식 미준수 모델은 제외했습니다.</td></tr>
-<tr><th>검증 장치</th><td>교차 검증이 <code>casa</code>→<code>house</code>는 확인하고 틀린 값 <code>banana</code>는 ✗로 잡아냈습니다.<br>문장 대응은 모델이 준 조각이 실제 문장의 부분 문자열일 때만 인정합니다(환각 방지).</td></tr>
-<tr><th>보안</th><td>사용자 입력을 <code>&lt;text&gt;</code> 태그로 감싸 "데이터일 뿐 명령이 아님"을 명시했습니다(프롬프트 인젝션 방어). 요청 제한은 IP당 분당 16회입니다(설계값, 부하 테스트는 하지 않음).</td></tr>
-<tr><th>규모</th><td>서버는 Python 표준 라이브러리만 쓰고(외부 패키지 없음), 화면은 프레임워크 없는 ES 모듈입니다.<br>개발은 하루(커밋 8개)였습니다.</td></tr>
+<tr><th>테스트</th><td><span class="num">46개</span> 통과(Python 3.9, 3.12). (<a href="https://github.com/sikomar00/OneTryEsEn/actions/runs/37701475295" rel="noopener">GitHub Actions</a>)</td></tr>
+<tr><th>속도</th><td>번역 카드 3개가 뜨기까지 약 7~10초, 문장 대응까지 모두 나오는 데 약 20~40초 걸립니다(2026-10-07 측정). 같은 문장을 다시 조회하면 캐시 덕분에 약 7초에서 3ms로 줄어듭니다.</td></tr>
+<tr><th>엔진 교체</th><td>처음 쓴 MyMemory는 신뢰도 점수가 정확도와 맞지 않았습니다. "안녕"을 스페인어로 바꾸면 <code>annyo</code>가 나왔고, 점수가 가장 높은 0.91짜리 결과는 단어가 하나 빠진 다른 문장이었습니다. 그래서 LLM(NVIDIA NIM)으로 바꿨습니다.</td></tr>
+<tr><th>모델 선정</th><td>제공 목록에 있어도 실제로는 쓸 수 없는 모델이 있어, 하나씩 호출해 보고 골랐습니다. 기본 모델은 5~10초(nemotron-3-super-120b-a12b)이고, 50~76초 걸리는 모델 2개는 예비로 두었습니다. 오류(404, 410)가 나거나 60초 안에 답하지 않거나 JSON 형식을 지키지 않는 모델은 뺐습니다.</td></tr>
+<tr><th>검증 장치</th><td>교차 검증에서 <code>casa</code>를 <code>house</code>로 옮긴 번역은 확인으로, 일부러 넣은 오답 <code>banana</code>는 ✗로 표시됐습니다.<br>문장 대응은 모델이 준 조각이 실제 문장 안에 그대로 있을 때만 인정해, 모델이 지어낸 결과를 걸러 냅니다.</td></tr>
+<tr><th>보안</th><td>사용자 입력을 <code>&lt;text&gt;</code> 태그로 감싸 "데이터일 뿐 명령이 아님"을 명시했습니다(프롬프트 인젝션 방어). 요청은 IP당 분당 16회로 제한했습니다. 설계값이며 부하 테스트는 하지 않았습니다.</td></tr>
+<tr><th>규모</th><td>서버는 외부 패키지 없이 Python 표준 라이브러리만 쓰고, 화면은 프레임워크 없는 ES 모듈입니다. 개발 기간은 하루(커밋 8개)였습니다.</td></tr>
 </table></dd>
 <dt>역할</dt>
 <dd><table>
-<tr><th>나</th><td>문제 정의(제 학습 경험에서 출발), 기능 구성(한 칸 입력·문장 요소 대응·교차 검증·도감), 결과 검수.</td></tr>
-<tr><th>Claude</th><td>구현 전체(서버·화면·테스트·CI). 저장소 커밋 8개 모두에 Claude 공동 작성 표기가 있습니다.</td></tr>
+<tr><th>나</th><td>문제 정의(제 학습 경험에서 출발), 기능 구성(한 칸 입력, 문장 요소 대응, 교차 검증, 단어 도감), 결과 검수.</td></tr>
+<tr><th>Claude</th><td>서버, 화면, 테스트, CI까지 구현 전체. 커밋 8개 모두에 Claude 공동 작성 표기가 있습니다.</td></tr>
 <tr><th>팀</th><td>없음(개인 프로젝트).</td></tr>
 </table></dd>
 </dl>
-<p class="limit">한계: 사용자 조사와 효과 측정은 하지 않았고, 교차 검증은 단어 모드 기준입니다.<br>공개 배포본은 무료 API라 조회에 몇 초 걸리고 IP당 분당 16회로 제한됩니다.</p>
-<p><a href="https://onetryesen.vercel.app" rel="noopener">직접 써 보기</a> · <a href="https://github.com/sikomar00/OneTryEsEn" rel="noopener">저장소</a> · <a href="https://github.com/sikomar00/OneTryEsEn/actions/runs/37701475295" rel="noopener">CI 실행</a> · <a href="https://github.com/sikomar00/OneTryEsEn/blob/main/docs/기획_한장.md" rel="noopener">기획서</a></p>
+<p class="limit">사용자 조사와 효과 측정은 하지 않았고, 교차 검증은 단어 모드에서만 동작합니다. 공개 배포본은 무료 API를 써서 조회에 몇 초 걸리고 IP당 분당 16회로 제한됩니다.</p>
+<p><a href="https://onetryesen.vercel.app" rel="noopener">써 보기</a> · <a href="https://github.com/sikomar00/OneTryEsEn" rel="noopener">저장소</a> · <a href="https://github.com/sikomar00/OneTryEsEn/actions/runs/37701475295" rel="noopener">CI 실행</a> · <a href="https://github.com/sikomar00/OneTryEsEn/blob/main/docs/기획_한장.md" rel="noopener">기획서</a></p>
 </div></div></div>
 </article>
 <article class="block" id="b-himedi" style="--c:var(--b7)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-himedi"><span class="no">7 / 7</span><span class="nm">HiMedi</span><span class="sub">아이에게 명상이 지루한 이유를 전달 방식에서 찾아 AR 놀이로 바꾼 앱 (2023.10~11, 5인 팀)</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-himedi"><span class="no">7 / 7</span><span class="nm">HiMedi</span><span class="sub">아이에게 지루한 명상을 AR 놀이로 바꾼 앱</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-himedi"><div class="inner"><div class="pad">
-<p class="hsub">아이에게 명상이 지루한 이유를 전달 방식에서 찾아 AR 놀이로 바꾼 앱 (2023.10~11, 5인 팀)</p>
-<p class="tldr"><strong>한 줄 요약</strong> "아이들에게 명상은 지루할 수밖에 없을까?"라는 질문에서 출발해 촛불·숫자 세기·만다라 명상을 AR 놀이로 바꾼 앱. 초등학교 시연을 거쳐 2023 XR 디바이스 콘텐츠 메이커톤 우수상(README 기재). 저는 앱 UI·이미지 인식·인터랙션 구조를 맡았습니다.</p><p class="mute"><span class="tag">팀 5인(기획 2 · 디자인 1 · 개발 2)</span><span class="tag">2023.10.01~11.24 (약 8주)</span><span class="tag">Unity · Vuforia · Android</span></p>
-<figure class="fit"><img src="assets/himedi-mandala.jpg" width="1150" height="590" loading="lazy" alt="HiMedi 앱 화면. 카메라로 명상북 페이지를 비추자 만다라 그래픽이 책 위에 겹쳐 보인다. 위쪽에 '책을 화면에 비춰주세요' 안내가 있다."><figcaption>AR 만다라 명상 화면. 카메라가 명상북 페이지를 인식하면 만다라가 그 위에 나타납니다. 출처: 팀이 올린 시연 영상(<a href="https://youtu.be/f85FlpePHr0" rel="noopener">YouTube</a>)의 한 장면.</figcaption></figure>
+<p class="hsub">아이에게 지루한 명상을 AR 놀이로 바꾼 앱</p>
+<p class="tldr"><strong>한 줄 요약</strong> "아이들에게 명상은 지루할 수밖에 없을까?"라는 질문에서 출발해, 촛불 바라보기와 숫자 세기, 만다라 명상을 AR 놀이로 바꾼 앱입니다. 초등학교에서 시연했고 2023 XR 디바이스 콘텐츠 메이커톤에서 우수상을 받았습니다. 저는 앱 UI와 이미지 인식, 인터랙션 구조를 맡았습니다.</p><p class="mute"><span class="tag">팀 5인(기획 2 · 디자인 1 · 개발 2)</span><span class="tag">2023.10.01~11.24 (약 8주)</span><span class="tag">Unity · Vuforia · Android</span></p>
+<figure class="fit"><img src="assets/himedi-mandala.jpg" width="1150" height="590" loading="lazy" alt="HiMedi 앱 화면. 카메라로 명상북 페이지를 비추자 만다라 그래픽이 책 위에 겹쳐 보인다. 위쪽에 '책을 화면에 비춰주세요' 안내가 있다."><figcaption>AR 만다라 명상 화면. 카메라가 명상북 페이지를 인식하면 그 위에 만다라가 나타납니다. 출처: 팀이 올린 시연 영상(<a href="https://youtu.be/f85FlpePHr0" rel="noopener">YouTube</a>)의 한 장면.</figcaption></figure>
 <dl>
 <dt>문제의식</dt>
-<dd><strong>아이들에게 명상은 지루할 수밖에 없을까?</strong> XR 콘텐츠 공모전을 준비하며 계속 맴돌던 질문입니다.
+<dd><strong>아이들에게 명상은 지루할 수밖에 없을까?</strong> XR 콘텐츠 공모전을 준비하며 계속 붙잡고 있던 질문입니다.
 <ul class="pain">
-<li><strong>효과는 알려졌지만 지루하다</strong>명상은 집중력·정서 안정에 도움이 되지만, 아이가 가만히 앉아 호흡에만 집중하기는 쉽지 않다</li>
-<li><strong>제 경험</strong>명상 수업에서도 몰입하는 초반 몇 분 사이에 벗어나고 싶은 마음이 들었다</li>
-<li><strong>가설: 문제는 전달 방식</strong>기존 콘텐츠는 녹화된 안내를 그대로 따라가는 방식이다.<br>같은 공간에서 강사의 안내를 받고 사람들과 함께한 수업은 몰입이 어렵지 않았다</li>
+<li><strong>효과는 알지만 지루하다</strong>명상은 집중력과 정서 안정에 도움이 되지만, 아이가 가만히 앉아 호흡에만 집중하기는 쉽지 않습니다.</li>
+<li><strong>제 경험</strong>명상 수업에서도 처음 몇 분 사이에 벗어나고 싶은 마음이 들었습니다.</li>
+<li><strong>가설: 문제는 전달 방식</strong>기존 콘텐츠는 녹화된 안내를 따라가는 방식입니다. 반면 같은 공간에서 강사의 안내를 받으며 사람들과 함께한 수업은 몰입하기 어렵지 않았습니다.</li>
 </ul>
-<span class="mute">첫 번째 칸은 프로젝트 README(<a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a>)의 문제 설명이고, 두 번째와 세 번째 칸은 제 수업 경험에서 나온 서술입니다.<br>기존 콘텐츠 전반을 조사한 것은 아닙니다.</span></dd>
+<span class="mute">첫 번째 칸은 프로젝트 README(<a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a>)의 문제 설명이고, 두 번째와 세 번째 칸은 제 수업 경험입니다. 기존 콘텐츠 전반을 조사하지는 않았습니다.</span></dd>
 <dt>해결 발상</dt>
-<dd>수업에서 몰입이 쉬웠던 건 같은 공간에서 안내를 받고 사람들과 함께했기 때문이라고 보고, <strong>녹화된 안내를 따라가는 방식</strong> 대신 명상 기법 3가지를 화면 속 물체와 상호작용하는 AR로 바꿨습니다.<br>원칙은 <strong>몰입</strong>입니다.
+<dd>수업에서 몰입이 쉬웠던 건 같은 공간에서 안내를 받고 사람들과 함께했기 때문이라고 봤습니다. 그래서 <strong>녹화된 안내를 따라가는 방식</strong> 대신, 명상 기법 3가지를 화면 속 물체와 상호작용하는 AR로 바꿨습니다. 기준은 <strong>몰입</strong>이었습니다.
 <table>
 <tr><th>명상 기법</th><th>AR 구현</th><th>몰입 장치</th></tr>
-<tr><td>촛불 바라보기</td><td>마이크 입력에 반응해 촛불이 흔들리거나 꺼진다</td><td>일렁임을 따라가며 호흡이 조절된다</td></tr>
-<tr><td>숫자 세기</td><td>호흡에 맞춰 숫자가 차례로 나타난다(들숨·날숨 페이스 메이커)</td><td>숫자가 호흡 속도를 이끈다</td></tr>
-<tr><td>만다라 색칠</td><td>명상북 페이지를 비추면 만다라가 AR로 나타나고 색을 입힌다</td><td>제가 칠한 그대로 살아 움직이는 만다라(제 서술)</td></tr>
+<tr><td>촛불 바라보기</td><td>마이크 소리에 반응해 촛불이 흔들리거나 꺼집니다.</td><td>일렁임을 따라가며 호흡을 조절합니다.</td></tr>
+<tr><td>숫자 세기</td><td>호흡에 맞춰 숫자가 차례로 나타납니다.</td><td>숫자가 들숨과 날숨의 속도를 이끕니다.</td></tr>
+<tr><td>만다라 색칠</td><td>명상북 페이지를 비추면 만다라가 AR로 나타나고 색을 입힐 수 있습니다.</td><td>내가 칠한 만다라가 그대로 살아 움직입니다(제 서술).</td></tr>
 </table>
 전용 교구인 <strong>AR 명상북</strong>(Vuforia 이미지 타겟)을 카메라로 비추면 페이지마다 다른 콘텐츠가 열립니다.</dd>
 <dt>솔루션</dt>
 <dd><ul class="feat">
-<li><strong>AR 색칠하기</strong> — 카메라가 명상북 페이지를 인식하면 3D 오브젝트 위에 실시간으로 색을 입힐 수 있습니다.</li>
-<li><strong>숫자 카운팅</strong> — 호흡에 맞춰 숫자가 순차적으로 등장하며 들숨·날숨 페이스 메이커 역할을 합니다.</li>
-<li><strong>촛불 일렁임</strong> — 마이크 입력에 반응해 촛불이 흔들리거나 꺼지는 인터랙션으로 호흡 조절을 시각적으로 유도합니다.</li>
-<li><strong>이미지 타겟 인식</strong> — Vuforia로 명상북 각 페이지를 인식하고 페이지별 콘텐츠를 불러옵니다.</li>
+<li><strong>AR 색칠하기</strong> 카메라가 명상북 페이지를 인식하면 3D 오브젝트 위에 실시간으로 색을 입힐 수 있습니다.</li>
+<li><strong>숫자 세기</strong> 호흡에 맞춰 숫자가 차례로 나타나 들숨과 날숨의 속도를 안내합니다.</li>
+<li><strong>촛불 일렁임</strong> 마이크 소리에 반응해 촛불이 흔들리거나 꺼지면서 호흡 조절을 눈으로 보여 줍니다.</li>
+<li><strong>이미지 타겟 인식</strong> Vuforia로 명상북의 각 페이지를 인식해 페이지별 콘텐츠를 불러옵니다.</li>
 </ul></dd>
 <dt>구현 결과와 증거</dt>
 <dd><table>
-<tr><th>시연</th><td>개발을 마치고 초등학교의 협조를 얻어 아이들 앞에서 시연했습니다.<br>학교 시연용이라고 적은 커밋이 남아 있습니다(<a href="https://github.com/sikomar00/HiMedi/commit/28cf644" rel="noopener">28cf644</a> <code>for simul in School</code> 11-02, <a href="https://github.com/sikomar00/HiMedi/commit/6d172d1" rel="noopener">6d172d1</a> <code>for school</code> 11-04). 시연 영상: <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">YouTube</a></td></tr>
-<tr><th>아이들의 반응</th><td>"화면에서 살아 움직이는 가상의 물체와 상호작용하며 진행한 명상이 재밌어서 그 순간 게임 생각이 안 났다"는 말을 들었습니다.<br><em>제 서술이며, 기록으로 남은 숫자는 없습니다.</em></td></tr>
-<tr><th>수상</th><td>2023 XR 디바이스 콘텐츠 메이커톤 <strong>우수상</strong>(정보통신산업진흥원, 2023.11). 프로젝트 README 기재이며 외부 증빙 링크는 없습니다.</td></tr>
-<tr><th>개발 기록</th><td>공개 저장소 main의 2023년 커밋 16개(10-31~11-11)가 모두 제 계정입니다.<br>숫자 이미지를 0~10 오브젝트로 만들기(<a href="https://github.com/sikomar00/HiMedi/commit/a6a3379" rel="noopener">a6a3379</a>), AR 장면의 배경음·타이머 효과음(<a href="https://github.com/sikomar00/HiMedi/commit/82be73a" rel="noopener">82be73a</a>), 계속하기 UI(<a href="https://github.com/sikomar00/HiMedi/commit/941831f" rel="noopener">941831f</a>), 타이머 설정(<a href="https://github.com/sikomar00/HiMedi/commit/d3c1064" rel="noopener">d3c1064</a>).</td></tr>
-<tr><th>측정</th><td>아이들의 몰입·집중이 얼마나 달라졌는지는 숫자로 측정하지 않았습니다.</td></tr>
+<tr><th>시연</th><td>개발을 마친 뒤 초등학교의 협조를 얻어 아이들 앞에서 시연했습니다.<br>학교 시연용이라고 적은 커밋이 남아 있습니다(<a href="https://github.com/sikomar00/HiMedi/commit/28cf644" rel="noopener">28cf644</a> <code>for simul in School</code> 11-02, <a href="https://github.com/sikomar00/HiMedi/commit/6d172d1" rel="noopener">6d172d1</a> <code>for school</code> 11-04). 시연 영상: <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">YouTube</a></td></tr>
+<tr><th>아이들의 반응</th><td>"화면에서 살아 움직이는 가상의 물체와 상호작용하며 진행한 명상이 재밌어서 그 순간 게임 생각이 안 났다"는 말을 들었습니다.<br><em>제가 들은 말이며, 숫자로 남은 기록은 없습니다.</em></td></tr>
+<tr><th>수상</th><td>2023 XR 디바이스 콘텐츠 메이커톤 <strong>우수상</strong>(정보통신산업진흥원, 2023.11).</td></tr>
+<tr><th>개발 기록</th><td>공개 저장소 main의 2023년 커밋 16개(10-31~11-11)가 모두 제 계정입니다.<br>숫자 이미지를 0~10 오브젝트로 만들기(<a href="https://github.com/sikomar00/HiMedi/commit/a6a3379" rel="noopener">a6a3379</a>), AR 장면의 배경음과 타이머 효과음(<a href="https://github.com/sikomar00/HiMedi/commit/82be73a" rel="noopener">82be73a</a>), 계속하기 UI(<a href="https://github.com/sikomar00/HiMedi/commit/941831f" rel="noopener">941831f</a>), 타이머 설정(<a href="https://github.com/sikomar00/HiMedi/commit/d3c1064" rel="noopener">d3c1064</a>).</td></tr>
+<tr><th>측정</th><td>아이들의 몰입도 변화는 숫자로 재지 않았고, 시연 반응은 관찰한 수준입니다.</td></tr>
 </table></dd>
 <dt>역할</dt>
 <dd><table>
-<tr><th>나</th><td>기획·개발 양쪽에 참여했고, 앱 전체 UI와 메인 콘텐츠, 이미지 타겟 인식과 페이지별 콘텐츠 호출, 메인 화면 인터랙션, 색칠·숫자 카운팅·촛불 일렁임의 상호작용 구조 설계를 맡았습니다(프로젝트 README 기재).</td></tr>
-<tr><th>Claude</th><td>2023년 개발 당시 커밋에 AI 공동 작성 표기가 없습니다(저장소 커밋 24개 모두 해당).</td></tr>
+<tr><th>나</th><td>기획과 개발에 모두 참여했습니다. 앱 전체 UI와 메인 콘텐츠, 이미지 타겟 인식과 페이지별 콘텐츠 호출, 메인 화면 인터랙션, 색칠과 숫자 세기, 촛불 인터랙션의 구조를 맡았습니다(프로젝트 README).</td></tr>
+<tr><th>Claude</th><td>없음. 커밋 24개 중 AI 공동 작성 표기가 있는 커밋은 없습니다.</td></tr>
 <tr><th>팀</th><td>기획 2명, 디자인 1명, 다른 개발자 1명. 스토리보드와 발표 자료는 팀 산출물로 README에 올라 있습니다.</td></tr>
 </table></dd>
 <dt>배운 점</dt>
 <dd><blockquote class="learn">문제를 풀 때는 당연하게 받아들여지는 방식부터 의심하고, 사용자 입장에서 출발해야 한다.<br>기술을 적용하는 것 자체보다, 기술이 사용자의 경험을 어떻게 바꿀 수 있는지를 고민하는 것이 중요하다.</blockquote>
-이후 작업에서도 같은 원칙을 쓰려고 했습니다(예: TechRadar의 쓰는 사람 입장 점검, <a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>).</dd>
+이후 작업에서도 같은 원칙을 지키려 했습니다(예: TechRadar의 사용자 입장 점검, <a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>).</dd>
 </dl>
-<p class="limit">한계: 아이들의 몰입·집중 변화는 숫자로 측정하지 않았고, 시연 반응은 관찰 수준입니다.</p>
 <p><a href="https://github.com/sikomar00/HiMedi" rel="noopener">저장소</a> · <a href="https://youtu.be/f85FlpePHr0" rel="noopener">메인 기능 시연</a> · <a href="https://youtu.be/txzosnhA6E4?t=29" rel="noopener">초등학생 대상 시연</a></p>
 </div></div></div>
 </article>
@@ -525,7 +504,7 @@ table{font-size:1rem}
 <button type="button" class="book" style="--c:var(--b2);--h:246px" aria-haspopup="dialog" data-b="ux">아이디어 기록</button>
 <button type="button" class="book" style="--c:var(--b3);--h:252px" aria-haspopup="dialog" data-b="techradar">TechRadar</button>
 <button type="button" class="book" style="--c:var(--b4);--h:238px" aria-haspopup="dialog" data-b="smartfactory">smart-factory</button>
-<button type="button" class="book" style="--c:var(--b5);--h:224px" aria-haspopup="dialog" data-b="facility">Facility</button>
+<button type="button" class="book" style="--c:var(--b5);--h:224px" aria-haspopup="dialog" data-b="facility">설비 대시보드</button>
 <button type="button" class="book" style="--c:var(--b6);--h:246px" aria-haspopup="dialog" data-b="onetry">OneTryEsEn</button>
 <button type="button" class="book" style="--c:var(--b7);--h:214px" aria-haspopup="dialog" data-b="himedi">HiMedi</button>
 </div>
@@ -536,7 +515,7 @@ table{font-size:1rem}
 <div id="dlg-body"></div>
 </dialog>
 
-<p class="mute" id="limits">합성·가상 데이터, 한 PC 실측, 팀 합산 숫자 같은 조건은 각 책의 해당 숫자 옆에 적었습니다.</p>
+<p class="mute" id="limits">합성 데이터나 가상 사례, 한 PC에서 잰 값, 팀 합산처럼 조건이 붙는 숫자는 각 책에서 숫자 옆에 조건을 적었습니다.</p>
 
 <section id="contact">
 <h2>연락</h2>
@@ -703,7 +682,7 @@ table{font-size:1rem}
 
   document.querySelectorAll('.book').forEach(function(btn){btn.addEventListener('click',function(){
     var b=document.getElementById('b-'+btn.dataset.b);
-    document.getElementById('dlg-title').textContent=b.querySelector('.nm').textContent+' — '+b.querySelector('.sub').textContent;
+    document.getElementById('dlg-title').textContent=b.querySelector('.nm').textContent+': '+b.querySelector('.sub').textContent;
     var body=document.getElementById('dlg-body');body.innerHTML='';
     body.appendChild(b.querySelector('.pad').cloneNode(true));
     dlg.style.setProperty('--dc',getComputedStyle(b).getPropertyValue('--c'));

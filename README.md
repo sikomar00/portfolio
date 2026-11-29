@@ -1,6 +1,6 @@
 # 김영식 포트폴리오
 
-현업의 반복 업무를 직접 자동화하고, AI로 시제품까지 만들어 검증하는 AX 기획자. 구현은 Claude에게 지시해 만들고, 문제 정의·범위 결정·검증을 맡습니다.
+현장의 반복 업무를 AI로 줄이고, 필요한 도구는 시제품으로 만들어 확인하는 AX 기획자입니다. 구현은 AI(Claude, ChatGPT)에게 맡기고, 무엇을 왜 만들지 정한 뒤 결과가 맞는지 확인합니다.
 
 - **포트폴리오:** https://kim-portfolio-virid.vercel.app
 - **이력서:** https://kim-portfolio-virid.vercel.app/resume.html (AX·업무 자동화 기획) · [서비스 기획·PM판](https://kim-portfolio-virid.vercel.app/resume.html?v=pm)
