@@ -41,7 +41,7 @@ figcaption{color:var(--mute);font-size:.85rem;margin-top:6px}
 @media (max-width:600px){h1{font-size:1.6rem}th{width:4.5em}}
 @media print{body{background:#fff;color:#000}.card{break-inside:avoid}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-:root{--b1:#3d3d3a;--b2:#8a2f5a;--b3:#1d5873;--b4:#a3391f;--b5:#2a6139;--b6:#5f3a85;--b7:#7a4f00;--plank:#8a8a82}
+:root{--b1:#3d3d3a;--b2:#8a2f5a;--b3:#1d5873;--b4:#a3391f;--b5:#2a6139;--b6:#5f3a85;--b7:#7a4f00;--b8:#2c6e6a;--plank:#8a8a82}
 html{scroll-padding-top:90px}
 html:not(.native){overflow-anchor:none}
 html.native main>:not(.story){overflow-anchor:none}
@@ -196,13 +196,14 @@ table{font-size:1rem}
       <li style="--c:var(--b6)"><a href="https://onetryesen.vercel.app" rel="noopener"><b>OneTryEsEn</b><span>스페인어 한 줄 사전</span></a></li>
     </ul>
     <p class="demos-note">HiMedi는 Unity AR 앱이라 웹에서 열 수 없어 <a href="https://youtu.be/f85FlpePHr0" rel="noopener">시연 영상</a>으로 대신합니다.</p>
+    <p class="demos-note">Notidian은 Chrome 확장이라 <a href="https://chromewebstore.google.com/detail/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener">웹스토어</a>에서 설치합니다. 지금은 심사 중이라 그 전에는 <a href="https://github.com/sikomar00/notidian" rel="noopener">저장소</a>의 설치 방법으로 써 볼 수 있습니다.</p>
   </nav>
 </header>
 <div class="story-tools"><span class="mute">스크롤하면 책이 차례로 펼쳐집니다.</span><span class="tools-btns"><button type="button" id="theme">밝게 보기</button><button type="button" id="openall" aria-pressed="false">모두 펼쳐 보기</button></span></div>
 <section class="story" aria-label="여정과 작업. 스크롤하면 책이 차례로 펼쳐집니다">
 <div class="hwrap"><div class="hstage"><div class="htrack">
 <article class="block open" id="b-intro" style="--c:var(--b1)">
-<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 7</span><span class="nm">나</span><span class="sub">반복되는 일을 AI로 줄이는 기획자</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 8</span><span class="nm">나</span><span class="sub">반복되는 일을 AI로 줄이는 기획자</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-intro"><div class="inner"><div class="pad">
 <p class="hsub">반복되는 일을 AI로 줄이는 기획자</p>
 <p class="mute">프로젝트 기록은 공개 저장소의 커밋과 PR, 문서를 근거로 썼고 링크를 함께 걸었습니다. 회사 업무처럼 공개 자료가 없는 내용은 따로 표시했습니다. 프로젝트 코드는 대부분 제가 요청하고 Claude가 작성했습니다.</p>
@@ -243,13 +244,14 @@ table{font-size:1rem}
   <li><strong>2026.09~10 설비 대시보드</strong><br>예측 성능이 기준선과 같다는 걸 확인하고 과제를 바꿨습니다.</li>
   <li><strong>2026.10.07 OneTryEsEn</strong><br>번역 엔진을 점수 대신 실측으로 골라 바꿨습니다. 하루 만에 만든 개인 프로젝트입니다.</li>
   <li><strong>2026.10 말 smart-factory</strong><br>3인 팀에서 팀원 PR을 실행해 리뷰하고, 지적한 부분을 고쳤습니다.</li>
+  <li><strong>2026.11.13~14 Notidian</strong><br>노션 연결 그래프를 혼자 쓰려고 만든 Chrome 확장입니다. 구현 전에 시험부터 해서 가능한지 확인했습니다. 웹스토어 심사 중입니다.</li>
   <li><strong>2026.11 TechRadar</strong><br>1주 동안 채점, 속도 측정, 보안 수정까지 마쳤습니다.</li>
 </ol>
 
 </div></div></div>
 </article>
 <article class="block" id="b-ux" style="--c:var(--b2)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-ux"><span class="no">2 / 7</span><span class="nm">아이디어 기록</span><span class="sub">제가 낸 아이디어와 구현 결과</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-ux"><span class="no">2 / 8</span><span class="nm">아이디어 기록</span><span class="sub">제가 낸 아이디어와 구현 결과</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-ux"><div class="inner"><div class="pad">
 <p class="hsub">제가 낸 아이디어와 구현 결과</p>
 <p class="mute">TechRadar를 쓰면서 제가 먼저 제안한 기능과, 그 결과 저장소에 남은 기능입니다. 구현은 Claude가 했습니다.<br>요청 문장이 PR에 그대로 남아 있으면 따옴표로 인용했고, 그렇지 않은 항목은 '본인 진술'로 표시했습니다.</p>
@@ -296,8 +298,62 @@ table{font-size:1rem}
 
 </div></div></div>
 </article>
+<article class="block" id="b-notidian" style="--c:var(--b8)">
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-notidian"><span class="no">3 / 8</span><span class="nm">Notidian</span><span class="sub">노션 페이지 사이의 연결을 그래프로 보여 주는 Chrome 확장</span><span class="chev" aria-hidden="true"></span></button></h2>
+<div class="body" id="body-notidian"><div class="inner"><div class="pad">
+<p class="hsub">노션 페이지 사이의 연결을 그래프로 보여 주는 Chrome 확장</p>
+<p class="tldr"><strong>한 줄 요약</strong> 노션에는 옵시디언처럼 페이지 사이의 연결을 한눈에 보는 화면과 백링크가 없어서, 제가 매일 쓰려고 만든 Chrome 확장입니다. 노션 공식 API로 읽기만 하고, 모든 처리는 브라우저 안에서 합니다. 단위 테스트 129개, 자동 화면 점검 111개를 통과했고, 지금 Chrome 웹스토어 심사 중입니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.11.13~11.14 개발, 11.28 웹스토어 제출</span><span class="tag">TypeScript · Chrome Manifest V3 · force-graph</span></p>
+<figure class="fit"><img src="assets/notidian-selected.jpg" width="1280" height="800" loading="lazy" alt="Notidian 그래프 화면. 파란 원(페이지)과 주황 네모(DB 항목)가 선으로 이어져 있고, '프로젝트 A 기획'을 고르자 오른쪽 패널에 받은 연결 2개와 보낸 연결 6개가 나온다. 연결 줄 아래에는 'relation · 속성 '관련 문서'', '@언급 '자세한 요청·응답은 API 명세를 따른다''처럼 연결된 이유가 적혀 있다."><figcaption>페이지 하나를 고른 화면. 오른쪽에 받은 연결과 보낸 연결이 나오고, 줄마다 왜 연결됐는지(relation 속성 이름, @언급한 문장)가 보입니다. 확장에 들어 있는 가짜 예시 데이터로 찍은 웹스토어 제출용 스크린샷이라 실제 노션 내용은 없습니다.</figcaption></figure>
+<dl>
+<dt>문제의식</dt>
+<dd>노션에서는 @언급과 링크로 페이지끼리 서로 가리킬 수 있습니다.<br>그런데 그 연결을 <strong>지도처럼 한눈에 보는 화면</strong>이 없습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/01-problem.md" rel="noopener">문제 정의</a>).
+<ul class="pain">
+<li><strong>연결이 안 보임</strong>페이지를 하나씩 열어야 그 페이지가 가리키는 곳이 보입니다.</li>
+<li><strong>백링크 없음</strong>"이 페이지를 가리키는 다른 페이지"를 찾기 어렵습니다.</li>
+<li><strong>이유를 모름</strong>두 페이지가 연결된 걸 알아도, 어떤 문장의 @언급인지 relation 속성인지 확인하려면 노션을 열어 찾아야 합니다.</li>
+</ul>
+<span class="mute">사용자는 저 한 명입니다. 옵시디언에서 쓰던 그래프 뷰와 백링크를 노션 안에서 쓰고 싶은 마음에서 출발했고, 다른 사용자 조사는 하지 않았습니다.</span></dd>
+<dt>해결 발상</dt>
+<dd>노션에는 백링크를 알려 주는 공식 API가 없습니다.<br>그래서 <strong>모든 페이지를 한 번 읽어 연결을 직접 모으는</strong> 방식을 골랐습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/adr/0001-official-api-full-index.md" rel="noopener">ADR 0001</a>).
+<table>
+<tr><th>후보</th><th>판단</th></tr>
+<tr><td>열린 페이지의 화면만 읽기</td><td>설정은 필요 없지만 백링크와 전체 그래프를 만들 수 없어서 뺐습니다.</td></tr>
+<tr><td>노션 웹앱 내부의 비공식 API</td><td>더 빠를 수 있지만 약관 위반 가능성과 예고 없는 변경 위험이 있어 뺐습니다.</td></tr>
+<tr><td><strong>공식 API로 전체 읽기(채택)</strong></td><td>느리지만 허용된 길입니다. 처음 한 번 읽는 데 몇 분 걸리는 문제는 이어 읽기와 바뀐 페이지만 다시 읽기로 줄였습니다.</td></tr>
+</table>
+토큰과 노션 내용은 <strong>브라우저 밖으로 내보내지 않기로</strong> 했습니다. 서버도 통계 수집도 없습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/adr/0002-browser-only.md" rel="noopener">ADR 0002</a>).<br>구현 전에 이 방식이 실제로 되는지 <strong>8가지 시험</strong>부터 했습니다. 브라우저에서 노션 API 호출, 읽기 전용 토큰의 읽기 범위, 읽는 시간 등을 확인했고, 실패하면 구현을 멈추기로 정해 두었습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/spike-results.md" rel="noopener">시험 결과</a>).</dd>
+<dt>솔루션</dt>
+<dd><ul class="feat">
+<li><strong>연결 그래프</strong> — 페이지와 DB 항목은 점으로, @언급, 본문 링크, "페이지로 연결" 블록, relation은 선으로 그립니다.<br>옆 패널, 가운데 창, 전체 화면 중 골라 띄우고, 옆 패널은 지금 보는 노션 페이지를 따라갑니다.</li>
+<li><strong>백링크와 연결 근거</strong> — 고른 페이지의 받은 연결과 보낸 연결을 보여 주고, 줄마다 왜 연결됐는지(어떤 문장의 @언급인지, 어느 relation 속성인지) 적습니다. 선에 마우스를 올려도 같은 근거가 나옵니다.</li>
+<li><strong>경로 찾기</strong> — 두 페이지 사이의 가장 짧은 길(6단계까지)과 단계마다 이어진 이유를 보여 줍니다.</li>
+<li><strong>연결 안 된 언급</strong> — 페이지 제목이 다른 페이지 본문에 글자로만 적힌 곳을 찾아 줍니다. 누르면 그 페이지가 열려서 바로 @언급을 걸 수 있습니다.</li>
+<li><strong>다시 볼 페이지</strong> — 오래 안 고친 페이지, 무작위 페이지, 아무 연결이 없는 페이지 중 하나를 꺼내 보여 줍니다.</li>
+<li><strong>설치 전 둘러보기</strong> — 토큰을 넣기 전에도 가짜 예시 데이터로 그래프를 써 볼 수 있습니다. 그 밖에 색 그룹, 주변만 보기, 목록 보기, PNG·CSV 내보내기, 자동 다시 읽기가 있습니다.</li>
+</ul></dd>
+<dt>구현 결과와 증거</dt>
+<dd><table>
+<tr><th>테스트</th><td>단위 테스트 <span class="num">129개</span>, 헤드리스 Chrome 자동 화면 점검 <span class="num">111개</span>를 통과했습니다. 화면 점검은 가짜 데이터로 돌리고 실제 노션에는 접속하지 않습니다. Chrome, Edge, Whale에서 확인했습니다.</td></tr>
+<tr><th>먼저 한 시험</th><td>시험에서 문서에 없던 사실 두 가지를 찾아 설계에 반영했습니다.<br>DB를 가리키는 링크를 페이지로 읽으면 오류(400)가 나서, 그런 링크는 "읽을 수 없는 페이지"로 처리하지 않고 그래프에서 뺐습니다. 또 수정 시각이 분 단위로 내림돼 같은 분에 고친 내용을 놓칠 수 있어서, 최근에 고친 페이지는 다음에 한 번 더 읽게 했습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/spike-results.md" rel="noopener">시험 결과</a>).</td></tr>
+<tr><th>속도</th><td>점 2,000개에서 배치 중 화면이 16fps로 끊겼습니다. 측정해 보니 계산의 약 65%가 점끼리 밀어내는 힘이어서 그 힘이 닿는 거리를 제한했고, <strong>16fps → 27fps</strong>, 가장 긴 멈춤은 0.69~0.76초 → 0.21초가 됐습니다. 목표였던 30fps에는 못 미쳤습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/qa-guide.md" rel="noopener">QA 기록</a>).</td></tr>
+<tr><th>사용성 과제</th><td>"두 페이지가 왜 연결됐는지 2분 안에 말하기" 같은 과제를 만들어 놓고 보니, 당시 기능으로는 풀 수 없었습니다. 그래서 연결 근거를 다음 작업 1순위로 올렸고, 이것이 지금의 연결 근거와 경로 찾기가 됐습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/13-link-evidence-path.md" rel="noopener">설계 문서</a>).</td></tr>
+<tr><th>코드 리뷰</th><td>기능을 마칠 때마다 코드 리뷰를 돌려 23차까지 기록했습니다. 첫 리뷰의 지적 24건 중 23건은 고쳤고 1건은 그대로 두기로 했으며, 그중에는 색인이 끝나지 않고 계속 도는 문제 같은 재현된 버그 5건이 있었습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/review-20261113.md" rel="noopener">리뷰 기록</a>).</td></tr>
+<tr><th>개인정보</th><td>노션에는 읽기 요청만 보내고, 접속하는 곳은 노션 두 곳뿐입니다. 토큰은 "브라우저를 닫으면 지우기"를 고를 수 있습니다.</td></tr>
+<tr><th>규모</th><td>커밋 108개. 이틀 동안 기능을 만들고(103개), 11월 28일에 웹스토어 제출 자료를 준비했습니다.</td></tr>
+</table></dd>
+<dt>역할</dt>
+<dd><table>
+<tr><th>나</th><td>문제 정의(제 노션 사용 경험), 문제 정의·화면 흐름·PRD·Spec 문서를 단계마다 승인, 기능 우선순위 결정, 실제 노션 데이터로 사용자 QA, 웹스토어 공개 결정과 제출.</td></tr>
+<tr><th>Claude</th><td>문서 초안, 구현 전체, 테스트, 자동 화면 점검, 코드 리뷰. 커밋 108개 모두에 Claude 공동 작성 표기가 있습니다.</td></tr>
+<tr><th>팀</th><td>없음(개인 프로젝트).</td></tr>
+</table></dd>
+</dl>
+<p class="limit">사용자는 저 한 명이고 효과(찾는 시간 절감)는 재지 않았습니다. 처음 몇 가지 시험은 실제 Chrome이 아닌 다른 Chromium 브라우저에서 했고, 점이 수천 개인 큰 계정에서의 속도는 가짜 데이터로만 쟀습니다. 웹스토어는 아직 심사 중입니다.</p>
+<p><a href="https://chromewebstore.google.com/detail/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener">웹스토어(심사 중)</a> · <a href="https://github.com/sikomar00/notidian" rel="noopener">저장소(설치 방법)</a> · <a href="https://github.com/sikomar00/notidian/blob/main/docs/01-problem.md" rel="noopener">문제 정의</a> · <a href="https://github.com/sikomar00/notidian/tree/main/docs/adr" rel="noopener">ADR</a> · <a href="https://github.com/sikomar00/notidian/blob/main/PRIVACY.md" rel="noopener">개인정보처리방침</a></p>
+</div></div></div>
+</article>
 <article class="block" id="b-techradar" style="--c:var(--b3)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-techradar"><span class="no">3 / 7</span><span class="nm">TechRadar</span><span class="sub">설치한 AI 도구가 안전한지 한눈에 보기</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-techradar"><span class="no">4 / 8</span><span class="nm">TechRadar</span><span class="sub">설치한 AI 도구가 안전한지 한눈에 보기</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-techradar"><div class="inner"><div class="pad">
 <p class="hsub">설치한 AI 도구가 안전한지 한눈에 보기</p>
 <p class="tldr"><strong>한 줄 요약</strong> 개발자가 설치한 AI 도구가 안전한지 보여 주는 서비스입니다.<br>시작 1주 만에 배포했고, 채점에서 정답 사례 12개를 모두 맞혔습니다(대부분 가상 사례). 첫 화면 로딩은 4.3초에서 1.09초로 줄었습니다(한 PC 기준).</p>
@@ -327,7 +383,7 @@ table{font-size:1rem}
 </div></div></div>
 </article>
 <article class="block" id="b-smartfactory" style="--c:var(--b4)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-smartfactory"><span class="no">4 / 7</span><span class="nm">smart-factory</span><span class="sub">패치 조치의 근거를 한곳에 남기기</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-smartfactory"><span class="no">5 / 8</span><span class="nm">smart-factory</span><span class="sub">패치 조치의 근거를 한곳에 남기기</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-smartfactory"><div class="inner"><div class="pad">
 <p class="hsub">패치 조치의 근거를 한곳에 남기기</p>
 <p class="tldr"><strong>한 줄 요약</strong> 취약점 패치를 미루거나 진행한 근거를 한곳에 기록하는 앱입니다. 팀원 PR을 실행해 4건을 지적하고 고쳤고, 팀 QA 29개 항목을 모두 통과했습니다(팀 합산). 데이터는 가상입니다.</p>
@@ -357,7 +413,7 @@ table{font-size:1rem}
 </div></div></div>
 </article>
 <article class="block" id="b-facility" style="--c:var(--b5)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-facility"><span class="no">5 / 7</span><span class="nm">설비 대시보드</span><span class="sub">예측이 기준선과 같아서 과제를 바꾼 대시보드</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-facility"><span class="no">6 / 8</span><span class="nm">설비 대시보드</span><span class="sub">예측이 기준선과 같아서 과제를 바꾼 대시보드</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-facility"><div class="inner"><div class="pad">
 <p class="hsub">예측이 기준선과 같아서 과제를 바꾼 대시보드</p>
 <p class="tldr"><strong>한 줄 요약</strong> 7일 내 고장 예측이 단순 기준선과 다르지 않다는 걸 확인하고 과제를 바꿨습니다. 같은 데이터 분할에서 평균정밀도(AP)가 기준선 0.116, 0.178보다 높은 0.298이 나왔습니다(합성 데이터).</p>
@@ -388,7 +444,7 @@ table{font-size:1rem}
 </div></div></div>
 </article>
 <article class="block" id="b-onetry" style="--c:var(--b6)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-onetry"><span class="no">6 / 7</span><span class="nm">OneTryEsEn</span><span class="sub">영어를 다리 삼아 스페인어를 배우는 한 줄 사전</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-onetry"><span class="no">7 / 8</span><span class="nm">OneTryEsEn</span><span class="sub">영어를 다리 삼아 스페인어를 배우는 한 줄 사전</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-onetry"><div class="inner"><div class="pad">
 <p class="hsub">영어를 다리 삼아 스페인어를 배우는 한 줄 사전</p>
 <p class="tldr"><strong>한 줄 요약</strong> 스페인어를 영어와 나란히 놓고 배울 때 생기는 불편(사전을 두 번 찾기, 문장 구조 맞추기, 번역 확인)을 입력 한 번으로 해결하려고 만든 개인 프로젝트입니다. 하루 만에 만들었고 테스트 46개를 통과했습니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.10.07 (하루)</span><span class="tag">Python 표준 라이브러리 · 바닐라 JS · NVIDIA NIM</span></p>
@@ -442,7 +498,7 @@ table{font-size:1rem}
 </div></div></div>
 </article>
 <article class="block" id="b-himedi" style="--c:var(--b7)">
-<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-himedi"><span class="no">7 / 7</span><span class="nm">HiMedi</span><span class="sub">아이에게 지루한 명상을 AR 놀이로 바꾼 앱</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-himedi"><span class="no">8 / 8</span><span class="nm">HiMedi</span><span class="sub">아이에게 지루한 명상을 AR 놀이로 바꾼 앱</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-himedi"><div class="inner"><div class="pad">
 <p class="hsub">아이에게 지루한 명상을 AR 놀이로 바꾼 앱</p>
 <p class="tldr"><strong>한 줄 요약</strong> "아이들에게 명상은 지루할 수밖에 없을까?"라는 질문에서 출발해, 촛불 바라보기와 숫자 세기, 만다라 명상을 AR 놀이로 바꾼 앱입니다. 초등학교에서 시연했고 2023 XR 디바이스 콘텐츠 메이커톤에서 우수상을 받았습니다. 저는 앱 UI와 이미지 인식, 인터랙션 구조를 맡았습니다.</p><p class="mute"><span class="tag">팀 5인(기획 2 · 디자인 1 · 개발 2)</span><span class="tag">2023.10.01~11.24 (약 8주)</span><span class="tag">Unity · Vuforia · Android</span></p>
@@ -502,6 +558,7 @@ table{font-size:1rem}
 <div class="shelf">
 <button type="button" class="book" style="--c:var(--b1);--h:230px" aria-haspopup="dialog" data-b="intro">나</button>
 <button type="button" class="book" style="--c:var(--b2);--h:246px" aria-haspopup="dialog" data-b="ux">아이디어 기록</button>
+<button type="button" class="book" style="--c:var(--b8);--h:240px" aria-haspopup="dialog" data-b="notidian">Notidian</button>
 <button type="button" class="book" style="--c:var(--b3);--h:252px" aria-haspopup="dialog" data-b="techradar">TechRadar</button>
 <button type="button" class="book" style="--c:var(--b4);--h:238px" aria-haspopup="dialog" data-b="smartfactory">smart-factory</button>
 <button type="button" class="book" style="--c:var(--b5);--h:224px" aria-haspopup="dialog" data-b="facility">설비 대시보드</button>
