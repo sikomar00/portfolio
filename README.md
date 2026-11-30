@@ -12,7 +12,7 @@
 
 | 프로젝트 | 한 줄 | 형태 | 직접 써 보기 |
 |---|---|---|---|
-| Notidian | 노션 페이지 사이의 연결을 그래프로 보여 주는 Chrome 확장 | 개인 · 2026.11 | [Chrome 웹스토어](https://chromewebstore.google.com/detail/kgaoohggnoilgplbkddjajanabgplkfl) (심사 중, 그 전에는 [저장소](https://github.com/sikomar00/notidian)에서 설치) |
+| Notidian | 노션 페이지 사이의 연결을 그래프로 보여 주는 Chrome 확장 | 개인 · 2026.11 | [Chrome 웹스토어](https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl) |
 | TechRadar | 깔아 둔 AI 도구가 안전한지 한눈에 보는 서비스 | 팀 3인 · 2026.11 | [techradar-theta.vercel.app](https://techradar-theta.vercel.app) |
 | smart-factory | 패치 조치의 근거를 한곳에 남기는 앱 | 팀 3인 · 2026.10 | [patchfactory.vercel.app](https://patchfactory.vercel.app) |
 | 설비 예측 정비 대시보드 | 7일 예측이 기준선과 같아서 과제를 바꿈 | 팀 3인 · 2026.09~10 | [fpm-dashboard-three.vercel.app](https://fpm-dashboard-three.vercel.app) |
