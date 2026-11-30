@@ -70,12 +70,13 @@ html:not(.js) .story-tools,html.calm .story-tools{display:none}
 .demos{margin:20px 0 0}
 .demos-h{margin:0 0 8px;font-weight:700}
 .demos-h span{margin-left:8px;font-weight:400;font-size:.9rem;color:var(--mute)}
-.demos ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:8px;word-break:keep-all;overflow-wrap:normal}
+.demos ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,156px),1fr));gap:8px;word-break:keep-all;overflow-wrap:normal}
 .demos-note{margin:8px 0 0;font-size:.9rem;color:var(--mute);word-break:keep-all}
 .demos a{margin:0}
 .demos li a{display:flex;flex-direction:column;gap:2px;height:100%;padding:9px 10px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;background:var(--card);color:var(--fg);text-decoration:none}
 .demos li a:hover b{text-decoration:underline}
 .demos b{color:var(--accent);font-size:.95rem;white-space:nowrap}
+@media (min-width:860px){.demos ul{gap:6px}.demos li a{padding:9px 5px 9px 8px}.demos b{font-size:.9rem}}
 .demos b::after{content:" ↗";font-weight:400}
 @media (max-width:420px){.demos b::after{content:none}}
 .demos li a span{font-size:.9rem;color:var(--mute);line-height:1.4}
@@ -190,13 +191,13 @@ table{font-size:1rem}
   <nav class="demos" aria-labelledby="demos-h">
     <p class="demos-h" id="demos-h">바로 써 보기 <span>가입 없이 바로 써 볼 수 있습니다</span></p>
     <ul>
+      <li style="--c:var(--b8)"><a href="https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener"><b>Notidian</b><span>노션 연결 그래프</span></a></li>
       <li style="--c:var(--b3)"><a href="https://techradar-theta.vercel.app" rel="noopener"><b>TechRadar</b><span>AI 도구 보안 지도</span></a></li>
       <li style="--c:var(--b4)"><a href="https://patchfactory.vercel.app" rel="noopener"><b>smart-factory</b><span>패치 요청과 승인</span></a></li>
       <li style="--c:var(--b5)"><a href="https://fpm-dashboard-three.vercel.app" rel="noopener"><b>설비 대시보드</b><span>고위험일 판별</span></a></li>
       <li style="--c:var(--b6)"><a href="https://onetryesen.vercel.app" rel="noopener"><b>OneTryEsEn</b><span>스페인어 한 줄 사전</span></a></li>
     </ul>
     <p class="demos-note">HiMedi는 Unity AR 앱이라 웹에서 열 수 없어 <a href="https://youtu.be/f85FlpePHr0" rel="noopener">시연 영상</a>으로 대신합니다.</p>
-    <p class="demos-note">Notidian은 Chrome 확장이라 <a href="https://chromewebstore.google.com/detail/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener">웹스토어</a>에서 설치합니다. 지금은 심사 중이라 그 전에는 <a href="https://github.com/sikomar00/notidian" rel="noopener">저장소</a>의 설치 방법으로 써 볼 수 있습니다.</p>
   </nav>
 </header>
 <div class="story-tools"><span class="mute">스크롤하면 책이 차례로 펼쳐집니다.</span><span class="tools-btns"><button type="button" id="theme">밝게 보기</button><button type="button" id="openall" aria-pressed="false">모두 펼쳐 보기</button></span></div>
@@ -244,7 +245,7 @@ table{font-size:1rem}
   <li><strong>2026.09~10 설비 대시보드</strong><br>예측 성능이 기준선과 같다는 걸 확인하고 과제를 바꿨습니다.</li>
   <li><strong>2026.10.07 OneTryEsEn</strong><br>번역 엔진을 점수 대신 실측으로 골라 바꿨습니다. 하루 만에 만든 개인 프로젝트입니다.</li>
   <li><strong>2026.10 말 smart-factory</strong><br>3인 팀에서 팀원 PR을 실행해 리뷰하고, 지적한 부분을 고쳤습니다.</li>
-  <li><strong>2026.11.13~14 Notidian</strong><br>노션 연결 그래프를 혼자 쓰려고 만든 Chrome 확장입니다. 구현 전에 시험부터 해서 가능한지 확인했습니다. 웹스토어 심사 중입니다.</li>
+  <li><strong>2026.11.13~14 Notidian</strong><br>노션 연결 그래프를 혼자 쓰려고 만든 Chrome 확장입니다. 구현 전에 시험부터 해서 가능한지 확인했습니다. Chrome 웹스토어에 공개했습니다.</li>
   <li><strong>2026.11 TechRadar</strong><br>1주 동안 채점, 속도 측정, 보안 수정까지 마쳤습니다.</li>
 </ol>
 
@@ -302,7 +303,7 @@ table{font-size:1rem}
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-notidian"><span class="no">3 / 8</span><span class="nm">Notidian</span><span class="sub">노션 페이지 사이의 연결을 그래프로 보여 주는 Chrome 확장</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-notidian"><div class="inner"><div class="pad">
 <p class="hsub">노션 페이지 사이의 연결을 그래프로 보여 주는 Chrome 확장</p>
-<p class="tldr"><strong>한 줄 요약</strong> 노션에는 옵시디언처럼 페이지 사이의 연결을 한눈에 보는 화면과 백링크가 없어서, 제가 매일 쓰려고 만든 Chrome 확장입니다. 노션 공식 API로 읽기만 하고, 모든 처리는 브라우저 안에서 합니다. 단위 테스트 129개, 자동 화면 점검 111개를 통과했고, 지금 Chrome 웹스토어 심사 중입니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.11.13~11.14 개발, 11.28 웹스토어 제출</span><span class="tag">TypeScript · Chrome Manifest V3 · force-graph</span></p>
+<p class="tldr"><strong>한 줄 요약</strong> 노션에는 옵시디언처럼 페이지 사이의 연결을 한눈에 보는 화면과 백링크가 없어서, 제가 매일 쓰려고 만든 Chrome 확장입니다. 노션 공식 API로 읽기만 하고, 모든 처리는 브라우저 안에서 합니다. 단위 테스트 129개, 자동 화면 점검 111개를 통과했고, Chrome 웹스토어에 공개했습니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.11.13~11.14 개발, 11.28 웹스토어 제출</span><span class="tag">TypeScript · Chrome Manifest V3 · force-graph</span></p>
 <figure class="fit"><img src="assets/notidian-selected.jpg" width="1280" height="800" loading="lazy" alt="Notidian 그래프 화면. 파란 원(페이지)과 주황 네모(DB 항목)가 선으로 이어져 있고, '프로젝트 A 기획'을 고르자 오른쪽 패널에 받은 연결 2개와 보낸 연결 6개가 나온다. 연결 줄 아래에는 'relation · 속성 '관련 문서'', '@언급 '자세한 요청·응답은 API 명세를 따른다''처럼 연결된 이유가 적혀 있다."><figcaption>페이지 하나를 고른 화면. 오른쪽에 받은 연결과 보낸 연결이 나오고, 줄마다 왜 연결됐는지(relation 속성 이름, @언급한 문장)가 보입니다. 확장에 들어 있는 가짜 예시 데이터로 찍은 웹스토어 제출용 스크린샷이라 실제 노션 내용은 없습니다.</figcaption></figure>
 <dl>
 <dt>문제의식</dt>
@@ -348,8 +349,8 @@ table{font-size:1rem}
 <tr><th>팀</th><td>없음(개인 프로젝트).</td></tr>
 </table></dd>
 </dl>
-<p class="limit">사용자는 저 한 명이고 효과(찾는 시간 절감)는 재지 않았습니다. 처음 몇 가지 시험은 실제 Chrome이 아닌 다른 Chromium 브라우저에서 했고, 점이 수천 개인 큰 계정에서의 속도는 가짜 데이터로만 쟀습니다. 웹스토어는 아직 심사 중입니다.</p>
-<p><a href="https://chromewebstore.google.com/detail/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener">웹스토어(심사 중)</a> · <a href="https://github.com/sikomar00/notidian" rel="noopener">저장소(설치 방법)</a> · <a href="https://github.com/sikomar00/notidian/blob/main/docs/01-problem.md" rel="noopener">문제 정의</a> · <a href="https://github.com/sikomar00/notidian/tree/main/docs/adr" rel="noopener">ADR</a> · <a href="https://github.com/sikomar00/notidian/blob/main/PRIVACY.md" rel="noopener">개인정보처리방침</a></p>
+<p class="limit">사용자는 저 한 명이고 효과(찾는 시간 절감)는 재지 않았습니다. 처음 몇 가지 시험은 실제 Chrome이 아닌 다른 Chromium 브라우저에서 했고, 점이 수천 개인 큰 계정에서의 속도는 가짜 데이터로만 쟀습니다.</p>
+<p><a href="https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener">웹스토어에서 설치</a> · <a href="https://github.com/sikomar00/notidian" rel="noopener">저장소</a> · <a href="https://github.com/sikomar00/notidian/blob/main/docs/01-problem.md" rel="noopener">문제 정의</a> · <a href="https://github.com/sikomar00/notidian/tree/main/docs/adr" rel="noopener">ADR</a> · <a href="https://github.com/sikomar00/notidian/blob/main/PRIVACY.md" rel="noopener">개인정보처리방침</a></p>
 </div></div></div>
 </article>
 <article class="block" id="b-techradar" style="--c:var(--b3)">
