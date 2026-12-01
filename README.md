@@ -1,6 +1,6 @@
 # 김영식 포트폴리오
 
-현장의 반복 업무를 AI로 줄이고, 필요한 도구는 시제품으로 만들어 확인하는 AX 기획자입니다. 구현은 AI(Claude, ChatGPT)에게 맡기고, 무엇을 왜 만들지 정한 뒤 결과가 맞는지 확인합니다.
+현장의 반복 업무를 찾아 AI로 자동화하고, 필요한 도구는 시제품으로 만들어 검증하는 AX 기획자입니다. 구현은 AI(Claude, ChatGPT)를 활용하고, 저는 문제 정의와 기획, 결과 검증을 맡습니다.
 
 - **포트폴리오:** https://kim-portfolio-virid.vercel.app
 - **이력서:** https://kim-portfolio-virid.vercel.app/resume.html (AX·업무 자동화 기획) · [서비스 기획·PM판](https://kim-portfolio-virid.vercel.app/resume.html?v=pm)
@@ -8,34 +8,34 @@
 
 ## 무엇이 들어 있나
 
-6개 프로젝트의 여정과 증거입니다.
+6개 프로젝트의 진행 과정과 근거 자료입니다.
 
-| 프로젝트 | 한 줄 | 형태 | 직접 써 보기 |
+| 프로젝트 | 한 줄 소개 | 형태 | 데모 |
 |---|---|---|---|
-| Notidian | 노션 페이지·DB 사이의 관계를 한눈에! 그래프로 보여 주는 Chrome 확장 | 개인 · 2026.11 | [Chrome 웹스토어](https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl) |
-| TechRadar | AI로 개발하는 사람들을 위한 기술·개념 감지 레이더 | 팀 3인 · 2026.11 | [techradar-theta.vercel.app](https://techradar-theta.vercel.app) |
-| smart-factory | 공장 설비 보안 패치, 진행하거나 미룬 이유까지 한곳에 기록하는 관리 앱 | 팀 3인 · 2026.10 | [patchfactory.vercel.app](https://patchfactory.vercel.app) |
-| 설비 예측 정비 대시보드 | 센서 데이터로 오늘 고장 위험이 높은 공장 설비를 골라 주는 대시보드 | 팀 3인 · 2026.09~10 | [fpm-dashboard-three.vercel.app](https://fpm-dashboard-three.vercel.app) |
-| OneTryEsEn | 한 번 입력하면 영어·스페인어·한국어를 나란히! 스페인어 학습 사전 | 개인 · 2026.10 | [onetryesen.vercel.app](https://onetryesen.vercel.app) |
-| HiMedi | 지루한 명상을 AR 놀이로! 아이들을 위한 명상 앱 | 팀 5인 · 2023 | Unity AR 앱이라 [시연 영상](https://youtu.be/f85FlpePHr0) |
+| Notidian | 노션 페이지·DB 사이의 연결을 그래프로 보여 주는 Chrome 확장 | 개인 · 2026.11 | [Chrome 웹스토어](https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl) |
+| TechRadar | AI로 개발하는 사람을 위한 기술 동향·보안 점검 서비스 | 팀 3인 · 2026.11 | [techradar-theta.vercel.app](https://techradar-theta.vercel.app) |
+| smart-factory | 공장 설비 보안 패치의 진행·보류 근거를 한곳에 기록하는 관리 앱 | 팀 3인 · 2026.10 | [patchfactory.vercel.app](https://patchfactory.vercel.app) |
+| 설비 예측 정비 대시보드 | 센서 데이터로 당일 고장 위험이 높은 설비를 판별하는 대시보드 | 팀 3인 · 2026.09~10 | [fpm-dashboard-three.vercel.app](https://fpm-dashboard-three.vercel.app) |
+| OneTryEsEn | 영어·스페인어·한국어를 한 화면에서 비교하는 스페인어 학습 사전 | 개인 · 2026.10 | [onetryesen.vercel.app](https://onetryesen.vercel.app) |
+| HiMedi | 명상을 AR 놀이로 바꾼 아동용 명상 앱 | 팀 5인 · 2023 | Unity AR 앱이라 [시연 영상](https://youtu.be/f85FlpePHr0) |
 
 웹 데모는 모두 로그인이나 가입 없이 바로 열립니다. 로그인이 필요한 두 서비스는 로그인 화면에 체험 버튼이 있습니다.
 
 ## 읽는 법
 
-- **폭 900px 이상 화면**: 화면이 고정된 채, 스크롤하는 만큼 책 8권(나, 아이디어와 판단, 프로젝트 6개)이 **가로로 흘러가며** 차례로 펼쳐집니다. 지금 읽는 책은 오른쪽으로 펼쳐지고 나머지는 책등만 보입니다. 책등을 누르면 그 책으로 이동합니다.
+- **폭 900px 이상 화면**: 화면이 고정된 채, 스크롤하는 만큼 책 8권(소개, 아이디어와 판단, 프로젝트 6개)이 **가로로 흘러가며** 차례로 펼쳐집니다. 지금 읽는 책은 오른쪽으로 펼쳐지고 나머지는 책등만 보입니다. 책등을 누르면 그 책으로 이동합니다.
 - **폭이 좁은 화면(폰 등)**: 책이 세로로 차례로 펼쳐지고 접힙니다.
 - 맨 끝 책장에서 책을 누르면 그 책만 따로 볼 수 있습니다.
 - 자동 펼침이 불편하면 맨 위의 **모두 펼쳐 보기** 버튼을, 눈이 편한 쪽을 고르려면 **밝게/어둡게 보기** 버튼을 쓰세요.
 - 인쇄하면 전부 펼쳐서 나옵니다. 기기의 "움직임 줄이기" 설정을 켜 두면 처음부터 전부 펼쳐집니다.
 
-## 증거를 다루는 규칙
+## 근거 작성 원칙
 
 이 저장소의 글은 아래 규칙을 지켜 썼습니다.
 
 - 모든 주장에 PR·커밋·문서 링크를 붙입니다.
-- 역할을 **나 / Claude / 팀**으로 나눠 적습니다. 구현은 대부분 제가 지시하고 Claude가 작성했습니다.
-- 요청 문장이 PR에 그대로 남아 있는 것만 따옴표로 인용합니다. 나머지는 "본인 진술"이라고 표시합니다.
+- 역할을 **본인 / Claude / 팀원**으로 나눠 적습니다. 구현은 대부분 제가 요청하고 Claude가 작성했습니다.
+- 따옴표 인용은 Claude 대화 기록이나 PR·작업 기록에 남은 문장만 쓰고, 맞춤법과 띄어쓰기까지 원문 그대로 옮깁니다. 원문을 확인할 수 없는 내용은 따옴표 없이 쓰고 "본인 진술"로 표시합니다.
 - 팀 합산 숫자(테스트 509개, QA 29항목)는 제 몫이 아니라 팀 합산으로 적습니다.
 - 합성·가상 데이터, 한 PC에서만 잰 값, 효과 미측정은 본문에 조건을 그대로 적습니다.
 - 화면 캡처: TechRadar는 운영 화면을 로그인 전 상태로 직접 캡처했습니다. '아이디어와 판단' 책의 Notidian·Udemy 툴킷 그림은 각 저장소의 시험 도구로 예시 데이터나 모의 Udemy 화면을 띄워 찍었습니다. 나머지는 각 저장소의 `docs`에 있던 이미지입니다. 출처는 캡션에 적었습니다.
