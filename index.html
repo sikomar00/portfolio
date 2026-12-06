@@ -16,6 +16,8 @@ a{color:var(--accent)}
 a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 header{padding:56px 0 24px;border-bottom:1px solid var(--line)}
 h1{font-size:2rem;margin:0 0 8px;line-height:1.3}
+.identity{display:flex;align-items:baseline;gap:8px 18px;flex-wrap:wrap}
+.identity p{margin:0;color:var(--mute);font-size:.95rem}
 h2{font-size:1.35rem;margin:48px 0 16px}
 h3{font-size:1.1rem;margin:0 0 4px}
 .lead{font-size:1.1rem;margin:8px 0}
@@ -182,10 +184,10 @@ table{font-size:1rem}
 <body>
 <main>
 <header>
-  <h1>김영식</h1>
+  <div class="identity"><h1>김영식</h1><p><a href="tel:01034580058">010-3458-0058</a> · <a href="mailto:ys.doing1@gmail.com">ys.doing1@gmail.com</a></p></div>
   <p class="lead">AI를 활용해 서비스의 문제를 정리하고, 결과물을 직접 사용하며 개선합니다.</p>
   <p class="mute">서비스 기획과 운영에 관심이 있으며, 코드 작성과 오류 분석에는 주로 AI를 활용했습니다.</p>
-  <p class="links"><a href="resume.html">이력서 보기</a><a href="https://github.com/sikomar00" rel="noopener">GitHub</a><a href="mailto:ys.doing1@gmail.com">ys.doing1@gmail.com</a></p>
+  <p class="links"><a href="resume.html">이력서 보기</a><a href="https://github.com/sikomar00" rel="noopener">GitHub</a></p>
   <nav class="highlights" aria-labelledby="highlights-h">
     <h2 id="highlights-h">주요 프로젝트</h2>
     <ul>
