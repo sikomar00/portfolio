@@ -75,20 +75,6 @@ html:not(.js) .story-tools,html.calm .story-tools{display:none}
 .highlights strong,.highlights span{display:block}
 .highlights strong{color:var(--accent)}
 .highlights span{font-size:.9rem;color:var(--mute);line-height:1.45;margin-top:3px}
-.demos{margin:20px 0 0}
-.demos-h{margin:0 0 8px;font-weight:700}
-.demos-h span{margin-left:8px;font-weight:400;font-size:.9rem;color:var(--mute)}
-.demos ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,156px),1fr));gap:8px;word-break:keep-all;overflow-wrap:normal}
-.demos-note{margin:8px 0 0;font-size:.9rem;color:var(--mute);word-break:keep-all}
-.demos a{margin:0}
-.demos li a{display:flex;flex-direction:column;gap:2px;height:100%;padding:9px 10px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;background:var(--card);color:var(--fg);text-decoration:none}
-.demos li a:hover b{text-decoration:underline}
-.demos b{color:var(--accent);font-size:.95rem;white-space:nowrap}
-@media (min-width:860px){.demos ul{gap:6px}.demos li a{padding:9px 5px 9px 8px}.demos b{font-size:.9rem}}
-.demos b::after{content:" ↗";font-weight:400}
-@media (max-width:420px){.demos b::after{content:none}}
-.demos li a span{font-size:.9rem;color:var(--mute);line-height:1.4}
-@media print{.demos li a::after{content:attr(href);font-size:.8rem;color:var(--mute);overflow-wrap:anywhere}}
 .role{margin:16px 0}
 .role ul{margin:6px 0;padding-left:1.1em}
 .role li{margin:8px 0}
@@ -197,10 +183,8 @@ table{font-size:1rem}
 <main>
 <header>
   <h1>김영식</h1>
-  <p class="lead">AI를 활용해 서비스의 문제와 기능을 고민하고, 결과물을 직접 사용하며 확인한 경험을 정리했습니다. <strong>서비스 기획과 운영</strong>에 관심이 있습니다.</p>
-  <p class="mute">코드 작성과 오류 분석에는 주로 AI를 활용했습니다. 저는 문제와 요구사항을 설명하고, AI의 제안과 결과물을 확인했습니다.</p>
-  <p><strong>업무 경험:</strong> 매출·부가세 신고용 정산 자료를 정리할 때 ChatGPT로 만든 스크립트를 적용하고 이전 자료와 결과를 대조했습니다.</p>
-  <p><strong>프로젝트 경험:</strong> TechRadar의 문제와 주요 기능을 구상하고 사용자 5명을 직접 인터뷰했습니다. 팀원들과 Claude를 활용해 구현하고, 화면과 기능을 직접 사용하며 확인했습니다.</p>
+  <p class="lead">AI를 활용해 서비스의 문제를 정리하고, 결과물을 직접 사용하며 개선합니다.</p>
+  <p class="mute">서비스 기획과 운영에 관심이 있으며, 코드 작성과 오류 분석에는 주로 AI를 활용했습니다.</p>
   <p class="links"><a href="resume.html">이력서 보기</a><a href="https://github.com/sikomar00" rel="noopener">GitHub</a><a href="mailto:ys.doing1@gmail.com">ys.doing1@gmail.com</a></p>
   <nav class="highlights" aria-labelledby="highlights-h">
     <h2 id="highlights-h">주요 프로젝트</h2>
@@ -209,17 +193,6 @@ table{font-size:1rem}
       <li style="--c:var(--b4)"><a href="#b-smartfactory" data-project="smartfactory" aria-haspopup="dialog"><strong>smart-factory</strong><span>설비 패치 관리 흐름 기획과 품질 점검</span></a></li>
       <li style="--c:var(--b8)"><a href="#b-notidian" data-project="notidian" aria-haspopup="dialog"><strong>Notidian</strong><span>노션 연결 그래프 기획과 직접 사용</span></a></li>
     </ul>
-  </nav>
-  <nav class="demos" aria-labelledby="demos-h">
-    <p class="demos-h" id="demos-h">웹 데모와 확장 프로그램</p>
-    <ul>
-      <li style="--c:var(--b8)"><a href="https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener"><b>Notidian</b><span>Chrome 웹스토어 · 확장 프로그램</span></a></li>
-      <li style="--c:var(--b3)"><a href="https://techradar-theta.vercel.app" rel="noopener"><b>TechRadar</b><span>기술 동향·보안 점검</span></a></li>
-      <li style="--c:var(--b4)"><a href="https://patchfactory.vercel.app" rel="noopener"><b>smart-factory</b><span>설비 패치 관리</span></a></li>
-      <li style="--c:var(--b5)"><a href="https://fpm-dashboard-three.vercel.app" rel="noopener"><b>설비 대시보드</b><span>고장 위험 판별</span></a></li>
-      <li style="--c:var(--b6)"><a href="https://onetryesen.vercel.app" rel="noopener"><b>OneTryEsEn</b><span>3개 국어 학습 사전</span></a></li>
-    </ul>
-    <p class="demos-note">웹 데모는 가입 없이 이용할 수 있습니다. TechRadar와 smart-factory는 로그인 화면에서 체험 버튼을 눌러 주세요. Notidian은 Chrome 확장 프로그램으로, 실제 노션 데이터를 보려면 노션 연결을 설정해야 합니다. HiMedi는 Unity AR 앱이어서 웹 데모 대신 <a href="https://youtu.be/f85FlpePHr0" rel="noopener">시연 영상</a>으로 소개합니다.</p>
   </nav>
 </header>
 <div class="story-tools"><span class="mute">스크롤하면 책이 차례로 펼쳐집니다.</span><span class="tools-btns"><button type="button" id="theme">밝게 보기</button><button type="button" id="openall" aria-pressed="false">모두 펼쳐 보기</button></span></div>
@@ -358,7 +331,8 @@ table{font-size:1rem}
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-notidian"><span class="no">3 / 8</span><span class="nm">Notidian</span><span class="sub">노션 페이지·DB 사이의 연결을 그래프로 보여 주는 Chrome 확장</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-notidian"><div class="inner"><div class="pad">
 <p class="hsub">노션 페이지·DB 사이의 연결을 그래프로 보여 주는 Chrome 확장</p>
-<p class="tldr"><strong>문제</strong> 노션 페이지 사이의 연결을 한눈에 보고 싶었습니다.<br><strong>제가 한 일</strong> 그래프와 연결 근거 확인 기능을 기획하고, 실제 노션 페이지와 관계형 속성을 사용해 결과를 확인했습니다.<br><strong>AI의 역할</strong> Claude가 코드와 테스트를 작성했습니다.<br><strong>확인 범위</strong> 웹스토어 제출본은 읽기 전용입니다. 공개본 이후 추가된 기능과 편집 기능의 상태는 아래에 구분했습니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.11.13~11.14 개발, 11.28 웹스토어 제출</span><span class="tag">TypeScript · Chrome Manifest V3 · force-graph</span></p>
+<p class="tldr"><strong>문제</strong> 노션 페이지 사이의 연결을 한눈에 보고 싶었습니다.<br><strong>제가 한 일</strong> 그래프와 연결 근거 확인 기능을 기획하고, 실제 노션 페이지와 관계형 속성을 사용해 결과를 확인했습니다.<br><strong>AI의 역할</strong> Claude가 코드와 테스트를 작성했습니다.<br><strong>확인 범위</strong> 웹스토어 제출본은 읽기 전용입니다. 공개본 이후 추가된 기능과 편집 기능의 상태는 아래에 구분했습니다.</p>
+<p><a href="https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener">Chrome 웹스토어에서 보기</a></p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.11.13~11.14 개발, 11.28 웹스토어 제출</span><span class="tag">TypeScript · Chrome Manifest V3 · force-graph</span></p>
 <figure class="fit"><img src="assets/notidian-selected.jpg" width="1280" height="800" loading="lazy" alt="Notidian 그래프 화면. 파란 원(페이지)과 주황 네모(DB 항목)가 선으로 이어져 있고, '프로젝트 A 기획'을 고르자 오른쪽 패널에 받은 연결 2개와 보낸 연결 6개가 나온다. 연결 줄 아래에는 'relation · 속성 '관련 문서'', '@언급 '자세한 요청·응답은 API 명세를 따른다''처럼 연결된 이유가 적혀 있다."><figcaption>페이지 하나를 선택한 화면. 오른쪽에 받은 연결과 보낸 연결이 나오고, 항목마다 연결 근거(relation 속성 이름, @언급한 문장)가 표시됩니다. 확장에 내장된 예시 데이터로 찍은 웹스토어 제출용 스크린샷으로, 실제 노션 내용은 없습니다.</figcaption></figure>
 <dl>
 <dt>문제 정의</dt>
@@ -413,6 +387,7 @@ table{font-size:1rem}
 <div class="body" id="body-techradar"><div class="inner"><div class="pad">
 <p class="hsub">AI로 개발하는 사람을 위한 기술 동향·보안 점검 서비스</p>
 <p class="tldr"><strong>문제</strong> 쏟아지는 AI 도구의 차이와 보안을 파악하기 어렵다는 개인적 불편에서 출발했습니다.<br><strong>제가 한 일</strong> 주요 기능을 구상하고 사용자 5명을 직접 인터뷰했으며, 기술 상세·필터와 청사진을 사용해 개선점을 확인했습니다.<br><strong>팀·AI의 역할</strong> 팀원 세 명이 작업을 나누고 Claude를 활용해 구현했습니다.<br><strong>확인 범위</strong> 일부 예시 데이터와 PHP 보안 정보로 위험 표시·프로젝트 경고 동작을 확인했습니다. 인터뷰만으로 문제의 규모나 서비스 효과를 검증하지는 못했습니다.</p>
+<p><a href="https://techradar-theta.vercel.app" rel="noopener">데모 둘러보기</a></p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.11.16~11.23</span><span class="tag">Next.js · Supabase · Claude API</span></p>
 <dl>
@@ -444,6 +419,7 @@ table{font-size:1rem}
 <div class="body" id="body-smartfactory"><div class="inner"><div class="pad">
 <p class="hsub">공장 설비 보안 패치의 진행·보류 근거를 한곳에 기록하는 관리 앱</p>
 <p class="tldr"><strong>문제</strong> 설비 패치의 요청·승인과 보류 근거가 흩어져 있다는 가설에서 출발했습니다.<br><strong>제가 한 일</strong> 화면과 작성 내용 복구 기능 작업에 참여하고 수동 QA 항목을 작성했습니다.<br><strong>팀·AI의 역할</strong> 세 명이 작업을 나눠 진행했으며, 구현과 코드 검토에는 Claude를 활용했습니다.<br><strong>확인 범위</strong> 문제 정의는 가설이며, 데모에는 가상 데이터를 사용했습니다. 실제 현장 도입 효과는 측정하지 않았습니다.</p>
+<p><a href="https://patchfactory.vercel.app" rel="noopener">데모 둘러보기</a></p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.10.22~10.29</span><span class="tag">Next.js · Supabase · Vitest</span></p>
 <dl>
