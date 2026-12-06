@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김영식 포트폴리오</title>
-<meta name="description" content="현장의 반복 업무를 찾아 AI로 자동화하고, 필요한 도구는 시제품으로 만들어 검증하는 AX 기획자 김영식의 포트폴리오">
+<meta name="description" content="AI와 협업하며 서비스의 문제와 기능을 고민하고 결과를 확인한 김영식의 포트폴리오">
 <style>
 :root{--bg:#f6f2ea;--fg:#26241f;--mute:#5f5b52;--line:#ddd7c9;--card:#fffcf5;--accent:#0b5c4a;--warn:#8a4b00;--warnbg:#fbeed6}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#272c34;--fg:#e9e5da;--mute:#b0b4ba;--line:#3d444f;--card:#2f353e;--accent:#80d9c0;--warn:#ffc98f;--warnbg:#3a3226;--b1:#4b4b46}}
@@ -67,6 +67,14 @@ html:not(.js) .story-tools,html.calm .story-tools{display:none}
 .proj{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:0 9px;margin-right:8px;color:var(--mute)}
 .links{display:flex;gap:8px 18px;flex-wrap:wrap;margin:12px 0 0}
 .links a{font-weight:700}
+.highlights{margin:22px 0 0}
+.highlights h2{font-size:1rem;margin:0 0 8px}
+.highlights ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:8px}
+.highlights a{display:block;height:100%;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;color:var(--fg);text-decoration:none}
+.highlights a:hover strong{text-decoration:underline}
+.highlights strong,.highlights span{display:block}
+.highlights strong{color:var(--accent)}
+.highlights span{font-size:.9rem;color:var(--mute);line-height:1.45;margin-top:3px}
 .demos{margin:20px 0 0}
 .demos-h{margin:0 0 8px;font-weight:700}
 .demos-h span{margin-left:8px;font-weight:400;font-size:.9rem;color:var(--mute)}
@@ -180,7 +188,7 @@ table{font-size:1rem}
 .pad dl dd{margin:6px 0 0}
 </style>
 <meta property="og:title" content="김영식 포트폴리오">
-<meta property="og:description" content="현장의 반복 업무를 찾아 AI로 자동화하고, 필요한 도구는 시제품으로 만들어 검증하는 AX 기획자 김영식의 포트폴리오">
+<meta property="og:description" content="AI와 협업하며 서비스의 문제와 기능을 고민하고 결과를 확인한 김영식의 포트폴리오">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='6' width='6' height='22' fill='%231d5873'/%3E%3Crect x='12' y='3' width='6' height='25' fill='%23a3391f'/%3E%3Crect x='20' y='8' width='6' height='20' fill='%232a6139'/%3E%3C/svg%3E">
 <script>document.documentElement.className+=' js';try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
@@ -189,9 +197,19 @@ table{font-size:1rem}
 <main>
 <header>
   <h1>김영식</h1>
-  <p class="lead">현장의 반복 업무를 찾아 AI로 자동화하고, 필요한 도구는 시제품으로 만들어 검증하는 <strong>AX 기획자</strong>입니다.</p>
-  <p class="mute">구현은 AI(Claude, ChatGPT)를 활용하고, 저는 문제 정의와 기획, 결과 검증을 맡습니다.</p>
+  <p class="lead">AI를 활용해 서비스의 문제와 기능을 고민하고 결과를 직접 사용해 확인한 경험을 정리했습니다. <strong>서비스 기획과 운영</strong>에 관심이 있습니다.</p>
+  <p class="mute">코드 작성과 오류 분석은 주로 AI를 활용했습니다. 저는 문제와 요구사항을 설명하고 제안과 결과를 확인했습니다.</p>
+  <p><strong>업무 경험:</strong> 매출·부가세 신고용 정산 자료를 정리할 때 ChatGPT로 만든 스크립트를 적용하고 이전 자료와 결과를 대조했습니다.</p>
+  <p><strong>프로젝트 경험:</strong> TechRadar의 문제와 주요 기능을 구상하고 사용자 5명을 직접 인터뷰했습니다. 팀원들과 Claude로 구현하고 화면과 기능을 직접 사용해 확인했습니다.</p>
   <p class="links"><a href="resume.html">이력서 보기</a><a href="https://github.com/sikomar00" rel="noopener">GitHub</a><a href="mailto:ys.doing1@gmail.com">ys.doing1@gmail.com</a></p>
+  <nav class="highlights" aria-labelledby="highlights-h">
+    <h2 id="highlights-h">주요 프로젝트</h2>
+    <ul>
+      <li style="--c:var(--b3)"><a href="#b-techradar" data-project="techradar" aria-haspopup="dialog"><strong>TechRadar</strong><span>사용자 인터뷰와 AI 도구 탐색 서비스 기획</span></a></li>
+      <li style="--c:var(--b4)"><a href="#b-smartfactory" data-project="smartfactory" aria-haspopup="dialog"><strong>smart-factory</strong><span>가상의 설비 패치 업무 흐름과 QA</span></a></li>
+      <li style="--c:var(--b8)"><a href="#b-notidian" data-project="notidian" aria-haspopup="dialog"><strong>Notidian</strong><span>노션 연결 그래프 기획과 직접 사용</span></a></li>
+    </ul>
+  </nav>
   <nav class="demos" aria-labelledby="demos-h">
     <p class="demos-h" id="demos-h">데모 바로 보기 <span>가입 없이 바로 체험할 수 있습니다</span></p>
     <ul>
@@ -208,25 +226,25 @@ table{font-size:1rem}
 <section class="story" aria-label="소개와 프로젝트. 스크롤하면 책이 차례로 펼쳐집니다">
 <div class="hwrap"><div class="hstage"><div class="htrack">
 <article class="block open" id="b-intro" style="--c:var(--b1)">
-<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 8</span><span class="nm">소개</span><span class="sub">반복 업무를 AI로 자동화하는 AX 기획자</span><span class="chev" aria-hidden="true"></span></button></h2>
+<h2 class="cover"><button type="button" aria-expanded="true" aria-controls="body-intro"><span class="no">1 / 8</span><span class="nm">소개</span><span class="sub">AI 활용과 서비스 기획 경험</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-intro"><div class="inner"><div class="pad">
-<p class="hsub">반복 업무를 AI로 자동화하는 AX 기획자</p>
-<p class="mute">프로젝트 내용은 공개 저장소의 커밋·PR·문서를 근거로 작성했고, 출처 링크를 함께 달았습니다. 회사 업무처럼 공개 자료가 없는 내용은 따로 표시했습니다. 프로젝트 코드는 대부분 Claude가 작성했으며, 저는 기획과 요구사항 정의, 검수를 맡았습니다.</p>
+<p class="hsub">AI 활용과 서비스 기획 경험</p>
+<p class="mute">프로젝트 내용은 공개 저장소의 커밋·PR·문서를 근거로 작성했고, 출처 링크를 함께 달았습니다. 회사 업무처럼 공개 자료가 없는 내용은 따로 표시했습니다. 프로젝트 코드는 대부분 Claude가 작성했습니다. 아래 기술 작업과 시험 결과에는 AI와 팀원이 수행한 작업이 포함되며, 저는 주로 요구사항을 전달하고 제안과 결과를 확인했습니다. 코드의 세부 구조는 독립적으로 설명하기 어렵습니다.</p>
 <p class="mute">용어: PR(코드 변경 요청과 검토 기록), QA(배포 전 품질 검증), ADR(설계 결정 기록), 가상 사례(실제 데이터가 아닌 시험용 예시).</p>
 <div class="role">
 <h3>업무 자동화 경험</h3>
 <ul>
-<li><strong>정산 데이터 반영 시간 단축(회당 30분 이상 → 5분 안팎)</strong><br>숙박 플랫폼(야놀자, 여기어때)의 주간 정산 데이터를 일일 매출 대시보드에 수기로 옮기는 데 회당 30분 이상이 걸렸습니다. 자동화할 범위를 정해 ChatGPT로 Google Apps Script를 만들고, 실제 업무에 적용해 결과를 검증했습니다. 스크립트 코드는 ChatGPT가 작성했습니다. (㈜비앤드케이 행정팀, 2025.12~2026.02)</li>
+<li><strong>정산 자료 정리</strong><br>야놀자와 여기어때의 정산 자료를 매출 기록과 부가세 신고용으로 정리했습니다. 작업과 원하는 형식을 ChatGPT에 설명해 Google Apps Script를 만들고, 공식 자료를 폴더에 넣어 실행한 결과를 이전 정리 자료와 대조했습니다. 기존 작업은 평균 약 30분, 적용 후 실행과 확인은 약 5분으로 기억합니다. 시간은 본인 추정이며 코드는 ChatGPT가 작성했습니다. (㈜비앤드케이 행정팀, 2025.12~2026.02)</li>
 <li><strong>유학생 일정 알림·문의 접수 자동화</strong><br>Zapier로 스프레드시트의 학생별 비자 만료일과 입출국 일정을 Slack 알림으로 연결하고, Slack으로 들어온 문의는 Asana 업무로 자동 등록되도록 구성했습니다. (계명대학교 국제사업센터, 2021.08~2022.07)</li>
 </ul>
-<p class="mute">회사 업무라 공개 자료는 없으며, 처리 시간은 직접 측정한 값입니다.</p>
+<p class="mute">회사 업무라 공개 자료는 없으며, 처리 시간은 본인이 경험한 대략적인 값입니다.</p>
 </div><div class="role">
 <h3>일하는 방식</h3>
 <ul>
-<li><strong>사용자 인터뷰로 문제를 정의합니다.</strong> 직전 프로젝트인 smart-factory에서는 인터뷰 대부분이 AI 가상 인터뷰였지만, TechRadar에서는 팀 외부 사용자 5명을 직접 인터뷰해 문제를 정의했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>).</li>
+<li><strong>사용자 인터뷰로 문제를 정의합니다.</strong> 직전 프로젝트인 smart-factory에서는 인터뷰 대부분이 AI 가상 인터뷰였지만, TechRadar에서는 강사 겸 스타트업 대표 1명과 부트캠프 교육생 4명을 직접 인터뷰하고 클로바노트로 정리했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/13" rel="noopener">PR #13</a>).</li>
 <li><strong>직접 사용하며 개선점을 찾습니다.</strong> 기술 정보를 확인하기 어렵다는 불편을 해결하기 위해 상세 패널을 요청했고(<a href="https://github.com/tempTechRadar/TechRadar/pull/231" rel="noopener">PR #231</a>), 줄글로 표시되던 변경 이력은 표 형식으로 바꾸도록 요청했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/233" rel="noopener">PR #233</a>). 완성 후에는 사용자 관점에서 점검한 개선 목록을 검토해 우선순위가 높은 항목부터 진행하도록 승인했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/218" rel="noopener">PR #218</a>).</li>
 <li><strong>AI의 제안은 검토한 뒤 결정합니다.</strong> Notidian에서는 AI가 제시한 선 모양 시안 3개 대신 이중선과 @ 기호를 이은 선을 제안해 반영했고, Udemy 툴킷에서는 배속 재생으로 아낀 시간을 보여 주자는 AI 제안이 확장의 효과를 과장한다고 보고 제외했습니다. 자세한 사례는 '아이디어와 판단'에 정리했습니다.</li>
-<li><strong>결과는 실제로 실행해 검증합니다.</strong> 팀원 PR(<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">smart-factory #83</a>)의 테스트 502개를 실행해 4건을 지적했고, 지적 사항은 제 PR에서 수정했습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/84" rel="noopener">#84</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>). 작업을 합칠 때 충돌이 생길 지점도 미리 공유했습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/22" rel="noopener">#22</a>). Notidian에서는 AI가 완료했다고 보고한 기능이 실제 노션에서는 한 번도 실행되지 않았다는 점을 발견해, 개발 버전으로 다시 검증했습니다.</li>
+<li><strong>결과는 실제로 실행해 검증합니다.</strong> 팀원 PR(<a href="https://github.com/sf-patch-team/smart-factory/pull/83" rel="noopener">smart-factory #83</a>)의 테스트를 실행하고 검토 과정의 지적 사항을 확인해 제 PR에서 수정했습니다. 코드 검토와 수정에는 Claude를 활용했습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/84" rel="noopener">#84</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/85" rel="noopener">#85</a>). 작업을 합칠 때 충돌이 생길 지점도 미리 공유했습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/22" rel="noopener">#22</a>). Notidian에서는 AI가 완료했다고 보고한 기능이 실제 노션에서는 한 번도 실행되지 않았다는 점을 발견해, 개발 버전으로 다시 검증했습니다.</li>
 <li><strong>팀의 작업 기준을 문서로 맞춥니다.</strong> 서로 어긋난 기획 문서를 정리했고(<a href="https://github.com/sf-patch-team/smart-factory/pull/8" rel="noopener">#8</a>), 사람이 직접 확인해야 하는 QA 항목은 별도 목록으로 만들었습니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/28" rel="noopener">#28</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/55" rel="noopener">#55</a>).</li>
 <li><strong>검증하지 못한 부분도 공유합니다.</strong> PR 본문에 '확인하지 못한 것' 항목을 두어 남은 위험을 팀에 알립니다(<a href="https://github.com/sf-patch-team/smart-factory/pull/67" rel="noopener">#67</a>, <a href="https://github.com/sf-patch-team/smart-factory/pull/75" rel="noopener">#75</a>).</li>
 </ul>
@@ -234,10 +252,10 @@ table{font-size:1rem}
 <h3>문제 해결 사례</h3>
 <table>
 <tr><th>문제</th><th>해결 과정</th></tr>
-<tr><td><strong>TechRadar</strong> 취약점 DB 조회가 실패해도 화면에는 "취약점 없음"으로 표시됐습니다.</td><td>조회 오류를 오류로 표시하도록 수정했습니다(PR #70). 이후 팀원의 채점(PR #172)에서 여러 페이지로 나뉜 결과를 일부 누락하는 문제가 확인되어 추가로 수정했습니다(PR #199).</td></tr>
-<tr><td><strong>TechRadar</strong> 모의 DB로 한 테스트는 통과했지만, 운영 환경에서는 같은 기능이 계속 실패했습니다.</td><td>원인은 허용된 컬럼보다 많은 값을 보내는 코드였습니다. 컬럼 권한은 제가 앞서 보안 작업(PR #36)에서 제한한 것이었고, 모의 DB에는 컬럼별 권한 설정이 없어 테스트에서 잡히지 않았습니다(PR #153).</td></tr>
+<tr><td><strong>TechRadar</strong> 취약점 DB 조회가 실패해도 화면에는 "취약점 없음"으로 표시됐습니다.</td><td>Claude를 활용해 조회 오류가 오류로 표시되도록 수정했습니다(PR #70). 이후 팀원의 채점(PR #172)에서 여러 페이지로 나뉜 결과를 일부 누락하는 문제가 확인되어 추가로 수정했습니다(PR #199).</td></tr>
+<tr><td><strong>TechRadar</strong> 모의 DB로 한 테스트는 통과했지만, 운영 환경에서는 같은 기능이 계속 실패했습니다.</td><td>기록된 원인은 허용된 컬럼보다 많은 값을 보내는 코드였습니다. 앞선 보안 작업(PR #36)에서 컬럼 권한을 제한했지만 모의 DB에는 컬럼별 권한 설정이 없어 테스트에서 잡히지 않았습니다. 원인 분석과 수정에는 Claude를 활용했습니다(PR #153).</td></tr>
 <tr><td><strong>TechRadar</strong> 하루 배포 한도(100회)를 넘겨 서비스가 중단됐습니다.</td><td>main 브랜치에서 앱 파일이 바뀔 때만 배포하도록 배포 규칙을 바꿨습니다(ADR 0018, 0023).</td></tr>
-<tr><td><strong>설비 대시보드</strong> 7일 내 고장 예측 모델의 성능이 단순 기준선과 차이가 없었습니다.</td><td>팀원의 제안으로, 함께 실험하던 '당일 고위험일 판별'을 주 과제로 전환했습니다. 저는 기준선 재비교와 바뀐 과제 정리를 맡았습니다. 전환한 과제가 사전 예측은 아니라는 점은 README에 밝혔습니다.</td></tr>
+<tr><td><strong>설비 대시보드</strong> 7일 내 고장 예측 모델의 성능이 단순 기준선과 차이가 없었습니다.</td><td>팀원의 제안으로, 함께 실험하던 '당일 고위험일 판별'을 주 과제로 전환했습니다. 저는 AI를 활용한 기준선 재비교 결과를 확인하고 바뀐 과제를 정리했습니다. 전환한 과제가 사전 예측은 아니라는 점은 README에 밝혔습니다.</td></tr>
 <tr><td><strong>OneTryEsEn</strong> 번역 API가 "안녕"을 annyo로 옮겼고, 다른 문장에서는 신뢰도 점수가 가장 높은(0.91) 결과에서 단어 하나가 빠져 있었습니다.</td><td>번역 결과를 검토하다 점수와 실제 품질이 맞지 않는다는 점을 제가 먼저 발견해, 번역 엔진을 LLM으로 교체했습니다. 모델은 후보별 응답 시간을 하나씩 측정해 선정했습니다(10-07 기준 기본 5~10초, 예비 50~76초).</td></tr>
 </table>
 <h3>경력·프로젝트 이력</h3>
@@ -246,10 +264,10 @@ table{font-size:1rem}
   <li><strong>2021.08~2022.07 계명대학교 국제사업센터</strong><br>유학생 일정 알림과 문의 접수를 Zapier로 자동화했습니다.</li>
   <li><strong>2023.09 크라임 캡쳐 TV</strong><br>10인 팀(AI, 웹, 기획)의 PM으로 일정과 이슈를 관리하고 파트 간 협업을 조율했습니다(<a href="https://github.com/crime-capture-tv/server" rel="noopener">GitHub</a>).</li>
   <li><strong>2023.10~11 HiMedi</strong><br>5인 팀으로 아동용 AR 명상 앱을 개발해 2023 XR 디바이스 콘텐츠 메이커톤에서 우수상을 받았습니다.</li>
-  <li><strong>2025.12~2026.02 행정팀 총무</strong><br>ChatGPT로 만든 스크립트로 정산 데이터 반영 시간을 회당 30분 이상에서 5분 안팎으로 단축했습니다.</li>
-  <li><strong>2026.09~10 설비 대시보드</strong><br>7일 예측 성능이 기준선과 같다는 결과에 따라, 팀원 제안으로 주 과제를 당일 고위험일 판별로 전환했습니다. 저는 같은 조건의 기준선 재비교와 과제 정리를 맡았습니다.</li>
+  <li><strong>2025.12~2026.02 행정팀 총무</strong><br>ChatGPT로 만든 스크립트를 매출·부가세 정산 자료 정리에 적용하고 이전 자료와 대조했습니다. 시간은 기존 약 30분, 적용 후 확인 포함 약 5분으로 기억합니다(본인 추정).</li>
+  <li><strong>2026.09~10 설비 대시보드</strong><br>7일 예측 성능이 기준선과 같다는 결과에 따라, 팀원 제안으로 주 과제를 당일 고위험일 판별로 전환했습니다. AI를 활용해 같은 조건으로 기준선을 재비교하고 과제를 정리했습니다.</li>
   <li><strong>2026.10.07 OneTryEsEn</strong><br>하루 동안 만든 개인 프로젝트로, 신뢰도 점수 대신 실제 번역 결과를 비교해 번역 엔진을 교체했습니다.</li>
-  <li><strong>2026.10 말 smart-factory</strong><br>3인 팀에서 팀원 PR을 실행해 리뷰하고, 지적 사항을 수정했습니다.</li>
+  <li><strong>2026.10 말 smart-factory</strong><br>3인 팀에서 팀원 PR의 테스트를 실행하고 Claude의 검토 결과를 확인해 전달했습니다.</li>
   <li><strong>2026.11 Udemy 툴킷</strong><br>구매한 강의 1,275개를 정리하고 영어 원문과 한국어 자막을 함께 보기 위해 만든 Chrome 확장입니다. 웹스토어에 공개했으며 사용자는 14명입니다(웹스토어 표시, 12-01 기준, 본인 포함). GitHub 계정이 없어도 의견을 남길 수 있도록 설문 창구를 마련했습니다(<a href="https://chromewebstore.google.com/detail/ckeooonobjmkdpdhijpphdhpploabmbl" rel="noopener">웹스토어</a>, <a href="https://github.com/sikomar00/udemy-toolkit-kr" rel="noopener">GitHub</a>).</li>
   <li><strong>2026.11.13~14 Notidian</strong><br>노션 페이지 간 연결을 그래프로 보기 위해 만든 Chrome 확장입니다. 구현 전 기술 검증으로 실현 가능성을 먼저 확인했고, Chrome 웹스토어에 공개했습니다.</li>
   <li><strong>2026.11 TechRadar</strong><br>3인 팀으로 1주 만에 배포하고, 채점·속도 측정·보안 수정까지 진행했습니다.</li>
@@ -267,7 +285,7 @@ table{font-size:1rem}
 <table class="glance">
 <tr><th>Notidian</th><td>AI가 제시한 선 모양 시안 대신 이중선과 @ 기호를 이은 선을 제안해 반영했습니다.<br>AI가 완료했다고 보고한 기능이 실제 노션에서 실행되지 않았다는 점을 발견했습니다.</td></tr>
 <tr><th>TechRadar</th><td>서비스의 1차 목적을 보안 점검에서 기술 흐름 파악과 사용자의 판단 지원으로 재정의하자고 제안해 팀 승인을 받았습니다.<br>수집함은 약관상 자동화할 수 없는 단계를 사용자가 직접 하도록 설계하고, 재확인 알림은 제외했습니다.<br>팀원 PR을 Claude로 검토해 나온 지적 사항을 확인한 뒤 전달했습니다<span class="mute">(TechRadar 책 '보안' 항목)</span>.</td></tr>
-<tr><th>smart-factory</th><td>팀원 PR의 테스트 502개를 실행해 4건을 지적했고, 지적 사항은 제 PR에서 수정했습니다<span class="mute">(smart-factory 책 '코드 리뷰' 항목)</span>.</td></tr>
+<tr><th>smart-factory</th><td>팀원 PR의 테스트 502개를 실행하고 Claude를 활용한 검토에서 지적 사항 4건을 확인했으며, 제 PR에서 수정했습니다<span class="mute">(smart-factory 책 '코드 리뷰' 항목)</span>.</td></tr>
 <tr><th>설비 대시보드</th><td>7일 예측 성능이 기준선과 같다는 결과를 확인한 뒤, 팀원 제안에 따라 과제를 전환했습니다. 저는 기준선 재비교와 과제 정리를 맡았습니다<span class="mute">(설비 대시보드 책)</span>.</td></tr>
 <tr><th>OneTryEsEn</th><td>신뢰도 점수가 가장 높은(0.91) 번역에서 단어 누락을 먼저 발견하고, 번역 엔진을 LLM으로 교체했습니다<span class="mute">(OneTryEsEn 책)</span>.</td></tr>
 <tr><th>HiMedi</th><td>녹음된 안내를 따라가는 기존 명상 앱이 아이들에게 지루하다는 문제를 팀에 제안했습니다<span class="mute">(HiMedi 책)</span>.</td></tr>
@@ -340,7 +358,7 @@ table{font-size:1rem}
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-notidian"><span class="no">3 / 8</span><span class="nm">Notidian</span><span class="sub">노션 페이지·DB 사이의 연결을 그래프로 보여 주는 Chrome 확장</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-notidian"><div class="inner"><div class="pad">
 <p class="hsub">노션 페이지·DB 사이의 연결을 그래프로 보여 주는 Chrome 확장</p>
-<p class="tldr"><strong>한 줄 요약</strong> 노션에는 옵시디언처럼 페이지 간 연결을 한눈에 보는 그래프 뷰와 백링크가 없어, 제가 매일 쓰기 위해 만든 Chrome 확장입니다. 노션 공식 API로 읽기만 하며, 모든 처리는 브라우저 안에서 이뤄집니다. 단위 테스트 129개와 자동 화면 점검 111개를 통과했고, Chrome 웹스토어에 공개했습니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.11.13~11.14 개발, 11.28 웹스토어 제출</span><span class="tag">TypeScript · Chrome Manifest V3 · force-graph</span></p>
+<p class="tldr"><strong>한 줄 요약</strong> 노션 페이지 간 연결을 그래프로 보고 싶은 개인적인 필요에서 출발한 Chrome 확장입니다. 제가 기능을 기획하고 실제 노션 페이지로 확인했으며, 구현은 Claude를 활용했습니다. 웹스토어 제출본은 노션 공식 API를 읽기 전용으로 사용하고 Chrome 웹스토어에 공개했습니다.</p><p class="mute"><span class="tag">개인 프로젝트</span><span class="tag">2026.11.13~11.14 개발, 11.28 웹스토어 제출</span><span class="tag">TypeScript · Chrome Manifest V3 · force-graph</span></p>
 <figure class="fit"><img src="assets/notidian-selected.jpg" width="1280" height="800" loading="lazy" alt="Notidian 그래프 화면. 파란 원(페이지)과 주황 네모(DB 항목)가 선으로 이어져 있고, '프로젝트 A 기획'을 고르자 오른쪽 패널에 받은 연결 2개와 보낸 연결 6개가 나온다. 연결 줄 아래에는 'relation · 속성 '관련 문서'', '@언급 '자세한 요청·응답은 API 명세를 따른다''처럼 연결된 이유가 적혀 있다."><figcaption>페이지 하나를 선택한 화면. 오른쪽에 받은 연결과 보낸 연결이 나오고, 항목마다 연결 근거(relation 속성 이름, @언급한 문장)가 표시됩니다. 확장에 내장된 예시 데이터로 찍은 웹스토어 제출용 스크린샷으로, 실제 노션 내용은 없습니다.</figcaption></figure>
 <dl>
 <dt>문제 정의</dt>
@@ -375,7 +393,7 @@ table{font-size:1rem}
 <tr><th>사전 검증</th><td>검증 과정에서 문서에 없던 사실 두 가지를 찾아 설계에 반영했습니다.<br>DB를 가리키는 링크를 페이지로 읽으면 오류(400)가 발생해, 이런 링크는 읽을 수 없는 페이지로 처리하지 않고 그래프에서 제외했습니다. 또 수정 시각이 분 단위로 내림 처리되어 같은 분에 수정된 내용을 놓칠 수 있어, 최근 수정된 페이지는 다음 읽기 때 한 번 더 읽도록 했습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/spike-results.md" rel="noopener">검증 결과</a>).</td></tr>
 <tr><th>속도</th><td>점 2,000개에서 배치 중 화면이 16fps로 끊겼습니다. 측정 결과 계산의 약 65%가 점끼리 밀어내는 힘(반발력) 계산이어서 그 힘이 미치는 거리를 제한했고, <strong>16fps → 27fps</strong>, 최장 멈춤 시간은 0.69~0.76초 → 0.21초로 개선했습니다. GPU 없는 헤드리스 Chrome에서 측정한 값이며, 목표였던 30fps에는 미달했습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/qa-guide.md" rel="noopener">QA 기록</a>).</td></tr>
 <tr><th>사용성 과제</th><td>과제 T3("두 페이지가 왜 연결됐는지 말하기", 목표 2분 안)를 설계해 보니 당시 기능으로는 수행할 수 없었습니다. 그래서 연결 근거를 다음 작업의 1순위로 올렸고, 이것이 현재의 연결 근거와 경로 찾기 기능이 됐습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/13-link-evidence-path.md" rel="noopener">설계 문서</a>).</td></tr>
-<tr><th>코드 리뷰</th><td>기능을 마칠 때마다 코드 리뷰를 진행해 23차까지 기록했습니다. 첫 리뷰의 지적 24건 중 23건은 수정하고 1건은 유지하기로 했으며, 그중에는 색인이 끝나지 않고 반복되는 문제 등 재현된 버그 5건이 있었습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/review-20261113.md" rel="noopener">리뷰 기록</a>).</td></tr>
+<tr><th>코드 리뷰</th><td>Claude를 활용해 기능별 코드 리뷰를 진행하고 23차까지 기록했습니다. 첫 리뷰의 지적 24건 중 23건은 수정하고 1건은 유지하기로 했으며, 그중에는 색인이 끝나지 않고 반복되는 문제 등 재현된 버그 5건이 있었습니다(<a href="https://github.com/sikomar00/notidian/blob/main/docs/review-20261113.md" rel="noopener">리뷰 기록</a>).</td></tr>
 <tr><th>개인정보</th><td>노션에는 읽기 요청만 보내며, 접속하는 곳은 노션 주소 두 곳뿐입니다. 토큰은 브라우저를 닫을 때 삭제되도록 설정할 수 있습니다.</td></tr>
 <tr><th>규모</th><td>커밋 108개. 이틀간 기능을 개발하고(103개), 11월 28일에 웹스토어 제출 자료를 준비했습니다.</td></tr>
 </table></dd>
@@ -386,7 +404,7 @@ table{font-size:1rem}
 <tr><th>팀원</th><td>없음(개인 프로젝트).</td></tr>
 </table></dd>
 </dl>
-<p class="limit">사용자는 본인 1명이며, 효과(탐색 시간 절감)는 측정하지 않았습니다. 초기 기술 검증 일부는 Chrome이 아닌 다른 Chromium 브라우저에서 진행했고, 점이 수천 개인 대규모 계정에서의 속도는 모의 데이터로만 측정했습니다.</p>
+<p class="limit">본인이 직접 사용했으며, 효과(탐색 시간 절감)는 측정하지 않았습니다. 초기 기술 검증 일부는 Chrome이 아닌 다른 Chromium 브라우저에서 진행했고, 점이 수천 개인 대규모 계정에서의 속도는 모의 데이터로만 측정했습니다.</p>
 <p><a href="https://chromewebstore.google.com/detail/notidian/kgaoohggnoilgplbkddjajanabgplkfl" rel="noopener">웹스토어에서 설치</a> · <a href="https://github.com/sikomar00/notidian" rel="noopener">저장소</a> · <a href="https://github.com/sikomar00/notidian/blob/main/docs/01-problem.md" rel="noopener">문제 정의</a> · <a href="https://github.com/sikomar00/notidian/tree/main/docs/adr" rel="noopener">ADR</a> · <a href="https://github.com/sikomar00/notidian/blob/main/PRIVACY.md" rel="noopener">개인정보처리방침</a></p>
 </div></div></div>
 </article>
@@ -394,25 +412,25 @@ table{font-size:1rem}
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-techradar"><span class="no">4 / 8</span><span class="nm">TechRadar</span><span class="sub">AI로 개발하는 사람을 위한 기술 동향·보안 점검 서비스</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-techradar"><div class="inner"><div class="pad">
 <p class="hsub">AI로 개발하는 사람을 위한 기술 동향·보안 점검 서비스</p>
-<p class="tldr"><strong>한 줄 요약</strong> AI로 개발하는 사람에게 새로운 기술·개념의 흐름과, 설치한 AI 도구의 보안 상태를 보여 주는 서비스입니다.<br>착수 1주 만에 배포했고, 정답 사례 12개의 등급을 모두 맞혔습니다(대부분 가상 사례). 첫 화면 로딩 시간은 4.3초에서 1.09초로 단축했습니다(PC 1대 기준).</p>
+<p class="tldr"><strong>한 줄 요약</strong> AI로 개발하는 사람에게 새로운 기술·개념의 흐름과, 설치한 AI 도구의 보안 상태를 보여 주는 서비스입니다.<br>기존 개인 작업에서 출발해 팀원 2명과 발전시켰습니다. 기능 구상과 사용자 인터뷰, 사용성 확인을 맡았고, 팀원들과 Claude를 활용해 구현했습니다.</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.11.16~11.23</span><span class="tag">Next.js · Supabase · Claude API</span></p>
 <dl>
-<dt>문제 정의</dt><dd>스킬, MCP, 플러그인을 새 소식이 나올 때마다 하나씩 설치하다 보면 무엇을 설치했는지, 안전한지, 더 나은 대안이 나왔는지 파악하기 어렵습니다. 컴퓨터를 바꾸면 같은 환경을 다시 구성하기도 번거롭습니다.<br>팀 외부 사용자 5명을 인터뷰해 이 문제를 정의했습니다. 다만 초보 사용자는 그룹 인터뷰 1회뿐이라 피해 규모까지는 확인하지 못했습니다.<br><a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">docs/문제정의.md</a></dd>
+<dt>문제 정의</dt><dd>스킬, MCP, 플러그인을 새 소식이 나올 때마다 하나씩 설치하다 보면 무엇을 설치했는지, 안전한지, 더 나은 대안이 나왔는지 파악하기 어렵습니다. 컴퓨터를 바꾸면 같은 환경을 다시 구성하기도 번거롭습니다.<br>팀 외부의 강사 겸 스타트업 대표 1명과 부트캠프 교육생 4명을 직접 인터뷰하고 클로바노트로 정리했습니다. 기술 정보의 차이와 보안을 판단하기 어렵고, 나중에 쓸 도구를 정리해 옮기고 싶다는 의견을 들었습니다. 소수 인터뷰로 문제의 규모를 확인한 것은 아닙니다.<br><a href="https://github.com/tempTechRadar/TechRadar" rel="noopener">docs/문제정의.md</a></dd>
 <dt>해결 방향</dt><dd>공개 GitHub 저장소의 설정 파일(<code>package.json</code>, <code>.mcp.json</code>, <code>.claude/skills/</code>)만 읽고, 결과를 통과·주의·위험·찾지 못함의 4개 등급과 쉬운 설명으로 보여 줍니다.<br>이후 서비스의 1차 목적을 기술 흐름 파악과 사용자의 판단 지원으로 넓히고, 보안 확인은 그 과정의 부가 기능으로 두자고 제안해(11-19) 팀 승인을 받았습니다(ADR 0028). 이 방향 전환은 인터뷰로 재검증하지 못했습니다.</dd>
 <dt>주요 기능</dt><dd>저장소를 등록하면 설정 파일을 읽어 취약점 DB(OSV)와 대조하고 등급을 매깁니다. 위험이 있으면 알림을 보내고 판단 기록을 남깁니다. 기술 지도와 청사진에서 전체 구성을 보고, 설치 프롬프트로 내보낼 수 있습니다.</dd>
 <dt>성과와 검증</dt><dd>
 <table>
 <tr><th>채점</th><td>정답 사례 <span class="num">12/12</span> 등급 일치. 경계 사례 44개에서 미탐과 오탐 모두 0건입니다. 실제로 수집한 사례는 8개이고 나머지는 가상 사례입니다(eval/result.md, 11-21).</td></tr>
 <tr><th>속도</th><td>첫 화면 로딩 중앙값 <span class="num">4.3초 → 1.09초</span>. 서버 함수 지역을 도쿄로 옮긴 결과입니다. 등록 기술 2개로 PC 1대·회선 1개 환경에서 Claude가 측정했으며, 요구 조건인 기술 50개로는 측정하지 못했습니다(PR #189, docs/qa.md).</td></tr>
-<tr><th>보안</th><td>비로그인 사용자도 호출할 수 있던 DB 함수 2개의 권한을 차단했습니다(<code>P-2_lock_functions</code>). 자동 보안 검토에서 다른 사용자의 데이터가 노출될 수 있는 경로를 찾아 함께 수정했습니다(PR #223). 팀원 PR은 Claude로 검토해 나온 지적 사항을 확인해 전달했습니다. 화면에는 작성자가 익명으로 보이지만 DB에서는 작성자 id를 읽을 수 있던 문제로, 팀원이 수정했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/187" rel="noopener">PR #187</a>).</td></tr>
+<tr><th>보안</th><td>Claude를 활용해 비로그인 사용자도 호출할 수 있던 DB 함수 2개의 권한을 차단했습니다(<code>P-2_lock_functions</code>). 자동 보안 검토에서 다른 사용자의 데이터가 노출될 수 있는 경로를 찾아 함께 수정했습니다(PR #223). 팀원 PR은 Claude로 검토해 나온 지적 사항을 확인해 전달했습니다. 화면에는 작성자가 익명으로 보이지만 DB에서는 작성자 id를 읽을 수 있던 문제로, 팀원이 수정했습니다(<a href="https://github.com/tempTechRadar/TechRadar/pull/187" rel="noopener">PR #187</a>).</td></tr>
 <tr><th>운영</th><td>11-20부터 12-01까지 12일 동안 매일 오전 6시 자동 수집 <span class="num">12회</span>가 모두 끝까지 실행됐고, 재시도한 날은 없습니다. 팀 활동이 끝난 11-23 이후로는 혼자 운영하고 있습니다. 다만 실행 기록을 보면 두 가지 문제가 있습니다. 11-23부터 매일 GitHub 별 수 수집 일부가 제한 시간 안에 끝나지 않아 해당 일은 건너뜁니다. 규칙으로 분류하지 못해 관리자 확인으로 넘어간 항목도 7,598개에서 34,391개로 계속 늘고 있습니다. 두 문제 모두 '성공' 표시만으로는 알 수 없습니다(실행 기록 표 <code>runs</code>, <code>run_steps</code>, 12-01 기준).</td></tr>
 </table></dd>
 <dt>역할</dt><dd>
 <table>
-<tr><th>본인</th><td>저장소 분석, 보안 등급, 수집기, 기술 지도, 청사진 영역의 기획 방향을 정하고 결과를 검수했습니다. 문제 정의와 범위 설정도 맡았습니다. 병합된 PR 199개 중 111개가 제 계정입니다(11-21 기준).</td></tr>
-<tr><th>Claude</th><td>구현과 PR 초안 대부분, 속도 측정. 커밋의 <code>Co-Authored-By</code> 표기와 PR 본문으로 확인할 수 있습니다.</td></tr>
-<tr><th>팀원</th><td>알림, 판단 저장, 적용 시나리오(팀원 h). 실행 기록, 흐름 화면, 관리자 화면, 채점, 위키(팀원 c).</td></tr>
+<tr><th>본인</th><td>개인 작업에서 출발해 문제와 주요 기능을 구상하고 사용자 5명을 직접 인터뷰했습니다. 팀원과 작업을 나누고 Claude에 요구사항을 설명했으며, 화면의 정보·필터와 청사진 구성 흐름을 직접 사용해 확인했습니다. 예시 데이터와 PHP 보안 정보를 넣어 위험 표시와 프로젝트 경고 동작을 확인했습니다.</td></tr>
+<tr><th>Claude</th><td>각 팀원의 요청에 따른 코드 구현, PR 초안과 오류 분석, 속도 측정. 커밋의 <code>Co-Authored-By</code> 표기와 PR 본문으로 확인할 수 있습니다.</td></tr>
+<tr><th>팀원</th><td>작업을 나누어 각각 Claude를 활용해 구현하고 결과를 합쳤습니다. 알림·판단 저장·적용 시나리오(팀원 h), 실행 기록·흐름 화면·관리자 화면·채점·위키(팀원 c).</td></tr>
 </table></dd>
 </dl>
 <figure class="tall"><img src="assets/techradar-map.jpg" width="800" height="1176" loading="lazy" alt="TechRadar 기술 지도 화면. 기술 500개가 MCP, 스킬, 플러그인, 개발 도구, 개념으로 묶여 방사형으로 퍼져 있고, 위쪽에 오늘, 이번 주, 이번 달 새 기술 수가 보인다."><figcaption>기술 지도 화면. 2026-11-23 <a href="https://techradar-theta.vercel.app" rel="noopener">운영 사이트</a>에서 로그인 전 상태로 캡처했습니다. 위쪽의 '수집 오류 2'는 캡처 당시 실제 상태입니다.</figcaption></figure>
@@ -425,7 +443,7 @@ table{font-size:1rem}
 <h2 class="cover"><button type="button" aria-expanded="false" aria-controls="body-smartfactory"><span class="no">5 / 8</span><span class="nm">smart-factory</span><span class="sub">공장 설비 보안 패치의 진행·보류 근거를 한곳에 기록하는 관리 앱</span><span class="chev" aria-hidden="true"></span></button></h2>
 <div class="body" id="body-smartfactory"><div class="inner"><div class="pad">
 <p class="hsub">공장 설비 보안 패치의 진행·보류 근거를 한곳에 기록하는 관리 앱</p>
-<p class="tldr"><strong>한 줄 요약</strong> 취약점 패치를 진행하거나 보류한 근거를 한곳에 기록하는 앱입니다. 팀원 PR을 실행해 4건을 지적하고 수정했으며, 팀 QA 29개 항목을 모두 통과했습니다(팀 합산). 데이터는 가상입니다.</p>
+<p class="tldr"><strong>한 줄 요약</strong> 설비 보안 패치의 요청·승인과 보류 근거를 기록하는 3인 팀 프로젝트입니다. 가상의 업무 문제를 바탕으로 화면·작성 내용 복구 기능 작업과 수동 QA에 참여했고, 구현과 코드 검토에는 Claude를 활용했습니다. 문제는 가설이며 데이터도 가상입니다. 실제 도입 효과는 측정하지 않았습니다.</p>
 
 <p class="mute"><span class="tag">3인 팀</span><span class="tag">2026.10.22~10.29</span><span class="tag">Next.js · Supabase · Vitest</span></p>
 <dl>
@@ -440,7 +458,7 @@ table{font-size:1rem}
 </table></dd>
 <dt>역할</dt><dd>
 <table>
-<tr><th>본인</th><td>요청자·관리자 화면 일부, 로그인이 만료돼도 작성 중인 내용을 복구하는 기능, 호환 근거 표시, 권한 변경 서버 처리를 개발했습니다. 접근성·UI 점검과 평가 기준 점검 결과를 반영했습니다.</td></tr>
+<tr><th>본인</th><td>요청자·관리자 화면 일부와 작성 내용 복구 등 기능 작업에서 Claude에 요구사항을 전달하고 결과를 확인했습니다. 접근성·UI 및 평가 기준 점검 결과를 검토했습니다.</td></tr>
 <tr><th>Claude</th><td>구현 대부분, 평가 기준 109개 항목 점검 실행.</td></tr>
 <tr><th>팀원</th><td>자산과 위험 화면(팀원 g). DB, KEV와 EPSS 수집, AI 규칙 후보, 배포, 호환 규칙(팀원 j).</td></tr>
 </table></dd>
@@ -471,7 +489,7 @@ table{font-size:1rem}
 </table></dd>
 <dt>역할</dt><dd>
 <table>
-<tr><th>본인</th><td>화면·데이터 연동, 접근성 개선, 2,937줄 단일 파일의 화면별 분리, 기준선 2개를 같은 분할에 넣은 모델 비교 재구성.</td></tr>
+<tr><th>본인</th><td>Claude를 활용한 화면·데이터 연동과 접근성 개선, 파일 분리 및 모델 비교 재구성의 결과 확인과 과제 정리.</td></tr>
 <tr><th>Claude</th><td>구현 대부분(PR 본문에 표기).</td></tr>
 <tr><th>팀원</th><td>기계 고장 점수와 등급 모델(고위험일 정의, 로지스틱 회귀), 부품군 진단(팀원 1). 로그인, MySQL 감사 로그, 정답 후보 비교(팀원 2).</td></tr>
 </table></dd>
@@ -773,8 +791,9 @@ table{font-size:1rem}
     themeLabel();
   });
 
-  document.querySelectorAll('.book').forEach(function(btn){btn.addEventListener('click',function(){
-    var b=document.getElementById('b-'+btn.dataset.b);
+  document.querySelectorAll('.book, [data-project]').forEach(function(btn){btn.addEventListener('click',function(event){
+    if(btn.dataset.project)event.preventDefault();
+    var b=document.getElementById('b-'+(btn.dataset.b||btn.dataset.project));
     document.getElementById('dlg-title').textContent=b.querySelector('.nm').textContent+': '+b.querySelector('.sub').textContent;
     var body=document.getElementById('dlg-body');body.innerHTML='';
     body.appendChild(b.querySelector('.pad').cloneNode(true));
