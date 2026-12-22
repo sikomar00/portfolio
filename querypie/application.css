@@ -102,6 +102,7 @@ blockquote{padding:0 0 0 16px;margin:16px 0 6px;border-left:3px solid var(--sea)
 }
 @media print{
  .overview article{padding:24px 0}
+
  .overview h2{font-size:15pt}
  #p3 .drawer{grid-template-columns:55fr 45fr;gap:20px}
  #p3 .drawer blockquote{font-size:1em}
