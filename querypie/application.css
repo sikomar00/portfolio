@@ -113,3 +113,17 @@ blockquote{padding:0 0 0 16px;margin:16px 0 6px;border-left:3px solid var(--sea)
  #p4 .steps{margin:13px 0}
  #p4 h3{margin-top:15px}
 }
+
+.resume .headline{font-size:clamp(20px,3vw,24px);line-height:1.4;letter-spacing:-.04em;font-weight:750;text-wrap:balance;margin:16px 0 7px}
+.headline strong{color:var(--sea);background:linear-gradient(transparent 68%,#c8eee3 68%);font-weight:inherit;white-space:nowrap}
+#review{margin:18px 0 0;padding:14px 19px;scroll-margin-top:16px}
+#review h3{margin:0 0 6px;color:var(--sea)}
+#review p+p{margin-top:7px}
+.priority{border-top:1px solid #bddbd3;padding-top:8px}
+.priority strong{color:var(--sea)}
+@media print{
+ .resume .headline{font-size:15.5pt;margin:10px 0 5px}
+ #review{padding:11px 15px;margin-top:12px;line-height:1.5;font-size:11pt}
+ #p3 .drawer{margin:14px 0}
+}
+.review-link{white-space:nowrap;font-weight:600}
