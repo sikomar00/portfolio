@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+:root{--ink:#132e3b;--sea:#00695d;--muted:#425f6a;--rule:#c8d6d9;--ice:#e9f4f1;--paper:#fff}
+body{margin:0;background:#edf1f2;color:var(--ink);font:16px/1.65 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--sea);text-underline-offset:.22em}
+nav{max-width:840px;margin:auto;display:flex;gap:20px;flex-wrap:wrap;padding:20px 0;font-weight:650;font-size:14px}
+nav a:first-child{margin-right:auto}
+section{max-width:840px;margin:0 auto 22px;background:white;padding:48px 58px;position:relative}
+.k,footer{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:var(--sea);font-weight:700;font-size:14px;border-top:3px solid;padding-top:12px}
+footer{border-top:1px solid var(--rule);margin-top:30px;flex-wrap:wrap;font-weight:500}
+h1,h2,h3,p,figure{margin:0}
+h1,h2{font-size:clamp(28px,4vw,37px);line-height:1.28;letter-spacing:-.045em;margin:28px 0 14px;text-wrap:balance}
+h3{font-size:19px;letter-spacing:-.02em;margin:23px 0 4px}
+p+p{margin-top:9px}
+.lead{font-size:19px;line-height:1.55;color:var(--muted);margin-bottom:22px}
+.note,figcaption,small{font-size:14px;color:var(--muted)}
+aside{background:var(--ice);border-left:4px solid var(--sea);padding:16px 20px;margin:22px 0}
+aside b{color:var(--sea)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0;text-align:left}
+th,td{padding:11px 10px;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{background:var(--ink);color:white}
+td:first-child{font-weight:700;width:22%}
+figure{margin:22px 0 12px}
+img{display:block;width:100%;max-height:335px;object-fit:contain;object-position:left center}
+figcaption{margin-top:8px}
+.flow{display:flex;gap:6px;margin:20px 0}
+.flow div{flex:1;background:var(--ice);padding:14px}
+.flow b{display:block;font-size:14px;color:var(--sea);margin-bottom:4px}
+.mock{border:1px solid #a9c1c9;background:#f7fafb;padding:22px;margin:22px 0}
+.mock h3{margin-top:0}
+.change{color:#9f3a12;background:#ffeadc;font-weight:bold}
+button,select{font:inherit;color:inherit;background:white;border:1px solid #809ba4;padding:8px 12px;border-radius:6px;cursor:pointer;max-width:100%}
+button.primary{background:var(--sea);color:white}
+button:disabled{opacity:.5;cursor:default}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#result{font-weight:bold;color:var(--sea)}
+.resume{font-size:15px;line-height:1.52}
+.resume h1{margin:12px 0 4px}
+.resume h2{font-size:18px;color:var(--sea);margin:18px 0 7px;border-bottom:1px solid var(--rule);padding-bottom:4px}
+.resume h3{font-size:16px;margin:10px 0 2px}
+.resume small{font-weight:400;margin-left:6px}
+.resume p+p{margin-top:5px}
+@media screen and (max-width:870px){nav,section{padding:22px 5%}nav{gap:12px}.flow{flex-direction:column}.mock{padding:13px}th,td{padding:9px 5px;font-size:14px}.resume small{display:block;margin:0}.k{font-size:13px}}
+@page{size:A4;margin:0}
+@media print{
+ body{background:white;font-size:11.5pt;line-height:1.62;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ section{width:210mm;max-width:none;min-height:296mm;margin:0;padding:16mm 17mm 22mm;break-after:page}
+ section:last-child{break-after:auto}
+ nav,.screen,details{display:none!important}
+ h1,h2{font-size:25pt}h3{font-size:14pt} .lead{font-size:13pt}
+ footer{position:absolute;bottom:12mm;left:17mm;right:17mm;font-size:9.5pt}
+ .resume{font-size:10.6pt;line-height:1.48}.resume section{padding:12mm 15mm}
+ .resume h2{margin:14px 0 4px}.resume h3{margin:8px 0 1px}
+ .resume small,.note,figcaption{font-size:9.8pt}
+ img{max-height:78mm}
+}
